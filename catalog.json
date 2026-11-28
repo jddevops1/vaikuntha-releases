@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:04:26Z",
+  "updated": "2026-11-28T04:04:34Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
     "meaning": "The abode where all reside",
     "description": "The home of the suite: read about each app, then install and update it from here.",
     "features": [
-      "One window listing all eight apps with what each does, its features, version and size",
+      "One window with a sidebar listing all the apps with what each does, its features, version and size",
       "Install, update, open, roll back or uninstall any app; Update all",
       "Release notes before you update",
       "No account and no sign-in",
@@ -24,10 +24,24 @@
     "accent": "#ee8fb3",
     "kind": "window",
     "minOS": "15.0",
-    "versions": [],
+    "versions": [
+      {
+        "version": "0.3.0",
+        "date": "2026-11-28",
+        "notes": [
+          "Settings in iCloud: your settings are kept as a small file in iCloud Drive (Vishnu Suite, Vaikuntha), so a new Mac or a reinstall brings them back: how often to check, automatic installs, keeping the previous version, which apps update automatically, theme choice",
+          "On by default; Settings, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+          "The install folder, the app you viewed last, menu bar and Dock choices and what is installed stay on each Mac; if iCloud Drive is off, everything stays local",
+          "The Settings window is a little taller to fit the new row"
+        ],
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaikuntha-v0.3.0/Vaikuntha-0.3.0.app.zip",
+        "size": 2432203,
+        "sha256": "b57f2a1415e916f88a8113be7fa338d315357d5f2cd81c16fb06c0777dba2818"
+      }
+    ],
     "guide": {
       "path": "guide/vaikuntha/guide.json",
-      "version": "0.1.0"
+      "version": "0.3.0"
     }
   },
   "apps": [

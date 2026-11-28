@@ -139,7 +139,6 @@
       "title": "Settings",
       "summary": "A single page of switches for checking, installing, theme and where things are kept.",
       "symbol": "gearshape",
-      "image": "settings.png",
       "details": [
         {
           "title": "Updates and login",
