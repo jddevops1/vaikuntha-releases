@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:03:58Z",
+  "updated": "2026-11-28T04:04:07Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -372,7 +372,20 @@
       "accent": "#3fb8c9",
       "kind": "menubar",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings are kept as a small file in iCloud Drive (Vishnu Suite, Sakshi), so a new Mac or a reinstall brings them back: monitors shown and their order, item styles, units, update interval, colours, theme choice",
+            "On by default; Settings, General, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "Network totals for the day, the Dock choice and window positions stay on each Mac; if iCloud Drive is off, everything stays local"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/sakshi-v0.2.0/Sakshi-0.2.0.app.zip",
+          "size": 2533959,
+          "sha256": "4677607396279f64d5b53385bd35f51da32c9cdb5a35988e6655a6726d1fec70"
+        }
+      ],
       "guide": {
         "path": "guide/sakshi/guide.json",
         "version": "0.2.0"
