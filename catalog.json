@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:02:03Z",
+  "updated": "2026-11-28T04:02:11Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -95,7 +95,25 @@
       "accent": "#6fd3c7",
       "kind": "menubar",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings, side notes and pinboards are kept in iCloud Drive (Vishnu Suite, Shesha), so a new Mac or a reinstall brings them back: retention, history style, paste and ignore choices, shortcuts, the ignore list, notes panel options, theme choice, your notes and their pictures, and the pinboards with the items pinned to them",
+            "On by default; Settings, General, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "The clipboard history is never uploaded, and neither are file clips, pinned items over 1 MB, recording on or off, the notes folder's location, the menu-bar and Dock choice or window positions; if iCloud Drive is off, everything stays local",
+            "Pinboards restore only into a Shesha that has none yet; changing the notes folder never deletes your notes in iCloud",
+            "Clipboard history can now appear as a list at the pointer instead of the shelf at the bottom: Settings > Clipboard > History appears as (the shelf stays the default; a change applies the next time the history opens)",
+            "The list opens just below and right of the mouse pointer (or the text cursor, when Accessibility is already allowed), flips left or up near screen edges, stays on the pointer's display and clear of the menu bar and Dock; search, type chips, a \"Pinned\" group, previews beside the list, ⌘1–9 and the shelf's keys and right-click menu",
+            "`shesha://open-clipboard-shelf` and `shesha://open-clipboard-list` open either style explicitly",
+            "Settings > Clipboard: the list of ignored apps is shorter to make room"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.2.0/Shesha-0.2.0.app.zip",
+          "size": 3048400,
+          "sha256": "688d5e4acac575c00e3c22247add143e566efd9e50dcae5b32fe633b5ad3c56d"
+        }
+      ],
       "guide": {
         "path": "guide/shesha/guide.json",
         "version": "0.2.0"
