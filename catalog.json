@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:04:16Z",
+  "updated": "2026-11-28T04:04:26Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -450,7 +450,20 @@
       "accent": "#f0b34a",
       "kind": "window",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings and your marks are kept as small files in iCloud Drive (Vishnu Suite, Amrita), so a new Mac or a reinstall brings them back: refresh and notification choices, ask-before-running, compact view, sort order, theme choice, and your favorites, tags with their colours, snoozed updates and snooze rules",
+            "On by default; Settings, Appearance, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "The package catalogue, installed and outdated lists, logs, the menu-bar and Dock choice and window positions stay on each Mac; if iCloud Drive is off, everything stays local"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/amrita-v0.2.0/Amrita-0.2.0.app.zip",
+          "size": 4192194,
+          "sha256": "4118825b1d7890d07c424b6055ee1c15f91e32dedfafbd93347e314526b313ac"
+        }
+      ],
       "guide": {
         "path": "guide/amrita/guide.json",
         "version": "0.2.0"
