@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:04:07Z",
+  "updated": "2026-11-28T04:04:16Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -404,15 +404,27 @@
         "Export to PDF, one-file HTML and Word; copy as rich text; print"
       ],
       "needs": [],
-      "note": "Everything is rendered locally; remote images are not loaded unless you turn that on.",
+      "note": "Everything is rendered locally; remote images are not loaded unless you turn that on. The optional Wiki source talks only to the address you enter, after you sign in.",
       "bundleID": "io.github.jddevops1.vyasa",
       "accent": "#e0b04a",
       "kind": "window",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Keep settings in iCloud (Settings > General, on by default): reading, editor, PDF export and opening options, library sort and view, the library folders under your home folder, the Wiki address and offline choice and the theme go to iCloud Drive > Vishnu Suite > Vyasa as one small settings file. A library folder that is not on this Mac stays listed as \"Not available on this Mac\".",
+            "Never kept: Wiki tokens and client id, the offline Wiki copy, the search index, recent files, the last file, pane sizes, window frames, your documents."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vyasa-v0.3.0/Vyasa-0.3.0.app.zip",
+          "size": 7476544,
+          "sha256": "e5ac29e6c3ad61511f6ad89376c182ddcd0ac356873fde6ca5d80902bcc16f79"
+        }
+      ],
       "guide": {
         "path": "guide/vyasa/guide.json",
-        "version": "0.1.1"
+        "version": "0.3.0"
       }
     },
     {

@@ -64,6 +64,43 @@
       ]
     },
     {
+      "id": "wiki",
+      "title": "Your company wiki",
+      "summary": "Sign in once and the company wiki appears in the sidebar, read-only, rendered by the same reader. Nothing is exported and nothing is edited here.",
+      "symbol": "text.book.closed",
+      "image": "wiki-page.png",
+      "details": [
+        {
+          "title": "Connect",
+          "text": "Open Settings > Wiki, type the wiki address (for example https://wiki.example.com) and choose Sign In…. Vyasa opens your browser to sign in; it never sees your password and keeps the sign-in in the Keychain. Sign Out in the same pane revokes it and deletes it from this Mac.",
+          "steps": [
+            "Settings > Wiki: enter the address.",
+            "Choose Sign In… and finish in the browser.",
+            "Choose the Wiki segment in the sidebar."
+          ],
+          "image": "wiki-settings.png"
+        },
+        {
+          "title": "Browse the tree",
+          "text": "The Wiki segment shows spaces, folders and pages with page counts and a badge for SOP and POLICY pages. The filter finds pages by title or folder path, the refresh button reloads the list, and Vyasa remembers which folders were open and your last page.",
+          "image": "wiki-sidebar.png"
+        },
+        {
+          "title": "Read a page",
+          "text": "Pages use the same renderer as files: diagrams, maths, code colours, outline, find, zoom, focus mode, exports and copy as rich text. The header shows the folder path and the revision, date and author. Links to other wiki pages open inside Vyasa; Back and Forward are ⌘[ and ⌘]. Edit and Split are off for wiki pages; Open in Browser and Save a Copy as Markdown… are in the … menu and the File menu. Attachments are listed under the page and open in the browser only."
+        },
+        {
+          "title": "Signed out or expired",
+          "text": "Without a sign-in the sidebar offers Sign In…. If the sign-in has expired, it says so and offers to sign in again.",
+          "image": "wiki-signed-out.png"
+        },
+        {
+          "title": "Offline reading and privacy",
+          "text": "By default pages are kept in memory only. Turn on Keep pages for offline reading to also save pages and the list on this Mac; when the wiki cannot be reached they show with an Offline copy banner. Turning it off or signing out deletes them. Vyasa talks only to the address you entered, and only after you enter it."
+        }
+      ]
+    },
+    {
       "id": "outline",
       "title": "Outline and live reload",
       "summary": "Jump around a long document by its headings, and watch the page update when another program changes the file.",
@@ -179,24 +216,74 @@
         {
           "title": "Default app for Markdown",
           "text": "Settings > General has a button, Make Vyasa the default for Markdown files. It covers .md, .markdown, .mdown and .mkd, and macOS may ask you to confirm. Reopen the last file at launch is in the same pane."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Settings > General has Keep settings in iCloud, on by default. Vyasa then keeps a small settings file in iCloud Drive > Vishnu Suite > Vyasa, so a new Mac or a reinstall gets your choices back. It keeps reading, editor, PDF export and opening options, the remote-image rule, library sort and view, the library folders under your home folder (a folder that is not on this Mac stays listed as not available), the Wiki address and offline choice, and the theme. It never keeps Wiki sign-in or tokens, offline Wiki pages, the search index, recent files, the last file, pane sizes or window positions, and never your documents. Turn the switch off and this Mac keeps what it has."
         }
       ]
     }
   ],
   "shortcuts": [
-    { "keys": "⌘O", "does": "Open a file" },
-    { "keys": "⇧⌘O", "does": "Add a folder to the library" },
-    { "keys": "⌘T", "does": "New tab" },
-    { "keys": "⌘E", "does": "Switch between reading and editing" },
-    { "keys": "⇧⌘E", "does": "Editor and preview side by side" },
-    { "keys": "⌘F", "does": "Find in the document" },
-    { "keys": "⌘G", "does": "Find next" },
-    { "keys": "⌥⌘1", "does": "Show or hide the library" },
-    { "keys": "⌥⌘2", "does": "Show or hide the outline" },
-    { "keys": "⌥⌘F", "does": "Focus mode" },
-    { "keys": "⌘+  ⌘−  ⌘0", "does": "Zoom in, zoom out, actual size" },
-    { "keys": "⌘B  ⌘I  ⌘K", "does": "Bold, italic, link" },
-    { "keys": "⌘S", "does": "Save" },
-    { "keys": "⌘P", "does": "Print" }
+    {
+      "keys": "⌘O",
+      "does": "Open a file"
+    },
+    {
+      "keys": "⇧⌘O",
+      "does": "Add a folder to the library"
+    },
+    {
+      "keys": "⌘T",
+      "does": "New tab"
+    },
+    {
+      "keys": "⌘E",
+      "does": "Switch between reading and editing"
+    },
+    {
+      "keys": "⇧⌘E",
+      "does": "Editor and preview side by side"
+    },
+    {
+      "keys": "⌘F",
+      "does": "Find in the document"
+    },
+    {
+      "keys": "⌘G",
+      "does": "Find next"
+    },
+    {
+      "keys": "⌘[  ⌘]",
+      "does": "Back and forward between wiki pages"
+    },
+    {
+      "keys": "⌥⌘1",
+      "does": "Show or hide the library"
+    },
+    {
+      "keys": "⌥⌘2",
+      "does": "Show or hide the outline"
+    },
+    {
+      "keys": "⌥⌘F",
+      "does": "Focus mode"
+    },
+    {
+      "keys": "⌘+  ⌘−  ⌘0",
+      "does": "Zoom in, zoom out, actual size"
+    },
+    {
+      "keys": "⌘B  ⌘I  ⌘K",
+      "does": "Bold, italic, link"
+    },
+    {
+      "keys": "⌘S",
+      "does": "Save"
+    },
+    {
+      "keys": "⌘P",
+      "does": "Print"
+    }
   ]
 }
