@@ -123,7 +123,7 @@
         },
         {
           "title": "Zones and home",
-          "text": "In Settings, Time zones, set your Home zone, add or remove zones, reorder them, and turn on 24-hour time. If you used the older India Time app, its saved zones and pins are imported the first time Kala opens.",
+          "text": "In Settings, Time zones, set your Home zone, add or remove zones, reorder them, and turn on 24-hour time.",
           "image": "time-zones.png"
         }
       ]
