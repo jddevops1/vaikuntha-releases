@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:02:35Z",
+  "updated": "2026-11-28T04:02:44Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -180,7 +180,21 @@
       "accent": "#ff6b4a",
       "kind": "menubar",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings are kept as small files in iCloud Drive (Vishnu Suite, Garuda), so a new Mac or a reinstall brings them back: effects, sky and sound-pack choices, blur and dim, schedule and place, shortcuts, Quick actions layout, Tweak switches and options, Cleaning Mode minutes, theme, your look profiles (with their schedules), the pictures on the Look page (as locations) and the theme you set for each other app",
+            "On by default; Settings, General, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "Stays on each Mac: the Before Garuda snapshot, the last profile applied, a profile's sound output, Keep Awake with the lid closed, Tweak logs and backups, wallpaper picture files, permissions, window positions and the menu bar and Dock choice. If iCloud Drive is off, everything stays local",
+            "Before a profile list from iCloud replaces this Mac's, the old file is saved under Garuda's Backups folder"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.3.0/Garuda-0.3.0.app.zip",
+          "size": 4425118,
+          "sha256": "879c15e3fc64079bad883ec738d2fae419f4325b282dd58e37467b14eb06c8fe"
+        }
+      ],
       "guide": {
         "path": "guide/garuda/guide.json",
         "version": "0.3.0"
