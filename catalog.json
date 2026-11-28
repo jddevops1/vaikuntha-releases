@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T03:22:47Z",
+  "updated": "2026-11-28T04:02:03Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -54,7 +54,20 @@
       "accent": "#f5b82e",
       "kind": "menubar",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings are kept as a small file in iCloud Drive (Vishnu Suite, Sudarshana), so a new Mac or a reinstall brings them back: capture and recording options, shortcuts, theme choice, and a save folder inside your home folder",
+            "On by default; Settings, General, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "Screenshots, recordings and history stay on the Mac, as do the previous area, the chosen microphone and the menu-bar / Dock choice; if iCloud Drive is off, everything stays local"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/sudarshana-v0.2.0/Sudarshana-0.2.0.app.zip",
+          "size": 2857265,
+          "sha256": "c5075770bcbef915ccfd1528e87c7ee0b061a38f4acd7ca3082658cf4a0c6a11"
+        }
+      ],
       "guide": {
         "path": "guide/sudarshana/guide.json",
         "version": "0.2.0"
