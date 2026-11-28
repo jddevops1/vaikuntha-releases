@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:03:40Z",
+  "updated": "2026-11-28T04:03:58Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -336,10 +336,21 @@
       "accent": "#c9c2ae",
       "kind": "menubar",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.5.1",
+          "date": "2026-11-28",
+          "notes": [
+            "Removed the one-time import from an older app"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/panchajanya-v0.5.1/Panchajanya-0.5.1.app.zip",
+          "size": 2702574,
+          "sha256": "57f66559c807d8bae88f9ebbca3a2bfdba69261aa3ec55dc5e555241a89b1f18"
+        }
+      ],
       "guide": {
         "path": "guide/panchajanya/guide.json",
-        "version": "0.5.0"
+        "version": "0.5.1"
       }
     },
     {
