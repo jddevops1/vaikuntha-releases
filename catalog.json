@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:03:02Z",
+  "updated": "2026-11-28T04:03:40Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -299,10 +299,21 @@
       "accent": "#2fa7a0",
       "kind": "window",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-11-28",
+          "notes": [
+            "Removed the one-time import from an older app"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaijayanti-v0.8.1/Vaijayanti-0.8.1.app.zip",
+          "size": 2751102,
+          "sha256": "bfeb993e27f302c334bbf669f094ef1d64080e4830c5267034f6a036f6dacdc9"
+        }
+      ],
       "guide": {
         "path": "guide/vaijayanti/guide.json",
-        "version": "0.8.0"
+        "version": "0.8.1"
       }
     },
     {
