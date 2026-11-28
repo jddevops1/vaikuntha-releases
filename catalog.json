@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:02:44Z",
+  "updated": "2026-11-28T04:02:53Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -222,7 +222,20 @@
       "accent": "#5ab8ff",
       "kind": "window",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-11-28",
+          "notes": [
+            "**Keep settings in iCloud** (Settings, General; on by default): your choices are copied as a plain file to iCloud Drive, Vishnu Suite, Ganga, so a new Mac or a reinstall starts with them. Kept: the Ganga Snan switches, developer caches, rules you switched off, Tune-up task switches (not the Spotlight rebuild), reminder day and hour, the low-disk dot, menu-bar panel switches, Sift's limits and folder (as a `~/…` path, only when inside the home folder), theme.",
+            "Never copied: the clean-up journal and put-back records, last results, last run date and freed size, security finding counts, scan caches, anything listing files on this Mac, the reminder switch, menu-bar/Dock choice. A restored choice never ticks anything and never starts a scan or clean-up. Switching off keeps this Mac's values.",
+            "No scanning, deleting, Trash, put-back or UserFileActions logic changed."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/ganga-v0.4.0/Ganga-0.4.0.app.zip",
+          "size": 5479277,
+          "sha256": "4c5dd022129e480db473f1dadb75bab958da1aa80408ad7b26c15f10425a11f7"
+        }
+      ],
       "guide": {
         "path": "guide/ganga/guide.json",
         "version": "0.4.0"
