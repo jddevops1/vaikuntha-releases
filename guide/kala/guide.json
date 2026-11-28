@@ -1,0 +1,173 @@
+{
+  "tagline": "A calendar and clock in the menu bar, with the Vaisnava calendar built in.",
+  "sections": [
+    {
+      "id": "menu-bar",
+      "title": "Calendar in the menu bar",
+      "summary": "The date and time sit in the menu bar. Click them for a month grid, today's entries, upcoming events and world clocks.",
+      "symbol": "menubar.rectangle",
+      "image": "dropdown.png",
+      "details": [
+        {
+          "title": "Date and time you can shape",
+          "text": "In Settings, General, choose Icon, Text, or Icon and text. For text, type a format such as EEE d MMM  h:mm a, pick a preset (Date and time, Time only, Date only), and choose which time zone it shows. A preview shows the result as you type.",
+          "image": "menubar-format.png"
+        },
+        {
+          "title": "The dropdown",
+          "text": "Click the menu bar item to open a month grid with dots on days that have events. Below it are the selected day's entries, an Upcoming list, and clocks for your home zone and other zones. Today, Month, Year and Convert Time buttons sit at the bottom."
+        },
+        {
+          "title": "Join a meeting",
+          "text": "Events that contain a Teams, Zoom, Google Meet or Webex link get a Join button in the dropdown. Kala looks for the link in the event's URL, location and notes. Join Next Meeting opens the next such link from the menu or a shortcut, and shows 'No meeting to join' when there is none."
+        },
+        {
+          "title": "Fast day marker",
+          "text": "In Settings, Vaisnava, 'Show in the menu bar on fast days' adds · Ekadasi after the date and time on fast days."
+        }
+      ]
+    },
+    {
+      "id": "calendar-window",
+      "title": "Week, Month and Year views",
+      "summary": "A full calendar window with three views and a sidebar to switch calendars on and off.",
+      "symbol": "calendar",
+      "image": "month.png",
+      "details": [
+        {
+          "title": "Three views",
+          "text": "Open Calendar from the menu, or use Week View, Month View or Year View. Week shows a timeline with an all-day row and a marker for the current time. Month shows each day's entries. Year shows all twelve months with fasts and festivals marked.",
+          "image": "week.png"
+        },
+        {
+          "title": "Sidebar and Next fast card",
+          "text": "The sidebar lists the Vaisnava Calendar and every calendar on your Mac, each with a checkbox. At the bottom, a Next fast card shows the coming Ekadasi and its fast-breaking time."
+        },
+        {
+          "title": "Day details",
+          "text": "Click a day to open a popover with its date, the Vaisnava line and the day's entries. Month cells show '+N more' when a day has more entries than fit."
+        },
+        {
+          "title": "Keyboard",
+          "text": "In the calendar window, the left and right arrow keys step back and forward. T or Command-T goes to today. Command-1, Command-2 and Command-3 switch to Week, Month and Year. In Settings, General you can start the week on Monday or Sunday and show week numbers."
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events from your Mac",
+      "summary": "Kala shows events from the calendars already set up in macOS, such as Outlook, Google and iCloud.",
+      "symbol": "calendar.badge.clock",
+      "image": "calendars.png",
+      "details": [
+        {
+          "title": "Every calendar, each on or off",
+          "text": "Kala reads events through macOS, so any account you added in Calendar appears. In Settings, Calendars, switch each calendar on or off, or use All on and All off. The same switches are in the calendar window sidebar."
+        },
+        {
+          "title": "Read-only",
+          "text": "Kala never edits your events. It needs full calendar access to read them. Without that permission Kala still works as a calendar with the Vaisnava layer, and the dropdown offers an 'Allow calendar access' button."
+        },
+        {
+          "title": "Upcoming",
+          "text": "The Upcoming list in the dropdown shows what is coming in the next couple of days, with labels such as 'today' and 'in 20 min'.",
+          "image": "dropdown.png"
+        }
+      ]
+    },
+    {
+      "id": "vaisnava",
+      "title": "Vaisnava calendar",
+      "summary": "Ekadasi fasts, appearance and disappearance days and festivals are built in for Hyderabad, from 2026 to 2031.",
+      "symbol": "moon.stars",
+      "image": "year.png",
+      "details": [
+        {
+          "title": "Ekadasi and fast-breaking times",
+          "text": "Each Ekadasi is marked, and the next day shows the time window for breaking the fast. In the Year view, filled circles are Ekadasi fasts and outlined circles are festivals or appearance days."
+        },
+        {
+          "title": "Appearance days and festivals",
+          "text": "The calendar also lists appearance and disappearance days, festivals and Caturmasya notes. The selected day in the dropdown shows its tithi, paksa, masa and the sunrise time.",
+          "image": "dropdown.png"
+        },
+        {
+          "title": "Limits of the data",
+          "text": "The bundled data covers Hyderabad only, for 2026 to 2031. Dates outside those years show no Vaisnava entries. The Location setting lists Hyderabad as the one available place.",
+          "image": "vaisnava-settings.png"
+        },
+        {
+          "title": "Switching it on or off",
+          "text": "In Settings, Vaisnava, turn Ekadasi and fast-breaking times, and appearance and disappearance days, on or off separately. The whole layer can also be unchecked in the calendar window sidebar."
+        }
+      ]
+    },
+    {
+      "id": "time-zones",
+      "title": "World clocks and time converter",
+      "summary": "Keep clocks for other places and convert a time between zones.",
+      "symbol": "globe",
+      "image": "converter.png",
+      "details": [
+        {
+          "title": "Convert a time",
+          "text": "Open Convert Time from the dropdown or the menu. Pick a zone chip, set the From date and time, and read the result in the To card. A tag shows when the result falls on the next or previous day. The swap button reverses direction and Now resets to the current time."
+        },
+        {
+          "title": "Pins",
+          "text": "Pin This saves a conversion with a label. Switch on 'Repeat daily at this time' to keep it as a daily pin. Daily pins are worked out for today, so they stay correct across daylight saving changes. A pin can be loaded back into the converter, copied, renamed, moved or deleted."
+        },
+        {
+          "title": "Copy a summary",
+          "text": "Copy puts a one-line summary of the conversion on the clipboard, ready to paste into a message."
+        },
+        {
+          "title": "Zones and home",
+          "text": "In Settings, Time zones, set your Home zone, add or remove zones, reorder them, and turn on 24-hour time. If you used the older India Time app, its saved zones and pins are imported the first time Kala opens.",
+          "image": "time-zones.png"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Shortcuts and scripting",
+      "summary": "Global shortcuts and kala:// links open each part of the app.",
+      "symbol": "keyboard",
+      "image": "general.png",
+      "details": [
+        {
+          "title": "Global shortcuts",
+          "text": "Control-Option-K shows the calendar dropdown and Control-Option-C opens the calendar window. Join Next Meeting has no shortcut until you record one. Change them in Settings, General, Shortcuts, or choose Reset shortcuts."
+        },
+        {
+          "title": "kala:// links",
+          "text": "These work from Shortcuts, Raycast or Terminal: kala://dropdown, calendar, week, month, year, today, convert, join and settings. The calendar commands accept a date, for example kala://month?date=2027-01-03."
+        },
+        {
+          "title": "Dock icon and login",
+          "text": "Under Startup in Settings, General, 'Show in the Dock' adds a Dock icon and a full menu bar. It is off by default. Open at login starts Kala when you sign in. The menu bar item is always shown. Opening Kala a second time opens Settings in the running copy."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Kala keeps your settings as a small file in iCloud Drive, in the Vishnu Suite folder, under Kala. A new Mac or a reinstall picks them up again: menu-bar display, week start, Vaisnava switches, calendars you switched off, shortcuts, your zones and pins, and Kala's theme choice. Window positions, the Dock icon choice and your events stay on each Mac. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Kala quietly keeps everything local."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌃⌥K",
+      "does": "Show the calendar dropdown"
+    },
+    {
+      "keys": "⌃⌥C",
+      "does": "Open the calendar window"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Calendars",
+      "why": "Full calendar access so Kala can read your events. Kala never edits them and your events never leave your Mac."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "tagline": "A menu-bar clipboard history that keeps what you copy on a shelf or a list, plus side notes a screen edge away.",
+  "sections": [
+    {
+      "id": "history",
+      "title": "Clipboard history",
+      "summary": "Shesha records what you copy and keeps it searchable, with the app each item came from. The clipboard history stays on this Mac.",
+      "symbol": "clipboard",
+      "image": "shelf.png",
+      "details": [
+        {
+          "title": "What it records",
+          "text": "Text, rich text, links, images, files, colours and code. Each card shows the source app, the kind and when it was copied. Copying the same thing again does not add a duplicate."
+        },
+        {
+          "title": "Search and filter by kind",
+          "text": "Type to search the history. The chips above the cards (All, Text, Links, Images, Files, Code, Colours) narrow it to one kind. In Settings > Clipboard, \"Keep history for\" offers 1 week, 1 month, 3 months or Forever. Pinned items are never removed."
+        },
+        {
+          "title": "Open the shelf and paste",
+          "text": "The shelf is a strip of cards along the bottom of the screen. It is the default way history appears. Shift-Command-V opens it, and you can change that key in Settings > Shortcuts. Drag a card into another app to drop it there.",
+          "steps": [
+            "Press Shift-Command-V.",
+            "Use the left and right arrow keys to pick a card, or press Command-1 to Command-9 to paste the nth card.",
+            "Press Return to paste. Shift-Return pastes as plain text."
+          ]
+        },
+        {
+          "title": "Keys on the shelf",
+          "text": "Command-P pins the card to a pinboard, Command-K keeps it as a note, Space previews it, Command-Delete deletes it, and Tab or Shift-Tab switches between History and your pinboards. Right-click a card for Paste, Paste as Plain Text, Copy, Pin to, Keep as Note and Delete."
+        },
+        {
+          "title": "Plain text by default",
+          "text": "Settings > Clipboard has \"Paste as plain text by default\". When it is on, Shift-Return pastes with formatting instead."
+        }
+      ]
+    },
+    {
+      "id": "list-at-pointer",
+      "title": "List at the pointer",
+      "summary": "An alternative to the shelf: the same history as a compact vertical list that opens next to the mouse pointer. The shelf stays the default.",
+      "symbol": "list.bullet.rectangle",
+      "image": "list.png",
+      "details": [
+        {
+          "title": "Turn it on",
+          "text": "In Settings > Clipboard, set \"History appears as\" to \"List at the pointer\". The change applies the next time the history opens. The URL commands shesha://open-clipboard-list and shesha://open-clipboard-shelf open either style directly.",
+          "image": "settings-clipboard-list.png",
+          "steps": [
+            "Open Settings and choose the Clipboard tab.",
+            "Next to \"History appears as\", choose \"List at the pointer\".",
+            "Press your Open clipboard shortcut (Shift-Command-V by default)."
+          ]
+        },
+        {
+          "title": "Where it opens",
+          "text": "The list opens just below and right of the mouse pointer. Near a screen edge it flips left or up, and it stays on the screen that holds the pointer, clear of the menu bar and Dock. \"List opens at\" can be set to \"The text cursor\" instead. That works only when Accessibility is already allowed; otherwise Shesha falls back to the pointer."
+        },
+        {
+          "title": "Search and kinds",
+          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Pinned clips come first under a Pinned header, then the rest under History. Command-F jumps back to the search field.",
+          "image": "list-search.png"
+        },
+        {
+          "title": "Preview beside the list",
+          "text": "Press the right arrow or Space to open a preview next to the list: a larger image, or the text of the clip with its source app and date. The left arrow closes it.",
+          "image": "list-preview.png"
+        },
+        {
+          "title": "Pasting from the list",
+          "text": "Up and down arrows move, Return pastes, Shift-Return or Option-Return pastes as plain text, Command-1 to Command-9 pastes the nth row, Command-P pins or unpins, Command-K keeps as a note and Delete removes the row. Clicking a row pastes it, and right-clicking gives the same menu as a shelf card. Escape closes the list."
+        },
+        {
+          "title": "Stays out of the way",
+          "text": "The list does not take focus from the app you are typing in. It closes on a click outside, when you switch apps, or after a paste. \"Two lines per clip\" in Settings > Clipboard shows more of each clip.",
+          "image": "list-two-lines.png"
+        }
+      ]
+    },
+    {
+      "id": "pinboards",
+      "title": "Pinboards",
+      "summary": "Named collections for clips you want to keep. Pinned items never expire.",
+      "symbol": "pin",
+      "details": [
+        {
+          "title": "Pin a clip",
+          "text": "Press Command-P on the shelf or the list, or right-click a clip and use Pin to. If you have no pinboard yet, the list makes one for you. In the list, Command-P on a pinned clip unpins it."
+        },
+        {
+          "title": "Make and manage boards",
+          "text": "On the shelf, the + button next to the board tabs adds a pinboard; the context menu also offers New Pinboard…. Boards can be renamed. Deleting a board asks first, and its items move back to History. Use Move to and Unpin in the clip menu to shuffle items between boards."
+        },
+        {
+          "title": "Boards in the list",
+          "text": "The pointer list shows every pinboard's items first under Pinned, then History."
+        }
+      ]
+    },
+    {
+      "id": "paste-stack",
+      "title": "Paste stack",
+      "summary": "Copy several things, then paste them one after another in the order you copied them.",
+      "symbol": "square.stack.3d.up",
+      "image": "paste-stack.png",
+      "details": [
+        {
+          "title": "Start and use it",
+          "text": "Start the stack with Option-Command-S or the menu-bar item Start Paste Stack. A small floating window lists the queue, and it never takes focus from the app you are pasting into.",
+          "steps": [
+            "Start the paste stack.",
+            "Copy the items you want, in order.",
+            "In the target app, press Command-V to paste the first one, then continue. With Accessibility allowed, Shesha moves to the next item itself."
+          ]
+        },
+        {
+          "title": "Without Accessibility",
+          "text": "If Accessibility is not allowed, the window says \"Press ⌘V to paste this one, then click Paste next\". Control-Option-V (Paste next in stack) or the Paste next button then advances the queue."
+        },
+        {
+          "title": "End it",
+          "text": "The stack ends after the last item is pasted. You can also end it from the window's close button or the menu-bar item End Paste Stack."
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "Side notes",
+      "summary": "A panel that slides in from the screen edge with coloured folders, checklists, code blocks and images.",
+      "symbol": "note.text",
+      "image": "notes.png",
+      "details": [
+        {
+          "title": "Open and write",
+          "text": "Option-Command-N opens or closes the panel, and Shift-Command-N starts a new note in the selected folder. The folders are listed down the left side; use the + buttons to add a folder or a note, and the magnifier to search notes."
+        },
+        {
+          "title": "Checklists, code and images",
+          "text": "Notes can hold tick-box checklists, fenced code blocks and pictures. Images show with their caption. Everything is stored as Markdown, so formatting such as bold text is kept."
+        },
+        {
+          "title": "Keep a clip as a note",
+          "text": "Press Command-K on a shelf card or list row, or right-click it and choose Keep as Note."
+        },
+        {
+          "title": "Drag onto the panel",
+          "text": "Drag text, links, images or files to the screen edge and drop them on the panel. A dashed \"Drop to add a note\" area appears, and the drop makes a note."
+        },
+        {
+          "title": "Plain Markdown files",
+          "text": "Each note is a Markdown file in the notes folder you choose, by default ~/Shesha Notes. Folders are plain sub-folders. Edits made in another editor appear in the panel.",
+          "image": "settings-notes.png"
+        },
+        {
+          "title": "Panel options",
+          "text": "In Settings > Notes you can pick the panel side (Right or Left), open the panel when the pointer rests at the screen edge for half a second, and keep the panel open when you switch apps."
+        }
+      ]
+    },
+    {
+      "id": "privacy-settings",
+      "title": "Privacy and settings",
+      "summary": "Shesha skips what should not be recorded, can be paused at any time, and lives in the menu bar, the Dock, or both.",
+      "symbol": "lock.shield",
+      "image": "settings-clipboard.png",
+      "details": [
+        {
+          "title": "What is never recorded",
+          "text": "Items marked concealed or transient by the app that copied them are skipped, and so is anything copied in an ignored app. The ignore list starts with Passwords, 1Password, Keychain Access and Bitwarden. Edit it under \"Never record from\" in Settings > Clipboard, or use Reset to defaults. Turning off \"Ignore items marked as concealed\" lets concealed items in; transient ones are always ignored."
+        },
+        {
+          "title": "Pause and clear",
+          "text": "Pause recording and Clear History… are in Settings > Clipboard and in the menu-bar menu. Clearing asks first and keeps pinned items."
+        },
+        {
+          "title": "Menu bar, Dock, login",
+          "text": "Settings > General can show Shesha in the menu bar, in the Dock, or both. At least one stays on. Launch at login is there too, and opening Shesha again always brings up Settings.",
+          "image": "settings-general.png"
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Shesha keeps your settings, side notes and pinboards in iCloud Drive, in the Vishnu Suite folder, under Shesha, so a new Mac or a reinstall picks them up again. That is: the options in Settings, your shortcuts, the ignore list, Shesha's theme choice, the notes in your notes folder with their small pictures, and your pinboards with the text and pictures pinned to them. Your clipboard history is never uploaded. Neither are file clips, pinned items over 1 MB, the Pause switch, where your notes folder is, the menu-bar and Dock choice or window positions. A new Mac gets the pinboards only while it has none of its own; a notes folder you choose later is filled from iCloud, and choosing it deletes nothing in iCloud. In Settings > General > iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Shesha quietly keeps everything local."
+        },
+        {
+          "title": "Commands by URL",
+          "text": "shesha://open-clipboard, open-clipboard-shelf, open-clipboard-list, open-notes, new-note, toggle-paste-stack, paste-next-in-stack, toggle-pause-recording, clear-history, open-notes-folder and open-settings."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    { "keys": "⇧⌘V", "does": "Open the clipboard history (shelf or list)" },
+    { "keys": "⌥⌘N", "does": "Open or close the notes panel" },
+    { "keys": "⇧⌘N", "does": "New note" },
+    { "keys": "⌥⌘S", "does": "Start the paste stack" },
+    { "keys": "⌃⌥V", "does": "Paste next in stack" },
+    { "keys": "↩", "does": "Paste the selected clip" },
+    { "keys": "⇧↩", "does": "Paste as plain text" },
+    { "keys": "⌘1 to ⌘9", "does": "Paste the nth clip" },
+    { "keys": "⌘P", "does": "Pin or unpin" },
+    { "keys": "⌘K", "does": "Keep the clip as a note" }
+  ],
+  "permissions": [
+    { "name": "Accessibility", "why": "Lets Shesha paste into the app in front and find the text cursor. Without it Shesha only copies and tells you." }
+  ]
+}

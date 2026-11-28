@@ -1,0 +1,194 @@
+{
+  "tagline": "Sakshi is a read-only system monitor that lives in your menu bar and shows CPU, memory, disks, network, battery and sensors.",
+  "sections": [
+    {
+      "id": "menu-bar",
+      "title": "Menu-bar items",
+      "summary": "Sakshi puts one item in the menu bar by default. You can switch to a separate item for each monitor, or use both.",
+      "symbol": "gauge.with.dots.needle.33percent",
+      "image": "menubar-items.png",
+      "details": [
+        {
+          "title": "One Combined item",
+          "text": "By default Sakshi shows a single Combined item. Click it to open a panel with one card for each monitor: CPU & GPU, Memory, Disks, Network, Battery and Sensors. Each card has a headline figure and a small history graph.",
+          "image": "combined-panel.png"
+        },
+        {
+          "title": "Separate items",
+          "text": "Open Settings, then General, then Menu-bar items. Each monitor has a switch. Turn on the ones you want, as separate items, together with Combined or instead of it. If everything is switched off, Combined stays on so you can always reach Sakshi.",
+          "steps": [
+            "Open Settings from the gear icon in any Sakshi panel.",
+            "Choose the General tab.",
+            "In Menu-bar items, switch on a monitor.",
+            "Use the up and down arrows to set the order. The order in the list is the order in the menu bar, left to right."
+          ]
+        },
+        {
+          "title": "Expand a card",
+          "text": "In the Combined panel, click a card to expand it in place. It then shows the full detail of that monitor, the same as its own panel. Click it again to fold it."
+        },
+        {
+          "title": "Item styles",
+          "text": "Each monitor can look different in the menu bar. For example CPU can be a percentage, a usage bar, a mini graph or a bar with a percentage. Pick a style in that monitor's Settings tab, under Menu-bar item. The style is used when the monitor is shown as its own item. The Combined item can be an icon, or an icon with CPU and memory."
+        },
+        {
+          "title": "Right-click menu",
+          "text": "Right-click a menu-bar item, or click it with Control held, to open a small menu: Activity Monitor, Settings…, Check for Updates… and Quit Sakshi."
+        }
+      ]
+    },
+    {
+      "id": "cpu-gpu",
+      "title": "CPU and GPU",
+      "summary": "See how busy the processor and graphics chip are, core by core, and which processes use the most.",
+      "symbol": "cpu",
+      "image": "cpu-panel.png",
+      "details": [
+        {
+          "title": "CPU usage",
+          "text": "Shows total use, split into User (your apps) and System (macOS itself), with a graph of the last 60, 90 or 120 seconds. The graph length is a setting in the CPU tab."
+        },
+        {
+          "title": "Cores",
+          "text": "Draws one ring for each core, grouped by core type, such as Efficiency and Performance cores, as the kernel reports them. Each group also shows its average load."
+        },
+        {
+          "title": "GPU",
+          "text": "Shows GPU utilisation, core count and graphics memory in use. The figures come from the graphics driver's statistics. The GPU card is hidden when a Mac does not provide them."
+        },
+        {
+          "title": "Details and top processes",
+          "text": "Details lists temperature, load average and uptime. Top processes lists the busiest apps, from 3 to 10 of them, as you choose in the CPU tab. In the same tab, CPU figure switches between 0-100% of the CPU and per core, like Activity Monitor. The list is for information only. Sakshi cannot quit a process."
+        },
+        {
+          "title": "Shortcuts to other apps",
+          "text": "The CPU panel has buttons that open Activity, Console and Terminal. The Memory panel has an Activity button."
+        }
+      ]
+    },
+    {
+      "id": "memory-disks",
+      "title": "Memory and disks",
+      "summary": "Watch memory pressure and swap, free space on each disk, and how fast data is read and written.",
+      "symbol": "memorychip",
+      "image": "memory-panel.png",
+      "details": [
+        {
+          "title": "Memory pressure",
+          "text": "Shows memory pressure as a percentage with a word such as Normal, plus memory used and installed. Pressure is the kernel's own measure, the one Activity Monitor graphs."
+        },
+        {
+          "title": "Memory breakdown",
+          "text": "Splits memory into App memory, Wired, Compressed and Cached files, and shows Free memory and Swap used. A list of the top processes by memory follows."
+        },
+        {
+          "title": "Volumes",
+          "text": "The Disks panel lists each volume as Internal or External, with its file system, free space and used space. The free figure is the one Finder shows.",
+          "image": "disks-panel.png"
+        },
+        {
+          "title": "Eject",
+          "text": "External drives that can be ejected get an Eject button. Pressing it asks macOS to unmount and eject that drive. Nothing is ejected unless you press the button. If macOS refuses, for example because a file is open, the panel shows the reason."
+        },
+        {
+          "title": "Disk activity and health",
+          "text": "Activity shows read and write speed with a graph. Health shows the S.M.A.R.T. status of the startup disk, but only when macOS reports it without administrator rights."
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "title": "Network",
+      "summary": "See download and upload speed, data used, Wi-Fi details, local addresses and which apps use the network.",
+      "symbol": "network",
+      "image": "network-panel.png",
+      "details": [
+        {
+          "title": "Speed and data used",
+          "text": "Shows download and upload speed with a graph, and the interface in use, such as en0. Data used shows today and since startup. Today counts from the first moment Sakshi saw the day. In the Network tab you can show speeds in bytes or in bits."
+        },
+        {
+          "title": "Wi-Fi",
+          "text": "Shows band, channel, signal strength and transmit rate. macOS hides the network name unless an app has Location access. Sakshi never asks for Location, so the name shows as Wi-Fi."
+        },
+        {
+          "title": "Addresses and public IP",
+          "text": "Lists the local addresses of your network interfaces. The public IP is not looked up by itself. Press Show public IP and Sakshi makes one request to api.ipify.org, then shows the result with a Copy button."
+        },
+        {
+          "title": "Top processes by traffic",
+          "text": "Lists the apps using the network, measured with the system's nettop tool every few seconds, only while the panel is open. On some Macs this is not available without administrator rights, and the panel then says so."
+        }
+      ]
+    },
+    {
+      "id": "battery-sensors",
+      "title": "Battery and sensors",
+      "summary": "Check battery charge and health, the batteries of Bluetooth devices, temperatures and fan speeds.",
+      "symbol": "battery.100",
+      "image": "battery-panel.png",
+      "details": [
+        {
+          "title": "Battery charge",
+          "text": "Shows the percentage, the state (for example On battery), time remaining or until full, power draw or charging power, and the power adapter rating. A graph shows the last hour. A Mac with no battery says so."
+        },
+        {
+          "title": "Battery health",
+          "text": "Shows condition, maximum capacity, cycle count and battery temperature, where macOS reports them."
+        },
+        {
+          "title": "Bluetooth device batteries",
+          "text": "Lists the battery level of Bluetooth keyboards, mice and trackpads that report one. No Bluetooth permission is needed. Devices that do not report a level are not shown."
+        },
+        {
+          "title": "Temperatures",
+          "text": "The Sensors panel groups readings such as CPU, Battery and Storage, with a colour dot for each. A CPU temperature history graph follows. You can switch between °C and °F in the Sensors tab. This uses interfaces macOS does not document, so it can break on a new macOS version. Readings that are missing or implausible are hidden.",
+          "image": "sensors-panel.png"
+        },
+        {
+          "title": "Fan speeds",
+          "text": "Shows each fan's speed in rpm and its range, if the Mac reports it. Sakshi only reads fan speeds. It has no fan control."
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings and scripting",
+      "summary": "Choose how often Sakshi updates, how it looks, and open it from the shell or Shortcuts.",
+      "symbol": "gearshape",
+      "image": "settings-general.png",
+      "details": [
+        {
+          "title": "Open Settings",
+          "text": "Click the gear icon in any panel, or choose Settings… from the right-click menu, or open sakshi://settings. Opening Sakshi again while it is running also opens Settings."
+        },
+        {
+          "title": "Update interval and login",
+          "text": "General has an Update interval of 1, 2, 3 or 5 seconds for the menu-bar items. Open panels update every second. Launch at login starts Sakshi when you sign in."
+        },
+        {
+          "title": "Colours",
+          "text": "The Colours tab lets you pick colours for User, System, Efficiency cores, Performance cores, Graphs and the second graph line from a row of swatches. Auto follows the theme, and Reset colours clears your picks. Match the menu bar draws the menu-bar items in plain black or white.",
+          "image": "settings-colours.png"
+        },
+        {
+          "title": "Look and Dock icon",
+          "text": "The Look tab sets the suite theme and whether Sakshi also has a Dock icon. At least one of the menu-bar item and the Dock icon always stays on."
+        },
+        {
+          "title": "Links for scripts",
+          "text": "Sakshi answers to sakshi:// links: combined, cpu, memory, disks, network, battery, sensors and settings. For example, sakshi://cpu opens the CPU panel. You can call them from the shell with open, or from Shortcuts."
+        },
+        {
+          "title": "Updates",
+          "text": "About has a Check for Updates… button, and the right-click menu has the same item. The only other network request Sakshi makes is the public IP lookup you start yourself."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Sakshi keeps your settings as a small file in iCloud Drive, in the Vishnu Suite folder, under Sakshi. A new Mac or a reinstall picks them up again: which monitors show and their order, each item's style, graph lengths, process counts, the CPU figure, temperature and speed units, the update interval, your colours, the monochrome choice and Sakshi's theme choice. Network totals for the day, the Dock icon choice and window positions stay on each Mac. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Sakshi quietly keeps everything local."
+        }
+      ]
+    }
+  ],
+  "permissions": []
+}

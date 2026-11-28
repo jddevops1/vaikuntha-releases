@@ -1,0 +1,228 @@
+{
+  "tagline": "A Mac window for the Homebrew you already have: browse, install, update and tidy packages, with every command shown to you before it runs.",
+  "sections": [
+    {
+      "id": "browse",
+      "title": "Browse and search packages",
+      "summary": "Three panes: a sidebar, a list of packages and a detail pane. Installed, Formulae, Casks and Updates are lists; Search looks through Homebrew's whole public catalogue.",
+      "symbol": "square.grid.2x2",
+      "image": "browse-installed.jpg",
+      "details": [
+        {
+          "title": "Search the catalogue",
+          "text": "Choose Search in the sidebar (Command-K) and type a name or a few words. Amrita searches Homebrew's public formula and cask lists on this Mac, so results appear as you type. The first time, it downloads those lists (about 50 MB) and keeps them; they are not fetched more than once in 6 hours unless you press Refresh.",
+          "image": "search.png"
+        },
+        {
+          "title": "Lists, filter and sort",
+          "text": "Installed shows what is on this Mac, Formulae and Casks show the catalogue, and Updates shows what has a newer version. The Filter field narrows the current list and Sort changes its order. The first button in the list header switches between a comfortable and a compact view (View > Compact View, Command-J). Small chips mark each row: brew or cask, dep for a package installed only because something needs it, pinned, snoozed, and old for a deprecated one."
+        },
+        {
+          "title": "The detail pane",
+          "text": "Select a package to see its version, install date, size on disk, licence, source tap and homepage. For an installed package it also says why it is installed: you installed it yourself, or it came in as a dependency of other packages, or nothing needs it any more. Below that are what it depends on, what uses it, any caveats Homebrew printed, and, for a cask, the app it installs with Show in Finder and Open. For a formula, the Dependencies… button opens the full dependency tree, with what needs it, in a sheet."
+        },
+        {
+          "title": "Refresh",
+          "text": "The circular arrow in the list header (File > Refresh, Command-R) reads the installed list and the catalogue again. In Settings > General, \"Refresh the lists every\" sets how often this happens on its own, from 1 to 24 hours."
+        }
+      ]
+    },
+    {
+      "id": "install",
+      "title": "Install, upgrade, remove",
+      "summary": "Install, upgrade, reinstall and uninstall are buttons in the detail pane. Before any of them runs, Amrita shows the exact brew command and what it will affect.",
+      "symbol": "checkmark.shield",
+      "image": "confirm-install.png",
+      "details": [
+        {
+          "title": "You confirm every command",
+          "text": "A sheet titled \"Check this before it runs\" lists the exact command and what it affects, such as the extra dependencies an install will bring in. Nothing starts until you press the confirm button. Removals always ask. Settings > General > Safety has \"Ask before running any command\", which is on by default; turning it off skips the sheet for commands that are not removals. Adopting an app and the commands on the Taps, Services, Brewfile and Cleanup pages always show their own confirmation."
+        },
+        {
+          "title": "A live log while it runs",
+          "text": "After you confirm, a log window shows brew's output line by line and ends with Done or the error. Operations run one at a time in a queue. Activity in the sidebar (Window > Activity, Command-L) lists every operation of this session with its log, and you can cancel one that is still running.",
+          "image": "log-done.png"
+        },
+        {
+          "title": "Uninstall, and --zap for casks",
+          "text": "Uninstall names any installed package that depends on the one you are removing. For a cask, the confirmation has a switch, \"Also remove its support files (--zap)\", which deletes the app's preferences, caches and data and cannot be undone. It is off until you turn it on."
+        },
+        {
+          "title": "Casks that need your password",
+          "text": "Some casks need the administrator password. Amrita announces that in the confirmation and then uses the standard macOS password dialog; Amrita itself never sees the password."
+        },
+        {
+          "title": "Update Homebrew",
+          "text": "The download arrow in the list header, or File > Update Homebrew… (Shift-Command-U), runs brew update after the same confirmation. It refreshes Homebrew's own list of packages and installs nothing."
+        }
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "Updates, pin and snooze",
+      "summary": "The Updates list shows every package with a newer version. Update them one by one or all at once, and hold back the ones you are not ready for.",
+      "symbol": "arrow.up.circle",
+      "image": "updates.jpg",
+      "details": [
+        {
+          "title": "Upgrade one or all",
+          "text": "Each row has an Upgrade button showing the old and new version. \"Update all (n)\" at the top (File > Update All Packages…, Option-Command-U) upgrades everything that is waiting in one command and shows it first. The line next to it says how many packages are pinned or snoozed and so left out. Snoozed updates are not hidden: they sit in their own dimmed group below the waiting ones, marked \"snoozed until\" a date.",
+          "image": "confirm-update-all.png"
+        },
+        {
+          "title": "Pin a formula",
+          "text": "Pin in the detail pane holds a formula at its current version. Update all, the Upgrade buttons and the menu-bar item skip it until you unpin it. Casks cannot be pinned. The Pinned page under Organization lists them, shows which have a newer version waiting, and has an Unpin button.",
+          "image": "pinned.png"
+        },
+        {
+          "title": "Snooze an update",
+          "text": "Snoozing postpones one update without pinning the package. A snoozed package is left out of the Updates count, the menu-bar badge and Update all until the snooze ends. Choose a length from 1 day, 1 week, 2 weeks, 1 month, Until the next version, or Forever. In the Updates list every waiting row has a Snooze menu with those lengths, and a snoozed row has a Wake button; right-click works too. On the Snoozed page, Change picks another length (and adds a day or a week to a dated snooze) and Wake ends it at once.",
+          "image": "snoozed.png"
+        }
+      ]
+    },
+    {
+      "id": "organise",
+      "title": "Organise what you use",
+      "summary": "Favorites, tags and a look at how packages depend on each other. Your marks are kept on this Mac only and never change Homebrew.",
+      "symbol": "tag",
+      "image": "tags.png",
+      "details": [
+        {
+          "title": "Favorites",
+          "text": "Press Favorite in the detail pane, or choose \"Add to Favorites\" in the right-click menu, to star a package. The Favorites page lists them whether or not they are installed, with an Install or Upgrade button on each row."
+        },
+        {
+          "title": "Tags",
+          "text": "Tags are your own labels. The Tags page lists them with a count; select one to rename it, pick one of nine colours, add packages to it from a picker, or delete it. Select several packages in a tag and use \"Also tag as…\" or \"Remove from tag\" to change them together. Deleting a tag removes only the label: no package is touched and nothing changes in Homebrew. The Tag button in a package's detail pane adds a tag to that package."
+        },
+        {
+          "title": "Dependency tree",
+          "text": "On the Organization pages the right pane has three tabs: Details, Dependencies and Orphans. Dependencies shows what the selected package needs and what needs it, as a tree you can expand or collapse. A \"dependency only\" chip marks packages installed just because something else needs them.",
+          "image": "dependencies.jpg"
+        },
+        {
+          "title": "Orphans",
+          "text": "The Orphans tab asks Homebrew (brew autoremove --dry-run) which dependencies nothing installed needs any more. \"Remove … unused\" then shows the exact command and asks you to confirm before it removes anything.",
+          "image": "orphans.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Apps outside Homebrew",
+      "summary": "Compare the apps in your Applications folders with Homebrew's cask catalogue, see which run natively on Apple silicon, and let Homebrew take over apps you installed by hand.",
+      "symbol": "app.badge.checkmark",
+      "image": "adopt-apps.jpg",
+      "details": [
+        {
+          "title": "App Updates",
+          "text": "Lists apps you installed yourself whose cask in Homebrew's catalogue has a newer version. Amrita only compares version numbers: it never downloads or replaces an app. Each row has Open the app (many apps update themselves when they start), Homepage, and \"Adopt and upgrade\", which takes you to Adopt Apps. Apps from the App Store, Apple, Setapp, the Vishnu suite or Homebrew itself are not listed; a count under the list says how many were skipped and why.",
+          "image": "app-updates.jpg"
+        },
+        {
+          "title": "Apple Silicon",
+          "text": "Shows whether each installed formula, cask app and (with the switch on) other app is Native (arm64), Universal or Intel only. It reads only the first bytes of each program and changes nothing. For Intel-only items it says what the catalogue knows about a native build, and whether Rosetta 2 is installed on this Mac. The buttons above the list filter by kind and source.",
+          "image": "apple-silicon.jpg"
+        },
+        {
+          "title": "Adopt Apps",
+          "text": "Lists apps you installed by hand that have a matching cask. \"Certain\" means the app's bundle identifier is the cask's; \"Check\" means only the name matched, and you must tick \"Yes, this is the same app\" first. Adopt runs brew install --cask --adopt: the app stays where it is, and from then on it appears in Installed and updates with everything else. Homebrew only adopts an app identical to the cask's download, so an older app may be refused. A sheet and then the standard command confirmation come first, and nothing runs before you confirm both."
+        }
+      ]
+    },
+    {
+      "id": "manage",
+      "title": "Taps, services and Brewfile",
+      "summary": "Manage extra package sources, background services and whole-Mac setups from three pages under Management.",
+      "symbol": "slider.horizontal.3",
+      "image": "taps.jpg",
+      "details": [
+        {
+          "title": "Services",
+          "text": "Lists the installed formulae that provide a background service, such as databases and web servers, with their state (started, stopped, error), whether they start at login or boot, and a Log button that shows the last 64 KB of the service's log and refreshes every 2 seconds. Start, Stop, Restart and Run once each show the exact brew services command first. A service that runs as root is marked \"needs admin\" and asks for the administrator password.",
+          "image": "services.jpg"
+        },
+        {
+          "title": "Brewfile: save and set up",
+          "text": "Export writes what is installed as a Brewfile. Switches choose whether casks, taps, Mac App Store apps, VS Code extensions and other tools (cargo, npm, go, uv, krew) are included; the App Store and VS Code switches work only if the mas and code commands are found. Preview shows exactly what would be written, and nothing is saved until you choose where.",
+          "image": "brewfile.jpg"
+        },
+        {
+          "title": "Brewfile: check and install",
+          "text": "Choose Brewfile… reads a file and shows what this Mac already has and what installing it would add. Check asks Homebrew whether the Mac matches, and Install runs brew bundle install after a confirmation. A Brewfile is Ruby: if it has lines that are not plain entries, Amrita lists them and will not run the file until you say you have read them."
+        },
+        {
+          "title": "Taps",
+          "text": "Lists the package sources you have: your own taps first, then homebrew/core and homebrew/cask, which are marked built in and cannot be removed. Each tap shows its formula and cask counts and which of your installed packages came from it. Add a tap with user/repo or a GitHub address; Untap… removes one. Both show the command first, and adding warns that a tap can run code. Homebrew will not untap while packages from it are installed, so the sheet offers to uninstall them first."
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "title": "Health and cleanup",
+      "summary": "Ask Homebrew whether anything needs attention, and free disk space safely.",
+      "symbol": "stethoscope",
+      "image": "health.jpg",
+      "details": [
+        {
+          "title": "Health",
+          "text": "Runs brew doctor and shows your Homebrew version, macOS, Xcode and Rosetta 2 status, then the warnings in plain words, with the packages or paths each one affects. \"Show brew's own words\" reveals the original text. Many warnings are harmless on a Mac that works. Any command brew suggests is shown as text to copy: Amrita never runs it for you, and Health itself changes nothing."
+        },
+        {
+          "title": "Cleanup",
+          "text": "Shows the size of Homebrew's download cache and previews what brew cleanup would remove, item by item with sizes. Two options change the command: also remove cache files older than a number of days (--prune), and scrub the cache (-s), which also deletes downloads of versions you still have. Clean Up… shows the command and asks first.",
+          "image": "cleanup.jpg"
+        },
+        {
+          "title": "Unused dependencies and missing ones",
+          "text": "Further down the Cleanup page, the unused dependencies from brew autoremove --dry-run are listed, and Remove Unused… runs brew autoremove after a confirmation. A Check button runs brew missing, which only reads, and lists any installed package that lacks something it needs, with the install command to copy."
+        }
+      ]
+    },
+    {
+      "id": "menubar",
+      "title": "The menu-bar item",
+      "summary": "An optional item in the menu bar that shows how many updates are waiting and lets you act on them without opening the window.",
+      "symbol": "menubar.rectangle",
+      "image": "menubar.png",
+      "details": [
+        {
+          "title": "What the panel shows",
+          "text": "Click the item to see the number of updates waiting (not counting pinned or snoozed ones), each package with its old and new version, an Upgrade button on each, and \"Update all\". Upgrade and Update all open the main window and show the usual confirmation first. Open Amrita, Settings… and Quit Amrita are at the bottom."
+        },
+        {
+          "title": "Snooze from the panel",
+          "text": "The moon button on a row offers 1 day, 1 week, Next version and Forever, with the same effect as snoozing in the window."
+        },
+        {
+          "title": "Background checks",
+          "text": "With \"Check for updates in the background\" on in Settings > General, Amrita runs a read-only brew outdated at the interval you chose. Check now first asks whether to update Homebrew's package list; \"Just check\" skips that. \"Refresh Homebrew in the background\", off by default and found both in Settings > General and in the panel, lets the background check run brew update first; it shows in Activity. \"Notify me when updates are found\" sends a macOS notification with the count; if macOS has not allowed notifications, Settings says so under that switch."
+        },
+        {
+          "title": "Turn it off",
+          "text": "Settings > Appearance > Menu bar and Dock has \"Show in the menu bar\" and \"Show in the Dock\". At least one of them must stay on."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Amrita keeps your settings and your marks as small files in iCloud Drive, in the Vishnu Suite folder, under Amrita. A new Mac or a reinstall picks them up again: how often the lists refresh, the background check, notification and ask-before-running choices, compact view, sort order, Amrita's theme choice, and your favorites, tags with their colours, snoozed updates and snooze rules. The package catalogue, the installed and outdated lists, logs, the menu-bar and Dock choice and window positions stay on each Mac, and nothing Homebrew reports is uploaded. In Settings > Appearance > iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Amrita quietly keeps everything local."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    { "keys": "⌘K", "does": "Search Homebrew" },
+    { "keys": "⌘1 – ⌘4", "does": "Installed, Formulae, Casks, Updates" },
+    { "keys": "⌘F", "does": "Find: jump to the filter field" },
+    { "keys": "⌘R", "does": "Refresh the lists" },
+    { "keys": "⌘J", "does": "Compact view" },
+    { "keys": "⇧⌘U", "does": "Update Homebrew" },
+    { "keys": "⌥⌘U", "does": "Update all packages" },
+    { "keys": "⌘L", "does": "Open Activity" },
+    { "keys": "⌘,", "does": "Settings" }
+  ],
+  "permissions": [
+    { "name": "Administrator password", "why": "Some casks and root-level services need it. Amrita uses the standard macOS password dialog and says so in the confirmation first." },
+    { "name": "Notifications", "why": "Only if you turn on \"Notify me when updates are found\"; macOS asks the first time." }
+  ]
+}

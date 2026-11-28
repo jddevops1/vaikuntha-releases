@@ -1,0 +1,212 @@
+{
+  "tagline": "Screenshots and screen recordings from the menu bar, with an editor for marking them up.",
+  "sections": [
+    {
+      "id": "capture",
+      "title": "Take screenshots",
+      "summary": "Capture an area, a window or a whole screen from the menu bar or with a global shortcut.",
+      "symbol": "camera.viewfinder",
+      "image": "capture-area.png",
+      "details": [
+        {
+          "title": "Area, window and full screen",
+          "text": "Capture Area lets you drag a box on the screen. Capture Window lets you click a window. Capture Fullscreen takes the display the mouse pointer is on. All three are in the menu bar menu and have global shortcuts.",
+          "image": "capture-window.png"
+        },
+        {
+          "title": "Help while you select",
+          "text": "While you drag, a live size label and an optional magnifier show the exact pixels. Press Space to switch between area and window mode. Hold Shift while dragging to keep the box square. Arrow keys nudge the pointer by 1 pixel, or by 10 with Shift. Esc cancels."
+        },
+        {
+          "title": "Freeze the screen first",
+          "text": "In Settings, Screenshots, the option 'Freeze the screen while selecting (keeps open menus in the picture)' freezes the display while you choose. You can also turn off the magnifier and choose whether the cursor appears in screenshots."
+        },
+        {
+          "title": "Previous area and self-timer",
+          "text": "Capture Previous Area repeats the last area you captured. If there is none yet, it opens the normal area picker. Self-Timer Capture lets you pick an area, then waits 3, 5 or 10 seconds before taking it. Set the delay in Settings, Screenshots."
+        }
+      ]
+    },
+    {
+      "id": "scrolling-and-text",
+      "title": "Long pages and text",
+      "summary": "Stitch a scrolling page into one tall image, or copy the text out of any part of the screen.",
+      "symbol": "text.viewfinder",
+      "image": "scrolling.png",
+      "details": [
+        {
+          "title": "Scrolling capture",
+          "text": "Choose Scrolling Capture, select an area or a window, then press Start and scroll slowly. Sudarshana stitches the frames into one tall screenshot and shows the height so far. Press Done to finish. The result is capped at 30,000 pixels tall.",
+          "steps": [
+            "Choose Scrolling Capture from the menu bar, or press the shortcut.",
+            "Drag over the area, or click a window.",
+            "Press Start, then scroll slowly.",
+            "Press Done."
+          ]
+        },
+        {
+          "title": "Auto-scroll",
+          "text": "The Auto-scroll switch in the scrolling bar scrolls the page for you. It needs Accessibility permission. If it is not granted, macOS prompts for it and auto-scroll stays off."
+        },
+        {
+          "title": "Capture text",
+          "text": "Capture Text (OCR) works like an area capture, but copies the recognised text to the clipboard instead of saving an image. Recognition runs on your Mac and detects the language automatically. If nothing is found, you see a 'No text found' notice."
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Record the screen",
+      "summary": "Record an area, a window or a display to video or GIF, with a setup bar to choose sound and on-screen extras first.",
+      "symbol": "record.circle",
+      "image": "record-setup.png",
+      "details": [
+        {
+          "title": "Setup bar",
+          "text": "After you choose what to record, a bar lets you switch between Area, Window and Full screen, set the size, and toggle Microphone, System audio, Clicks, Keystrokes and Cursor. A Countdown switch adds a short wait before recording starts. Press Return for Record video or Option-Return for Record GIF."
+        },
+        {
+          "title": "Video or GIF",
+          "text": "Record Screen makes a video. Record GIF makes an animated GIF. In Settings, Recording you can set the video frame rate (24, 30 or 60 fps), the GIF frame rate (10 to 25 fps) and the GIF maximum size (640 to 1600 px)."
+        },
+        {
+          "title": "While recording",
+          "text": "A small bar shows the elapsed time with pause, stop and discard buttons. The menu bar icon also turns into a stop button, and the Record Screen shortcut stops a recording when pressed again.",
+          "image": "record-bar.png"
+        },
+        {
+          "title": "Show clicks and keystrokes",
+          "text": "Highlight clicks marks each mouse click in the recording. Keystrokes shows the keys you press on screen. Showing keystrokes needs Accessibility permission.",
+          "image": "record-keystrokes.png"
+        }
+      ]
+    },
+    {
+      "id": "annotate",
+      "title": "Mark up screenshots",
+      "summary": "An editor for arrows, text, blur and more, with an optional background around the picture.",
+      "symbol": "pencil.tip.crop.circle",
+      "image": "annotate.png",
+      "details": [
+        {
+          "title": "Tools",
+          "text": "The toolbar has Select / Move, Arrow, Line, Rectangle, Filled Rectangle, Ellipse, Pencil, Highlighter, Text, Counter, Blur, Pixelate, Spotlight and Crop. Each tool also has a single-letter key, shown in its tooltip. Arrows can be Straight or Curved."
+        },
+        {
+          "title": "Hide sensitive details",
+          "text": "Blur and Pixelate cover an area you drag over. Blur has a Strength slider. Spotlight dims everything outside the area you pick.",
+          "image": "annotate-blur.png"
+        },
+        {
+          "title": "Backgrounds",
+          "text": "The Background button opens a panel with Wrap in background, Padding, Corner radius, Shadow, a Backdrop of None, Solid or Gradient, and an Aspect ratio of Auto, 16:9, 4:3 or 1:1.",
+          "image": "annotate-background.png"
+        },
+        {
+          "title": "Finish",
+          "text": "Copy, Save, Save As and Pin are along the bottom. Done copies the result to the clipboard and closes the editor. Command-Z and Shift-Command-Z undo and redo. Annotate Last Capture in the menu bar reopens your latest screenshot in the editor."
+        }
+      ]
+    },
+    {
+      "id": "after-capture",
+      "title": "After you capture",
+      "summary": "A floating thumbnail, pinned screenshots and a history keep your captures within reach.",
+      "symbol": "pin",
+      "image": "quick-access.png",
+      "details": [
+        {
+          "title": "Quick-access thumbnail",
+          "text": "After a capture, a thumbnail appears in a screen corner. Hover to see Copy, Save, Annotate, Pin and a More menu with Save As, Show in Finder and Close. You can drag the thumbnail into another app. In Settings, After Capture you choose the corner and when it closes by itself."
+        },
+        {
+          "title": "What happens automatically",
+          "text": "In Settings, After Capture, four switches control what runs after each capture: show the thumbnail, copy to the clipboard, save automatically, and open the annotation editor."
+        },
+        {
+          "title": "Pin to screen",
+          "text": "Pin keeps a screenshot floating above other windows. Scroll over it to resize, Option-scroll to change opacity, pinch to zoom, and double-click to return to 100 percent. Right-click for Opacity, 'Click-through for 10 s', Close and Close All. Only screenshots can be pinned, not recordings.",
+          "image": "pin.png"
+        },
+        {
+          "title": "History",
+          "text": "Capture History shows screenshots, GIFs and videos with All, Screenshots and Recordings filters. Each item can be copied, saved, annotated, pinned, shown in Finder or deleted. Captures are kept for 7, 30 or 90 days, or forever. Change this in Settings, History.",
+          "image": "history.png"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Shortcuts and scripting",
+      "summary": "Every command has an editable global shortcut and can also be started from a URL.",
+      "symbol": "keyboard",
+      "image": "shortcuts.png",
+      "details": [
+        {
+          "title": "Editable shortcuts",
+          "text": "Settings, Shortcuts lists every command. Click a shortcut, then press the new keys. Esc cancels. Several commands, such as Self-Timer Capture and Record GIF, have no shortcut until you set one. Restore Defaults is at the bottom."
+        },
+        {
+          "title": "URL commands",
+          "text": "Every command can be run with a sudarshana:// URL, for example open sudarshana://capture-area in Terminal. This works from Shortcuts, Raycast and scripts. The names are capture-area, capture-previous-area, capture-fullscreen, capture-window, capture-with-timer, scrolling-capture, capture-text, record-screen, record-gif, stop-recording, toggle-desktop-icons, pin-last-capture, annotate-last-capture, open-history and open-settings."
+        },
+        {
+          "title": "Hide desktop icons",
+          "text": "Hide Desktop Icons in the menu bar hides the icons on your desktop before you capture, and the same item shows them again."
+        },
+        {
+          "title": "Menu bar and Dock",
+          "text": "Settings, General has switches for 'Show in the menu bar' and 'Show in the Dock'. At least one must stay on. With the menu bar item hidden, opening Sudarshana again opens its Settings. The same page sets the save folder, file name prefix, PNG or JPEG, and Launch at login."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Sudarshana keeps your settings as a small file in iCloud Drive, in the Vishnu Suite folder, under Sudarshana. A new Mac or a reinstall picks them up again: file name prefix, PNG or JPEG, what happens after a capture, cursor, magnifier and freeze options, the self-timer, quick-access corner and auto-close, recording and GIF options, history retention, your shortcuts, Sudarshana's theme choice, and the save folder when it is inside your home folder. Your screenshots, recordings and capture history never leave the Mac. Also kept on each Mac: the previous capture area, the microphone you chose, the menu bar and Dock choice, and a save folder on another disk. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Sudarshana quietly keeps everything local."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌃⇧4",
+      "does": "Capture an area"
+    },
+    {
+      "keys": "⌃⇧3",
+      "does": "Capture the full screen"
+    },
+    {
+      "keys": "⌃⇧5",
+      "does": "Capture a window"
+    },
+    {
+      "keys": "⌃⇧1",
+      "does": "Capture the previous area"
+    },
+    {
+      "keys": "⌃⇧2",
+      "does": "Capture text (OCR)"
+    },
+    {
+      "keys": "⌃⇧6",
+      "does": "Record the screen (press again to stop)"
+    },
+    {
+      "keys": "⌃⇧7",
+      "does": "Scrolling capture"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Screen & System Audio Recording",
+      "why": "Required to capture the screen and to record it. macOS asks on the first capture."
+    },
+    {
+      "name": "Microphone",
+      "why": "Only if you turn on microphone audio for a recording."
+    },
+    {
+      "name": "Accessibility",
+      "why": "Only for the keystroke overlay and for auto-scroll in scrolling capture."
+    }
+  ]
+}

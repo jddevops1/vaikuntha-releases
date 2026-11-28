@@ -1,0 +1,149 @@
+{
+  "tagline": "Use a Samsung Galaxy phone from your Mac over Bluetooth: calls, texts, contacts and music, with no cable.",
+  "sections": [
+    {
+      "id": "link",
+      "title": "Link your phone",
+      "summary": "Panchajanya connects to a phone that is already paired with your Mac. It needs no cable, no USB debugging and no app on the phone for calls and texts.",
+      "symbol": "iphone.radiowaves.left.and.right",
+      "details": [
+        {
+          "title": "Pair first, then connect",
+          "text": "Pair the phone in System Settings > Bluetooth. On the phone, allow the Mac to access contacts and messages when it asks. Then choose the phone in the app and click Connect.",
+          "steps": [
+            "Pair the phone in System Settings > Bluetooth",
+            "Allow contacts and messages access on the phone when asked",
+            "Open Panchajanya, choose the phone and click Connect"
+          ]
+        },
+        {
+          "title": "Status at a glance",
+          "text": "The sidebar shows Connected, Connecting or Not connected, plus the phone's signal strength and battery level. A button reloads contacts and texts after reconnecting. A Diagnostics window and log are available if something does not work."
+        },
+        {
+          "title": "More than one phone",
+          "text": "If several phones are paired, you can switch between them from the phone menu in the sidebar. Pair Another Phone… opens Bluetooth settings."
+        },
+        {
+          "title": "Samsung Galaxy only",
+          "text": "The app is built and tested for Samsung Galaxy phones. Other phones may not work."
+        }
+      ]
+    },
+    {
+      "id": "calls",
+      "title": "Calls",
+      "summary": "Answer, decline, end and place calls from the Mac. The sound stays on the phone.",
+      "symbol": "phone",
+      "details": [
+        {
+          "title": "Call audio stays on the phone",
+          "text": "You cannot talk or listen through the Mac. Current macOS does not let an app send call audio to the Mac. Panchajanya controls the call, and you speak and listen on the phone. While a call is active the app says Audio is on the phone."
+        },
+        {
+          "title": "Answer, decline and end",
+          "text": "When the phone rings, the Mac shows an alert and the menu bar menu offers Answer and Decline. During a call it offers End Call. Notifications need your permission."
+        },
+        {
+          "title": "Dial pad and recent calls",
+          "text": "The Calls section has a dial pad where you enter a number, and a Recent list of calls made and received on the phone."
+        }
+      ]
+    },
+    {
+      "id": "texts",
+      "title": "Texts",
+      "summary": "Read and send text messages from the Mac, with limits that come from what the phone shares.",
+      "symbol": "message",
+      "details": [
+        {
+          "title": "Read texts",
+          "text": "The Messages section lists conversations, with a count of unread texts, and lets you search. New texts appear as they arrive."
+        },
+        {
+          "title": "Older texts do not appear",
+          "text": "The phone only shares messages received after you allowed message access to this Mac on the phone. The app keeps them in memory only, so they are gone when you quit."
+        },
+        {
+          "title": "Send a text",
+          "text": "Pick a conversation and type in the composer, or start a new message to any number. Sending uses the phone's message service. If the phone refuses, plain texts of up to 160 characters are sent through the calls link instead. Longer texts are sent in parts."
+        },
+        {
+          "title": "Some senders cannot be answered",
+          "text": "For senders that cannot receive replies, such as some automated numbers, the app says so and does not offer a reply."
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "summary": "Browse the phone's contacts on the Mac and call or text from them.",
+      "symbol": "person.crop.circle",
+      "details": [
+        {
+          "title": "Search and call",
+          "text": "The Contacts section shows the contacts stored on the phone, with a count. Search by name or number, then start a call or a text from a contact."
+        },
+        {
+          "title": "Read only",
+          "text": "The app shows and uses the phone's contacts. It has no screen for editing them."
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Send music to the phone",
+      "summary": "Drop music folders or files onto the app and send them to the phone over Wi-Fi.",
+      "symbol": "music.note",
+      "details": [
+        {
+          "title": "Needs LocalSend on the phone",
+          "text": "This is the one feature that needs an app on the phone: the free LocalSend app, which needs no account. The phone and Mac must be on the same Wi-Fi. Music goes straight from the Mac to the phone, encrypted."
+        },
+        {
+          "title": "Set up",
+          "text": "The Music section has a Phone Setup… guide. It tells you to install LocalSend, keep both devices on the same Wi-Fi and open LocalSend before you send, and to pick your Music folder as LocalSend's save folder. The phone may not answer while it is asleep.",
+          "steps": [
+            "Install LocalSend on the phone",
+            "Keep both devices on the same Wi-Fi and open LocalSend on the phone",
+            "In LocalSend, set the save folder to your Music folder",
+            "In Panchajanya, open Music and enter the phone's address shown in LocalSend"
+          ]
+        },
+        {
+          "title": "Send",
+          "text": "Drop folders or files in, or click Choose… or Add…, then Send to Phone. Folders keep their names. Skip files already sent avoids sending the same files twice. Clear empties the list and Cancel stops a transfer."
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "title": "Menu bar and settings",
+      "summary": "Panchajanya lives in the menu bar by default, and can also show in the Dock.",
+      "symbol": "menubar.rectangle",
+      "details": [
+        {
+          "title": "Menu bar menu",
+          "text": "The menu shows call controls, the number of unread texts, Open Panchajanya, Reconnect and Reload, Diagnostics, Settings…, Check for Updates… and an Open at Login switch."
+        },
+        {
+          "title": "Menu bar, Dock or both",
+          "text": "In Settings you choose whether the app shows in the menu bar, the Dock, or both. At least one stays on. Launching the app again opens its window or Settings."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Panchajanya keeps its few settings as a small file in iCloud Drive, in the Vishnu Suite folder, under Panchajanya. A new Mac or a reinstall picks them up again: the Only send new music option and Panchajanya's theme choice. Nothing about your phone is kept there: no paired phone, Bluetooth address, messages, contacts, call history or record of sent music, and the menu bar and Dock choices and the Wi-Fi address for LocalSend stay on each Mac. In Settings, General, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Panchajanya quietly keeps everything local."
+        },
+        {
+          "title": "Privacy",
+          "text": "Everything stays between the Mac and the phone. There are no accounts and no telemetry. The diagnostics log is kept on the Mac and records counts and protocol events only, never message text, contact names or phone numbers."
+        }
+      ]
+    }
+  ],
+  "permissions": [
+    {"name": "Bluetooth", "why": "To connect to your paired phone for calls, contacts and texts."},
+    {"name": "Local Network", "why": "To find your phone on the Wi-Fi network when sending music."},
+    {"name": "Notifications", "why": "To alert you when the phone rings."}
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "tagline": "One window to read about each app in the suite, install it, and keep it up to date.",
+  "sections": [
+    {
+      "id": "apps",
+      "title": "Browse and install apps",
+      "summary": "The window opens on a sidebar of every app in the suite and the page of the one you chose. Its main button is Install, Update or Open.",
+      "symbol": "sidebar.left",
+      "image": "apps.png",
+      "details": [
+        {
+          "title": "The sidebar",
+          "text": "Every app has a row with its icon and a small mark on the right: a green dot when it is up to date, an Update tag when a newer version is waiting, a hollow ring when it is not installed, and a spinner while it installs. Apps with an update come first, then installed apps, then the rest. The window opens on the app you looked at last, or on the first app with an update waiting. The up and down arrow keys move through the list. At the bottom, the summary counts the apps, how many are installed and how many have updates, and shows when the last check was made."
+        },
+        {
+          "title": "Install an app",
+          "text": "Press Install at the top right of the app's page. Vaikuntha downloads the app, checks its size and checksum, checks that it is correctly signed and that its name, bundle identifier and version match the catalogue, then puts it in the install folder. No account is needed. An app that has no released version yet shows a disabled Install button.",
+          "steps": [
+            "Choose the app in the sidebar.",
+            "Press Install at the top right of its page.",
+            "Wait for Downloading, Checking signature and Installing to finish.",
+            "Press Open in the same place."
+          ]
+        },
+        {
+          "title": "Welcome screen",
+          "text": "The first time it runs, Vaikuntha offers a Welcome sheet that checks macOS version, whether the download page can be reached and whether the install folder can be written to, and lets you tick several apps to install at once. Open it again from Help, Welcome…."
+        },
+        {
+          "title": "Where apps go",
+          "text": "Choose Vaikuntha under This app in the sidebar: its page names the install folder. Change it in Settings with Install location, Change…."
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Features pages and search",
+      "summary": "Every app has a Features page with a guide: large cards for each area, then the details with pictures.",
+      "symbol": "text.book.closed",
+      "image": "features.png",
+      "details": [
+        {
+          "title": "Read about an app first",
+          "text": "Select an app in the sidebar and the Features tab shows a card for each area of the app, with a picture and a short summary. Click a card to open that area. Apps you have not installed can be read the same way. The Details tab next to it keeps the version list, release notes and settings for that app."
+        },
+        {
+          "title": "An opened section",
+          "text": "A section shows its summary, a large picture and a list of details. Click a detail to expand it for the text, numbered steps and picture. Use Features in the breadcrumb at the top to go back to the cards. Some apps also have a Shortcuts card and a Permissions it asks for card.",
+          "image": "section.png"
+        },
+        {
+          "title": "Pictures full size",
+          "text": "Click any picture to see it large. Press Esc or click anywhere to close it. The left and right arrow keys, or the arrow buttons, move through the pictures of that section."
+        },
+        {
+          "title": "Search features",
+          "text": "Type in Search features… at the top of the sidebar, or press the shortcut for View, Search Features…. Results list matching sections and details across all apps and replace the page on the right. Click one to open it. Press Esc in the field to clear it.",
+          "image": "search.png",
+          "steps": [
+            "Press ⌘F.",
+            "Type a word such as record or clipboard.",
+            "Click a result to jump to that detail."
+          ]
+        },
+        {
+          "title": "When a guide is missing",
+          "text": "If an app has no guide yet, the page lists what the app does instead. If the guide cannot be loaded, you can try again; a copy saved earlier is shown when you are offline."
+        }
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "Keep apps up to date",
+      "summary": "Vaikuntha checks for new versions, shows what changed, and installs updates when you ask or automatically.",
+      "symbol": "arrow.triangle.2.circlepath",
+      "details": [
+        {
+          "title": "Check and update",
+          "text": "Press Check Now at the bottom of the sidebar to look for new versions. An Update tag beside an app marks an update. Press Update at the top right of that app's page, or Update All in the sidebar to go through them one after another; its number says how many are waiting. Settings, Check for updates sets the automatic check to Hourly, Daily or Weekly."
+        },
+        {
+          "title": "Release notes",
+          "text": "The Details tab of an app lists what is new in the latest version and shows the most recent versions with their dates.",
+          "image": "details.png"
+        },
+        {
+          "title": "Update automatically",
+          "text": "Turn on Install updates automatically in Settings, then use the Update automatically switch on an app's Details tab to choose which installed apps are updated without asking."
+        },
+        {
+          "title": "Roll back",
+          "text": "With Keep the previous version of each app so you can roll back on in Settings, the Details tab lists the kept copy with a Roll Back button. Turning the setting off stops copies being kept after each install or update."
+        },
+        {
+          "title": "Vaikuntha updates itself",
+          "text": "Settings has a Check button next to the version of Vaikuntha. The menu has Check for Updates…. It uses the same signed download as the other apps."
+        }
+      ]
+    },
+    {
+      "id": "manage",
+      "title": "Open and remove apps",
+      "summary": "Installed apps can be opened from their page, and shown in Finder, rolled back or moved to the Trash from the menu beside the button.",
+      "symbol": "tray.full",
+      "details": [
+        {
+          "title": "Open and show in Finder",
+          "text": "Press Open at the top right of an installed app's page. The ellipsis menu beside it has Show in Finder, Roll Back and Uninstall…, and the Details tab has the same actions.",
+          "image": "details.png"
+        },
+        {
+          "title": "Uninstall",
+          "text": "Uninstall… in that menu, or on the Details tab, asks you to confirm, then moves the app to the Trash. The app's own settings are kept."
+        },
+        {
+          "title": "Open from other places",
+          "text": "The vaikuntha:// address works from Terminal, Shortcuts or a link: vaikuntha://open, vaikuntha://check, vaikuntha://app/kala to show an app, and vaikuntha://install/kala to start installing it."
+        }
+      ]
+    },
+    {
+      "id": "menu-bar",
+      "title": "Menu bar item",
+      "summary": "A small menu in the menu bar shows waiting updates and opens the apps you have installed.",
+      "symbol": "menubar.rectangle",
+      "details": [
+        {
+          "title": "What the menu shows",
+          "text": "The menu lists apps with updates, with Update All, then an Open list of your installed apps, then Open Vaikuntha, Check Now, Settings…, Check for Updates… and Quit Vaikuntha. The icon carries a badge while updates are waiting."
+        },
+        {
+          "title": "Menu bar and Dock",
+          "text": "In Settings, Show in the menu bar and Show in the Dock choose where Vaikuntha lives. At least one stays on. Launching Vaikuntha again, or clicking its Dock icon, reopens the main window."
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "summary": "A single page of switches for checking, installing, theme and where things are kept.",
+      "symbol": "gearshape",
+      "image": "settings.png",
+      "details": [
+        {
+          "title": "Updates and login",
+          "text": "Choose how often to check, whether updates install automatically, whether Vaikuntha opens at login and whether the previous version of each app is kept. Open at login is offered for Vaikuntha only, because macOS gives an app no public way to set another app's login item."
+        },
+        {
+          "title": "Theme",
+          "text": "The Theme row picks a look for Vaikuntha or follows the theme shared by all the apps in the suite, and sets whether light and dark follow the system."
+        },
+        {
+          "title": "Install location and downloads",
+          "text": "Install location shows the folder apps are installed into and lets you change it. Downloads from shows the address of the suite's release page."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Vaikuntha keeps its settings as a small file in iCloud Drive, in the Vishnu Suite folder, under Vaikuntha. A new Mac or a reinstall picks them up again: how often to check, installing updates automatically, keeping the previous version, which apps update automatically, and Vaikuntha's theme choice. The install folder, the app you viewed last, the menu bar and Dock choices and the record of what is installed stay on each Mac. In Settings, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Vaikuntha quietly keeps everything local."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌘F",
+      "does": "Search features"
+    },
+    {
+      "keys": "⌘1",
+      "does": "Show the apps"
+    },
+    {
+      "keys": "⌘R",
+      "does": "Check now"
+    },
+    {
+      "keys": "⌘,",
+      "does": "Open Settings"
+    },
+    {
+      "keys": "⌘0",
+      "does": "Show the Vaikuntha window"
+    }
+  ]
+}

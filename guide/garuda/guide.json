@@ -1,0 +1,237 @@
+{
+  "tagline": "A menu-bar app that changes how your Mac looks, feels and locks.",
+  "sections": [
+    {
+      "id": "look",
+      "title": "A look for your Mac",
+      "summary": "A look profile is a saved set of Mac settings, such as wallpaper, light or dark and Dock. Apply one from the menu bar, on a schedule, or with a shortcut. Every setting in a profile is optional.",
+      "symbol": "paintbrush",
+      "image": "look-background.png",
+      "details": [
+        {
+          "title": "Profiles and Before Garuda",
+          "text": "Garuda starts with three profiles: Work, Evening and Presentation. Open Look… in the menu-bar menu to edit them, add your own, duplicate or delete them. Press the play button to apply the selected profile. Each setting has a circle: filled means the profile sets it, empty means it leaves it as it is. Before the first change, Garuda saves your current settings as Before Garuda. Choose Restore Before Garuda in the menu to put them back."
+        },
+        {
+          "title": "Wallpaper",
+          "text": "On the Background tab, pick System to leave the wallpaper alone, or Garuda to let the profile set it. You can choose a built-in gradient, a picture of your own (Add an image…), or a solid colour. The wallpaper is set for the current Space of each screen only, because macOS has no public way to set every Space."
+        },
+        {
+          "title": "System settings",
+          "text": "The System tab sets Appearance (Light, Dark or Auto), Liquid Glass, Theme Color, Icon and Widget Style, Folder Color, Stage Manager, Show Widgets, Show Icons, Dock auto-hide, size, magnification and position, and Auto Hide Menu Bar. Some apps pick up a new theme colour only after they are relaunched. Finder and the Dock restart briefly for some changes. Hidden desktop icons are covered by Garuda, so they come back when Garuda quits. Switching between light and dark needs Automation permission for System Events.",
+          "image": "look-system.png"
+        },
+        {
+          "title": "Sound, display, Focus, hot corners and Finder",
+          "text": "The Tools tab can set the sound output device, volume and mute, Night Shift and brightness, hot corners, and two Finder options (show hidden files, show all file extensions). It can also run a Shortcuts shortcut when the profile starts and another when it ends, for example to turn a Focus on or off. A setting this Mac cannot do is shown as not available with a reason. Brightness works on the built-in display only. Night Shift depends on the display.",
+          "image": "look-tools.png"
+        },
+        {
+          "title": "Apps to open and quit",
+          "text": "The Apps tab lists apps to open and apps to quit when the profile is applied. Apps are asked to quit politely, so they may ask you to save first. Garuda and Vaikuntha are never quit."
+        },
+        {
+          "title": "Schedule",
+          "text": "In the Tools tab, each profile can be applied manually, at a time, at sunrise or at sunset, on the days you pick. Schedules run only when you switch on Switch profiles on schedule in Settings > Schedule. Sunrise and sunset are worked out on the Mac from the place, latitude, longitude and time zone you enter there (the default is Hyderabad). No location permission is used.",
+          "image": "schedule.png"
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Typing effects, Sky and sound",
+      "summary": "Draw small effects at the text caret as you type, add a soft layer over the desktop called Sky, and play synthesised key sounds. All of it is set in Settings > Effects.",
+      "symbol": "sparkles",
+      "image": "effects-picker.png",
+      "details": [
+        {
+          "title": "Typing effects",
+          "text": "Pick one of 16 effects: Confetti, Bubbles, Flowers, Hearts, Notes, Lanterns, Balloons, Gold Dust, Sparks, Stardust, Star Fireworks, Tiny Sparks, Fireworks, Flames, Rift or Lotus petals. The preview at the top of Settings > Effects has a field you can type in. Options are Color (Colorful or One color), Trail (Off, Underline or Glow under the last letters), Intensity (Calm, Normal or Strong), Celebrate milestones (a bigger burst at 50, 100, 250 and 500 keys in a row), a combo counter, and Dim other windows while you type. Turn effects on or off with Typing Effects in the menu or with the shortcut. They need Accessibility and Input Monitoring. Garuda never records which keys you press."
+        },
+        {
+          "title": "Where effects run",
+          "text": "Under Where they run, choose Everywhere except password managers and terminals, or Only in the apps I choose. Password managers, terminals and secure input fields are always skipped."
+        },
+        {
+          "title": "Sky",
+          "text": "Sky is a layer of slow drifting particles over the desktop: Starfield, Spring, Wind, Autumn, Snow, Rain, Raindrops, Sunlight, Bubbles, Hearts, Lanterns, Balloons, Fireflies, Fireworks, or Match the effect. It does not take clicks or keystrokes. You can set its intensity (Light, Normal or Heavy), dim the desktop behind it, and choose whether it shows in screenshots (hidden by default). It pauses for Reduce Motion, a locked or sleeping screen, optionally on low battery (below 20 %), and by default when a full-screen app is in front. Choose it in Settings > Effects or in the menu under Typing Effects.",
+          "image": "sky-options.png"
+        },
+        {
+          "title": "Always show the sky or only while typing",
+          "text": "With Always show the sky on, the layer stays on screen. With it off, the sky fades in while you type and fades out after a pause, which needs typing effects to be on.",
+          "image": "sky-fireflies.png"
+        },
+        {
+          "title": "Key sounds",
+          "text": "Choose a keyboard sound: Classic, or one of nine synthesised keyboards (Blue, Brown, Red, Buckling Spring, Topre, Cream, Typewriter, Laptop, Bubble), each with separate key-down and key-up sounds. Use the play button to hear one and the slider for volume. Import a sound pack… copies a folder of your own .wav, .aiff or .m4a files into Garuda. Sounds stay quiet while a call or dictation is using the microphone.",
+          "image": "sound-packs.png"
+        },
+        {
+          "title": "Focus dim",
+          "text": "Focus Dim fades everything except the front window. Turn it on with Focus Dim in the menu or with the shortcut, and set how strong it is in Settings > Effects (default 55 %)."
+        },
+        {
+          "title": "Blur other windows",
+          "text": "Blur other windows softly blurs and dims everything except the front app, so the app you are using stands out. It is off by default. Turn it on in Settings > Effects, from Typing Effects > Blur other windows in the menu, or with garuda://effect/blur-others. Blur and Dim set how strong it is. Add apps under Not while these apps are in front to switch it off while you use them. Clicks pass straight through it, and it shows up in screenshots. If this Mac does not let Garuda place the layer behind another app's window, Garuda dims the screen instead and leaves the front windows clear."
+        }
+      ]
+    },
+    {
+      "id": "quick-actions",
+      "title": "Quick actions and Keep Awake",
+      "summary": "A short list of one-click actions in the menu bar, each also available as a shortcut or a link. Keep Awake is the main one. Two always-on items on the same page are Tweaks: new, still being tested.",
+      "symbol": "bolt",
+      "image": "quick-actions.png",
+      "details": [
+        {
+          "title": "The Quick actions menu",
+          "text": "The menu has a Quick actions section. By default it shows Keep Awake, Sleep Displays, Start Screen Saver, Mute Sound, Mute Microphone, Minimise All Windows, Isolate Front Window and Show Desktop. Go to Settings > Tweaks > Quick actions to show or hide each action and change the order. Others you can add there are True Tone, Grayscale, Function Keys, Hide All Windows, Minimise All Except Front, Auto-quit Inactive Apps and New Text File Here."
+        },
+        {
+          "title": "Keep Awake",
+          "text": "Keep Awake stops your Mac from sleeping. Choose Quick actions > Keep Awake in the menu, then pick Indefinitely, 10 minutes, 30 minutes, 1 hour, 2 hours, 4 hours, Until a time…, or While the front app is running. Keep the display on too decides whether the screen stays lit. Choose Stop now to end it."
+        },
+        {
+          "title": "Keep Awake with the lid closed (Tweak: new, still being tested)",
+          "text": "Under Always on in Settings > Tweaks > Quick actions, the tweak Also when the lid is closed keeps the Mac awake with the lid shut. It asks for your administrator password, always ends by itself, and is never longer than 8 hours. You can set a default length, a battery level to stop at, and whether the display stays on. This is new and still being tested."
+        },
+        {
+          "title": "Window actions",
+          "text": "Minimise All Windows minimises every standard window, Isolate Front Window hides the other apps and minimises the other windows of the front app. Minimise All Except Front minimises every window except the focused one. Hide All Windows hides the apps. Minimising needs Accessibility. Garuda, Vaikuntha, Finder and system UI are never hidden."
+        },
+        {
+          "title": "System toggles",
+          "text": "Mute Sound and Mute Microphone mute the default device, or set its volume to 0 when the device has no mute control. Sleep Displays turns the screens off now. Start Screen Saver starts it. Function Keys switches F1 to F12 between standard and special keys, and macOS may need a log out to apply it. True Tone, Grayscale and Show Desktop use unofficial macOS interfaces, so they can stop working after a macOS update, and True Tone works only on displays that support it."
+        },
+        {
+          "title": "Auto-quit inactive apps (Tweak: new, still being tested)",
+          "text": "This tweak quits or hides apps you add after they have been in the background for a set time (5 minutes up to 8 hours). It asks apps to quit politely, never touches Garuda, Vaikuntha or Finder, and skips apps that are keeping the Mac awake, for example while playing audio. The last 20 actions are listed in its options. You can turn it on in Settings > Tweaks > Quick actions. This is new and still being tested."
+        }
+      ]
+    },
+    {
+      "id": "tweaks",
+      "title": "Tweaks (new, still being tested)",
+      "summary": "Small changes to windows, the Dock, the keyboard and Finder, each off until you switch it on in Settings > Tweaks. Tweaks are new, still being tested, and some are unavailable on some Macs.",
+      "symbol": "slider.horizontal.3",
+      "image": "tweaks-list.png",
+      "details": [
+        {
+          "title": "How Tweaks work (new, still being tested)",
+          "text": "Every tweak is off until you switch it on, and turning it off puts everything back. Anything that quits, hides or closes works only on apps you choose, and never on Garuda, Vaikuntha, Finder or system UI. Most tweaks need Accessibility and Input Monitoring, and the page shows a Needs chip with an Allow button. They are new and still being tested."
+        },
+        {
+          "title": "Dock clicks (new, still being tested)",
+          "text": "Dock click cycles windows brings the next window of the active app forward when you click its Dock icon. Dock click restores minimised windows un-minimises all windows of an app when you click its icon. Both can work everywhere or only in apps you choose. New and still being tested."
+        },
+        {
+          "title": "Window buttons and quitting (new, still being tested)",
+          "text": "Green button fills the screen instead of entering full screen (Option-click keeps the system behaviour). Red button quits or hides the app when its last window closes, for apps you choose, with an optional puff of smoke and an option to hide instead of quit. Accidental-quit guard makes you hold Command-Q or press it twice before an app quits. Confirm before closing a window asks first in apps you choose. Quits are polite, so unsaved work still asks. New and still being tested."
+        },
+        {
+          "title": "Caps Lock and Finder helpers (new, still being tested)",
+          "text": "Caps Lock without delay makes Caps Lock act at once instead of needing a slightly long press, and ends at restart. Paste an image into Finder as a file saves a copied image as a PNG with Command-V. Cut and Paste to move files lets you press Command-X, then Command-V in Finder to move files. New Text File here creates Untitled.txt in the open folder with a key combination you choose (Control-Option-N, Control-Shift-N or Option-Shift-Command-N) or with New Text File Here from the menu. These work only when a Finder folder window is in front. New and still being tested."
+        },
+        {
+          "title": "Files and Dock helpers (new, still being tested)",
+          "text": "DMG app installer offers to move the app from a mounted disk image to Applications, eject it and trash the image. Lowercase file extensions in Downloads renames new finished downloads, so .JPG becomes .jpg, keeps the last 20 renames and can undo the latest. Dock spacers adds or removes blank spacers in the Dock with buttons in its options, and the Dock restarts each time. New and still being tested."
+        },
+        {
+          "title": "Not available (new, still being tested)",
+          "text": "Close windows from Mission Control and Finder sidebar separators are listed but cannot be switched on. Garuda found no reliable way to do either on macOS, and the page shows the reason."
+        }
+      ]
+    },
+    {
+      "id": "lock",
+      "title": "Cat Mode and Cleaning Mode",
+      "summary": "Lock the keyboard while a cat walks on it, or lock everything while you wipe the screen. Both need Accessibility and Input Monitoring and can always be ended from the keyboard.",
+      "symbol": "lock",
+      "image": "cat-mode.png",
+      "details": [
+        {
+          "title": "Cat Mode",
+          "text": "Cat Mode locks the keyboard, leaves the screen on and lets the pointer work. Start it with Cat Mode in the menu or with the shortcut. A small panel shows how many key presses were blocked. Hold both Command keys for 3 seconds, or hold the Hold to unlock button, to unlock."
+        },
+        {
+          "title": "Cleaning Mode",
+          "text": "Cleaning Mode turns the screen black and locks the keyboard and trackpad so you can wipe them. Start it with Cleaning Mode in the menu. It ends by itself after 5 minutes by default. You can change that between 1 and 15 minutes in Settings > General. It also ends if the key lock stops working. Hold both Command keys for 3 seconds to finish early.",
+          "image": "cleaning-mode.png"
+        },
+        {
+          "title": "If the lock does not start",
+          "text": "Both modes need Accessibility and Input Monitoring. After allowing Input Monitoring you may need to quit and reopen Garuda. Settings > Permissions shows the state of each permission."
+        }
+      ]
+    },
+    {
+      "id": "menu-and-links",
+      "title": "Default browser, shortcuts and links",
+      "summary": "Switch the default browser from the menu, use global shortcuts, and control Garuda from other apps with garuda:// links.",
+      "symbol": "globe",
+      "details": [
+        {
+          "title": "Default browser",
+          "text": "The menu lists your installed browsers under Default Browser. Choose one to make it the default for web links. macOS shows its own confirmation dialog. If you switch on Confirm the default-browser dialog for me in Settings > General and allow Accessibility, Garuda presses the button for you, only in that dialog. A look profile can also set a browser (Tools tab, Browser and typing)."
+        },
+        {
+          "title": "Menu bar and Dock",
+          "text": "Garuda lives in the menu bar. Settings > General lets you choose whether it shows in the menu bar, the Dock or both, and at least one stays on. Opening Garuda again always brings up Settings. Launch at login is also in Settings > General. Settings open from Settings… in the menu (Command-comma)."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Garuda keeps your settings as small files in iCloud Drive, in the Vishnu Suite folder, under Garuda. A new Mac or a reinstall picks them up again: typing effects, sky and sound-pack choices, Blur other windows and Focus dim, the schedule and the place its sunrise and sunset use, shortcuts, the Quick actions menu layout, Tweak switches and options, Cleaning Mode minutes, Garuda's own theme, your look profiles with their schedules, the pictures you added to the Look page (as locations), and the theme you chose for each of the other apps. Wallpaper picture files are not copied: a picture that is missing on the other Mac is reported when that profile is applied. Left on each Mac: the Before Garuda snapshot, which profile was applied last, a profile's sound output, Keep Awake with the lid closed (it needs your administrator password), Tweak logs and backups, licence acceptance, permissions, window positions and the menu bar and Dock choice. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. Before a profile list from iCloud replaces this Mac's, the old file is saved in Application Support, Garuda, Backups. If iCloud Drive is off on the Mac, Garuda quietly keeps everything local."
+        },
+        {
+          "title": "Shortcuts",
+          "text": "Settings > Shortcuts lets you set a global shortcut for profiles, typing effects, Focus Dim, Cat Mode, Cleaning Mode, each quick action and each tweak. Four have a default, listed below. Cleaning Mode has none."
+        },
+        {
+          "title": "garuda:// links",
+          "text": "Other apps, scripts and Shortcuts can use links such as garuda://switch-profile?profile=Evening, garuda://next-profile, garuda://restore, garuda://typing-effects, garuda://focus-dim, garuda://cat-mode, garuda://cleaning-mode, garuda://default-browser?bundle=com.apple.Safari, garuda://profiles, garuda://settings, garuda://action/<id> for a quick action, garuda://tweak/<id>?on=1 for a tweak, and garuda://effect/<id>, garuda://sky/<id> or garuda://sound/<id> for typing effect options."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌃⌥P",
+      "does": "Switch to the next look profile"
+    },
+    {
+      "keys": "⌃⌥T",
+      "does": "Turn typing effects on or off"
+    },
+    {
+      "keys": "⌃⌥D",
+      "does": "Turn Focus Dim on or off"
+    },
+    {
+      "keys": "⌃⌥K",
+      "does": "Start Cat Mode"
+    },
+    {
+      "keys": "⌘,",
+      "does": "Open Settings (while the menu is open)"
+    },
+    {
+      "keys": "Hold both ⌘ for 3 seconds",
+      "does": "End Cat Mode or Cleaning Mode"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Accessibility",
+      "why": "Finds the text caret for typing effects, locks the keyboard in Cat Mode and Cleaning Mode, confirms the default-browser dialog, and lets some tweaks and window actions work."
+    },
+    {
+      "name": "Input Monitoring",
+      "why": "Sees that a key went down, for typing effects, the key lock and most tweaks. Garuda never records which keys you press."
+    },
+    {
+      "name": "Automation (System Events)",
+      "why": "Switches between light and dark appearance when a look profile asks for it. Finder helpers and tweaks also ask Finder to do things for you."
+    }
+  ]
+}

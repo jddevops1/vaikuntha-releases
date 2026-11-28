@@ -1,0 +1,202 @@
+{
+  "tagline": "A Markdown reader that also edits: clean reading, a library of your folders, live reload, Quick Look and export.",
+  "sections": [
+    {
+      "id": "reader",
+      "title": "A clean reading view",
+      "summary": "Markdown files open as a typeset page, not as source. Edit and Split are one click away when you want to change something.",
+      "symbol": "book",
+      "image": "reader.jpg",
+      "details": [
+        {
+          "title": "What it renders",
+          "text": "CommonMark with GitHub tables, task lists, strikethrough, autolinks and footnotes. Front matter shows as a small table at the top. Callouts (Note, Tip, Important, Warning, Caution) are drawn as coloured boxes, and code blocks are coloured by language."
+        },
+        {
+          "title": "Maths and diagrams",
+          "text": "Maths written in TeX is typeset, inline and as display equations. Mermaid code blocks are drawn as diagrams. If a diagram cannot be drawn, a note says so and the source stays visible.",
+          "image": "maths.jpg"
+        },
+        {
+          "title": "Tick tasks in the page",
+          "text": "Click a task-list box in the reading view and Vyasa writes the change back to the Markdown file."
+        },
+        {
+          "title": "Raw HTML is made safe",
+          "text": "Raw HTML in a document is sanitised, so scripts and event handlers do not run, and unsafe links and data: images are blocked. Pictures hosted on the web are not loaded unless you allow it; a bar says how many were held back and offers Load Remote Images.",
+          "image": "safe-html.jpg"
+        },
+        {
+          "title": "Find in the document",
+          "text": "Command-F opens a find bar. Command-G and Shift-Command-G go to the next and previous match. It searches the page in Read, and the text in Edit. In Read the bar shows where you are, for example 3 of 17."
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Library of your folders",
+      "summary": "Add the folders where your Markdown lives and browse or search all of it from the sidebar. Vyasa only reads folders you add.",
+      "symbol": "books.vertical",
+      "image": "library-tree.png",
+      "details": [
+        {
+          "title": "Add folders",
+          "text": "Use File > Add Folder to Library… (Shift-Command-O), the folder button in the sidebar, or Settings > Library, where you can also Remove a folder, Add iCloud Drive and Rescan Now. iCloud files that are not downloaded yet are skipped until macOS has them.",
+          "steps": [
+            "Press Shift-Command-O.",
+            "Choose a folder.",
+            "Its Markdown files appear under All Files."
+          ]
+        },
+        {
+          "title": "Search names and text",
+          "text": "The search field finds file names, first headings and text inside the files. Results show a snippet of the match.",
+          "image": "library-search.png"
+        },
+        {
+          "title": "List, tree and sort",
+          "text": "All Files shows a list with each file's folder, or a tree of your folders using the list button in the sidebar header. The arrows menu sorts by Recent, Name or Modified. The Recents tab lists files you opened lately, and File > Open Recent keeps a menu of them."
+        },
+        {
+          "title": "Open in tabs",
+          "text": "Right-click a file for Open, Open in New Tab, Reveal in Finder and Copy Path. Documents open in native macOS tabs; Command-T opens a new one. Command-Option-1 shows or hides the library."
+        }
+      ]
+    },
+    {
+      "id": "outline",
+      "title": "Outline and live reload",
+      "summary": "Jump around a long document by its headings, and watch the page update when another program changes the file.",
+      "symbol": "list.bullet.indent",
+      "image": "outline.png",
+      "details": [
+        {
+          "title": "Outline pane",
+          "text": "Command-Option-2 shows the headings of the open file, indented by level, with a count at the top. Click one to scroll there, in the reader or the editor. The current section is highlighted as you scroll."
+        },
+        {
+          "title": "Live reload",
+          "text": "Vyasa watches the open file. When it is saved by another program, the view refreshes by itself. A slow check of date and size also catches editors that replace the file in one step."
+        },
+        {
+          "title": "If both sides changed",
+          "text": "If the file changes on disk while you have edits that are not saved, Vyasa asks: Keep My Version or Load Disk Version. If you load the disk version, your text is saved first, so nothing is dropped."
+        },
+        {
+          "title": "Word count and reading time",
+          "text": "The bar under the page shows words, minutes to read, tasks and diagrams."
+        }
+      ]
+    },
+    {
+      "id": "editor",
+      "title": "Editor and split view",
+      "summary": "A plain-text editor with a formatting bar, autosave, and an optional side-by-side preview.",
+      "symbol": "square.and.pencil",
+      "image": "editor.jpg",
+      "details": [
+        {
+          "title": "Read, Edit, Split",
+          "text": "The switch in the header changes the view. Command-E toggles Edit, and Shift-Command-E shows the editor and preview together. The editor shows Markdown syntax in colour. Settings > Reading offers to open files in the editor from the start.",
+          "steps": [
+            "Open a file.",
+            "Press Command-E to edit, or Shift-Command-E for the split view.",
+            "Press Command-E again to go back to reading."
+          ]
+        },
+        {
+          "title": "Split view scrolls together",
+          "text": "In Split, the preview follows where you are in the text.",
+          "image": "split.jpg"
+        },
+        {
+          "title": "Formatting bar and shortcuts",
+          "text": "The bar under the editor has a paragraph style menu and buttons for bold, italic, strikethrough, highlight, inline code, link, bulleted, numbered and task lists, quote, callout and code block. The same commands are in the Format menu. Bold is Command-B, italic Command-I and link Command-K."
+        },
+        {
+          "title": "Autosave",
+          "text": "With Autosave on (the default setting in Settings > Editor), Vyasa writes the file about a second after you stop typing, and the header shows Saved. Command-S saves at once. Settings > Editor also has font size, line numbers and wrapping of long lines."
+        }
+      ]
+    },
+    {
+      "id": "quicklook",
+      "title": "Quick Look in Finder",
+      "summary": "Press Space on a Markdown file in Finder to see it rendered, without opening Vyasa.",
+      "symbol": "eye",
+      "image": "quicklook.jpg",
+      "details": [
+        {
+          "title": "Same look as the reader",
+          "text": "The Quick Look extension uses the reader's renderer and styling. Colours follow the Mac's light or dark setting, using the Vaikuntha Dusk palette."
+        },
+        {
+          "title": "Limits",
+          "text": "The extension is sandboxed, so images stored next to the file show a placeholder, and remote images are never loaded. If Quick Look does not run the page's scripts on your Mac, code stays plain, maths shows as TeX, and each diagram shows its source with a note."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "Export, copy and print",
+      "summary": "Turn a document into a PDF, a single HTML file or a Word document, or copy it as rich text.",
+      "symbol": "square.and.arrow.up",
+      "image": "export-pdf.png",
+      "details": [
+        {
+          "title": "PDF, HTML and Word",
+          "text": "File > Export As offers PDF…, HTML… and Word Document…. The HTML file is one self-contained page. Word creates a .docx file."
+        },
+        {
+          "title": "PDF options",
+          "text": "Settings > Reading > PDF export can start each top-level heading on a new page, and sets the paper size to A4 or Letter."
+        },
+        {
+          "title": "Copy as rich text and print",
+          "text": "File > Copy as Rich Text puts the formatted document on the clipboard for pasting into other apps. File > Print… (Command-P) prints it."
+        }
+      ]
+    },
+    {
+      "id": "comforts",
+      "title": "Reading comforts",
+      "summary": "Make the page easy on the eyes: font, size, width, zoom and a mode that dims all but the paragraph you are on.",
+      "symbol": "textformat.size",
+      "image": "settings-reading.jpg",
+      "details": [
+        {
+          "title": "Font, size and width",
+          "text": "Settings > Reading offers Serif, Sans or Mono, a text size from 12 to 26 px, and a line width from Narrow to Full width."
+        },
+        {
+          "title": "Zoom",
+          "text": "Command-Plus and Command-Minus change the zoom of the reading view; Command-0 returns to actual size. The range is 50% to 300%."
+        },
+        {
+          "title": "Focus mode",
+          "text": "View > Focus Mode (Option-Command-F) dims everything except the paragraph you are reading."
+        },
+        {
+          "title": "Default app for Markdown",
+          "text": "Settings > General has a button, Make Vyasa the default for Markdown files. It covers .md, .markdown, .mdown and .mkd, and macOS may ask you to confirm. Reopen the last file at launch is in the same pane."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    { "keys": "⌘O", "does": "Open a file" },
+    { "keys": "⇧⌘O", "does": "Add a folder to the library" },
+    { "keys": "⌘T", "does": "New tab" },
+    { "keys": "⌘E", "does": "Switch between reading and editing" },
+    { "keys": "⇧⌘E", "does": "Editor and preview side by side" },
+    { "keys": "⌘F", "does": "Find in the document" },
+    { "keys": "⌘G", "does": "Find next" },
+    { "keys": "⌥⌘1", "does": "Show or hide the library" },
+    { "keys": "⌥⌘2", "does": "Show or hide the outline" },
+    { "keys": "⌥⌘F", "does": "Focus mode" },
+    { "keys": "⌘+  ⌘−  ⌘0", "does": "Zoom in, zoom out, actual size" },
+    { "keys": "⌘B  ⌘I  ⌘K", "does": "Bold, italic, link" },
+    { "keys": "⌘S", "does": "Save" },
+    { "keys": "⌘P", "does": "Print" }
+  ]
+}

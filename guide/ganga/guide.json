@@ -1,0 +1,295 @@
+{
+  "tagline": "Ganga tidies your Mac with one main button, and shows you everything it found before anything moves.",
+  "sections": [
+    {
+      "id": "ganga-snan",
+      "title": "Ganga Snan: the full wash",
+      "summary": "One button that looks for clutter, lists housekeeping tasks and checks security settings. You review the result, then decide.",
+      "symbol": "drop.fill",
+      "image": "ganga-snan-home.png",
+      "details": [
+        {
+          "title": "The sidebar",
+          "text": "The seven sections are listed down the left side of the window. Each row has a small live figure on the right: the days since Ganga Snan last ran (or a dot if it never has), the size Clear Out and Sift found last time, the number of findings Guard has open, the tasks Tune has ready, the number of apps, and how full the disk is. Up and Down move between sections, and the keys 1 to 7 with Command choose one. At the smallest window the sidebar folds into a column of icons; hover an icon to see its name. Settings and the practice-mode marker are at the bottom.",
+          "image": "clear-out-board.png"
+        },
+        {
+          "title": "Run Ganga Snan",
+          "text": "The first page has a large Run Ganga Snan button. Under it are three switches: Quick Scan (caches, logs, Trash and old installers), System Tune-up (housekeeping tasks) and Security Check (settings and startup items). Turn off any part you do not want. The scan only reads. Nothing moves until you press the button in Review.",
+          "steps": [
+            "Press Run Ganga Snan, or choose Ganga Snan, then Run Ganga Snan in the menu.",
+            "Wait for the scan to finish. You can cancel it.",
+            "Look through the Review page and untick anything you want to keep.",
+            "Press the button at the bottom, for example Move 3.7 MB to the Trash and run 4 tasks."
+          ]
+        },
+        {
+          "title": "Review before anything moves",
+          "text": "Review has three columns: Cleanup (the groups of files found, with sizes and an explanation for each), Tune-up (the housekeeping tasks, each with a switch) and Security (the results of the security check). The footer shows the total size and the number of tasks.",
+          "image": "ganga-snan-review.png"
+        },
+        {
+          "title": "What gets skipped",
+          "text": "Review says how many items were skipped and why. Ganga skips links that lead out of the folder, anything changed in the last 24 hours, folders that contain a Git repository, anything in use by a running app, and anything it cannot read. Some of these would be readable with Full Disk Access."
+        },
+        {
+          "title": "Done, and Put Everything Back",
+          "text": "The Done page lists what ran, how much went to the Trash, and what is left for you. Put Everything Back restores all the items from that run to where they were. Remove for Good… permanently removes only the items from this run, after a question that says it cannot be undone. Empty the Trash… empties the whole Trash, also after a question.",
+          "image": "ganga-snan-done.png"
+        },
+        {
+          "title": "What Ganga never touches",
+          "text": "The link What Ganga never touches, on the first page and in Settings, opens a list of the only places Ganga looks in and the places it never touches, such as Documents, Desktop, Music, Movies, Pictures, iCloud Drive, cloud-synced folders and app data.",
+          "image": "never-touches.png"
+        },
+        {
+          "title": "Schedule",
+          "text": "The Schedule… link opens Settings. There you can switch on a monthly reminder and choose the day and time. Ganga only reminds you. It never cleans by itself."
+        }
+      ]
+    },
+    {
+      "id": "clear-out",
+      "title": "Clear Out",
+      "summary": "Clear what the Mac no longer needs: caches, logs, developer caches, old installers, Mail attachments and the Trash.",
+      "symbol": "wind",
+      "image": "clear-out-board.png",
+      "details": [
+        {
+          "title": "The page and its last results",
+          "text": "Each section page opens with a band: an illustration, the title, the main button and a few key figures that Ganga can read without looking through your files, such as the size of the Trash and how full the disk is. Under it, one card per category shows what that category found the last time you looked, for example 12.4 GB · 3 days ago, with a thin bar for its share of the section. Results older than 7 days say they may be out of date. They are kept between launches in a small file in Application Support, and they update when you move or clear items. Every card also lists what it includes and what it never touches."
+        },
+        {
+          "title": "System leftovers",
+          "text": "Looks only in a fixed list of places: app caches in ~/Library/Caches, logs older than 7 days, Xcode derived data, Gradle, npm, Yarn and Homebrew caches, and .dmg, .pkg and .iso files in Downloads that are older than 30 days. Apple's own caches are left alone. Everything you tick goes to the Trash."
+        },
+        {
+          "title": "Developer caches",
+          "text": "Settings, General has a switch to include developer caches (Xcode, Gradle, npm, Yarn, Homebrew) by default. You can still untick them in Review. The pnpm store is shown with its size but never changed."
+        },
+        {
+          "title": "iOS simulators: an exception",
+          "text": "Old iOS simulators (not used in 90 days) are not ticked for you. They are removed with the xcrun simctl delete command, not moved to the Trash, so Put Everything Back cannot restore them."
+        },
+        {
+          "title": "Mail downloads",
+          "text": "Finds the attachments that Mail saved on this Mac, so you can move the ones you tick to the Trash. It never touches mailboxes or messages. It needs Full Disk Access, and the card says so if access is missing."
+        },
+        {
+          "title": "Trash",
+          "text": "Shows how much is in the Trash. Emptying it goes through Finder, after a question that names the exact size and says it cannot be undone. This is the only card that starts ticked, and it only asks."
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "title": "Guard",
+      "summary": "See which apps have access to your camera, microphone, screen and files, clear browser traces, and check security settings.",
+      "symbol": "hand.raised.fill",
+      "details": [
+        {
+          "title": "App permissions",
+          "text": "Lists which apps may use your files, camera, microphone and screen, grouped By permission or By app. It is read only. Each row has a button that opens the matching pane in System Settings, where you change it yourself. Reading the privacy database needs Full Disk Access."
+        },
+        {
+          "title": "Private traces",
+          "text": "Finds browser history, cookies and caches for Safari, Chrome, Firefox, Edge, Brave, Arc and Dia, plus the recent-items lists. Each item explains what you lose. Nothing is ticked until you tick it, and selected files go to the Trash.",
+          "image": "guard-private-traces.png"
+        },
+        {
+          "title": "Only when the browser is closed",
+          "text": "If a browser is open, its rows are locked and the page says to close it first. Ganga never touches bookmarks, saved passwords or extensions."
+        },
+        {
+          "title": "Security settings",
+          "text": "Checks FileVault, Gatekeeper, System Integrity Protection, the firewall, automatic update checks, waiting updates and startup items that are not signed. It only reads and reports. It turns nothing on or off. A button opens Login Items in System Settings. Ganga checks settings. It is not a virus scanner."
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "title": "Tune",
+      "summary": "Housekeeping tasks that keep the Mac responsive, plus a look at what starts at login and what runs in the background.",
+      "symbol": "slider.horizontal.3",
+      "image": "tune-housekeeping.png",
+      "details": [
+        {
+          "title": "Housekeeping tasks",
+          "text": "Five tasks: Flush DNS cache, Rebuild Launch Services, Thin local Time Machine snapshots, Review login items and Rebuild Spotlight index. Nothing is ticked. You tick the ones you want and press Run tasks…. These are commands, not file moves, so they cannot be put back."
+        },
+        {
+          "title": "Tasks that ask for your password",
+          "text": "Flush DNS cache, Thin local Time Machine snapshots and Rebuild Spotlight index are marked Asks for your password. macOS asks each time. Ganga never sees or stores the password. Thinning is offered only when the Mac has local snapshots, and rebuilding Spotlight takes a while."
+        },
+        {
+          "title": "Opens at login",
+          "text": "Lists the apps that start when you log in, with a button to Login Items in System Settings. Ganga cannot switch other apps' login items on or off."
+        },
+        {
+          "title": "Runs in the background",
+          "text": "Lists launch agents and daemons. You can move a launch agent from your own ~/Library/LaunchAgents to the Trash. Items in the system folders are only shown."
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "title": "Apps",
+      "summary": "Remove apps together with the files they keep in your Library, or find files left behind by apps that are gone.",
+      "symbol": "square.grid.2x2",
+      "image": "apps-remove.png",
+      "details": [
+        {
+          "title": "Choose apps to remove",
+          "text": "The Remove apps pane lists the apps in /Applications and ~/Applications. Filter by All apps, Unused (not opened for 6 months, when macOS knows the date), Selected, where it came from (App Store, Setapp, Other) or maker. Search by name and sort by Name, Size or Last opened."
+        },
+        {
+          "title": "Remove several in one review",
+          "text": "Tick the apps and press Remove…. One review shows each app with its related files, a total, and a final question with the count and size. Files that may hold your own data, such as Application Support and Containers, are left unticked. Everything goes to the Trash, and one Put Everything Back restores it all.",
+          "image": "apps-review.png"
+        },
+        {
+          "title": "Locked apps",
+          "text": "Some apps show a lock and the reason instead of a checkbox: Apple apps that are part of macOS, other Vishnu suite apps, apps that are open (Quit it first), and apps Ganga cannot identify. Setapp apps are shown as Managed by Setapp, with an Open Setapp button, so Setapp keeps its own records right."
+        },
+        {
+          "title": "Leftover files",
+          "text": "Choose Leftover files, then press Look for leftovers. Ganga looks in your Library for files named after an app that is no longer installed, and shows why each one is listed. Nothing is ticked for you. Some Library folders are private to macOS, so Full Disk Access gives a fuller list. Password-manager data and browser profiles are never offered."
+        }
+      ]
+    },
+    {
+      "id": "find-space",
+      "title": "Sift and Disk Map",
+      "summary": "Find large files, duplicates and old downloads, and see on a map what fills the disk.",
+      "symbol": "chart.pie.fill",
+      "image": "disk-map.png",
+      "details": [
+        {
+          "title": "Large files",
+          "text": "Lists the biggest files in a folder you choose. The default is your home folder. You pick the size limit in Settings, General, under Sift (\"A large file is over\"). You can move single files you tick to the Trash."
+        },
+        {
+          "title": "Duplicates",
+          "text": "Finds files that are exactly the same. One copy of each group always stays unticked, and copies that cannot be moved show a lock. Tick all but the newest and Tick all but the oldest save time.",
+          "image": "sift-duplicates.png"
+        },
+        {
+          "title": "Old downloads",
+          "text": "Lists what has sat in Downloads for longer than the limit you set in Settings (\"A download is old after\"). You tick what to move to the Trash."
+        },
+        {
+          "title": "Disk Map",
+          "text": "Press Map the disk to draw a map of what fills your home folder, or Another disk, where you choose a disk or folder. Use the arrow on a row to go inside a folder. Up and the path bar take you back, and Show in Finder reveals an item. Mapping only reads sizes.",
+          "steps": [
+            "Open Disk Map and choose Home folder or another place.",
+            "Press Map the disk.",
+            "Tick the items you want to remove.",
+            "Press Move to Trash… and confirm the count and size."
+          ]
+        },
+        {
+          "title": "Limits",
+          "text": "Sift and Disk Map never open ~/Music. Folders macOS keeps private are not counted, and the page says so with a button to Full Disk Access. Changing a Sift limit clears its lists, so look again afterwards."
+        }
+      ]
+    },
+    {
+      "id": "menu-bar",
+      "title": "Menu bar and settings",
+      "summary": "A small panel in the menu bar shows live readings and starts Ganga Snan. Settings choose what is included.",
+      "symbol": "menubar.rectangle",
+      "image": "menu-bar-panel.png",
+      "details": [
+        {
+          "title": "Menu-bar panel",
+          "text": "Click the Ganga icon in the menu bar for a panel with Mac Health, disk, memory, CPU, battery, network speed, connected Bluetooth devices, and the time of the last clean. Buttons: Clear Out, Disk Map, Run Ganga Snan, Open Ganga, Settings…, Check for Updates… and Quit Ganga. The panel only reads. Run Ganga Snan opens the window and scans, and nothing moves without your confirmation."
+        },
+        {
+          "title": "Panel switches",
+          "text": "In Settings, General, Menu bar panel, you can hide Show temperature, Show network speed and Show connected devices. Temperature is shown only when macOS lets Ganga read it, and it uses an interface macOS does not document. Ganga never connects to or controls a Bluetooth device."
+        },
+        {
+          "title": "Menu bar, Dock and disk warning",
+          "text": "Settings has switches for Show in the menu bar and Show in the Dock. At least one stays on. A separate switch adds a small dot to the icon when free space drops below 10% or 20 GB, whichever is larger. It is checked once an hour.",
+          "image": "settings-general.png"
+        },
+        {
+          "title": "Settings tabs",
+          "text": "Settings has four tabs: General, Tune-up, Privacy and About. Tune-up sets which tasks and places are on by default. Privacy shows whether Full Disk Access is granted, how Ganga handles your password, and the run history, with a button to show the journals in Finder. About has Check for Updates…."
+        },
+        {
+          "title": "Shortcuts and links",
+          "text": "Go to a section with the keys listed here or the Go menu. Links open parts of the app and never change a file by themselves: ganga://open, smartcare (also scan and snan), safety, lastrun, settings, and ganga://section/ followed by smartcare, cleanup, protection, performance, applications, clutter or spacelens."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Settings, General has a Keep settings in iCloud switch, on by default. It copies your choices to iCloud Drive, in the folder Vishnu Suite, then Ganga, so a new Mac or a reinstall starts with them. Kept: the three Ganga Snan switches, developer caches, the rules you switched off, the Tune-up task switches (except the Spotlight rebuild, which always starts off), the reminder day and hour, the low-disk dot, the menu-bar panel switches, Sift's size and age limits and its folder when it is inside your home folder, and the theme. Not kept: the clean-up journal and Put everything back records, the last results, when Ganga last ran and how much it freed, the security finding counts, any list of files found on this Mac, the monthly reminder switch (it needs this Mac's notification permission), the menu-bar and Dock choice, and window positions. A restored choice never ticks anything and never starts a scan or a clean-up. Switching off keeps what this Mac has and stops copying; the copy in iCloud stays until you delete it in Finder."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌘R",
+      "does": "Run Ganga Snan"
+    },
+    {
+      "keys": "⌘L",
+      "does": "Show the last run"
+    },
+    {
+      "keys": "⌘,",
+      "does": "Open Settings"
+    },
+    {
+      "keys": "⌘1",
+      "does": "Go to Ganga Snan"
+    },
+    {
+      "keys": "⌘2",
+      "does": "Go to Clear Out"
+    },
+    {
+      "keys": "⌘3",
+      "does": "Go to Guard"
+    },
+    {
+      "keys": "⌘4",
+      "does": "Go to Tune"
+    },
+    {
+      "keys": "⌘5",
+      "does": "Go to Apps"
+    },
+    {
+      "keys": "⌘6",
+      "does": "Go to Sift"
+    },
+    {
+      "keys": "⌘7",
+      "does": "Go to Disk Map"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Full Disk Access",
+      "why": "Optional. It lets Ganga read Mail downloads, the app permission list and some Library folders. Without it, Ganga reports those places as not readable."
+    },
+    {
+      "name": "Administrator password",
+      "why": "A few Tune tasks need an administrator. macOS asks for your password each time, and Ganga never sees it."
+    },
+    {
+      "name": "Automation (Finder)",
+      "why": "Used only to empty the Trash through Finder, after you press Empty Trash and confirm."
+    },
+    {
+      "name": "Files and folders",
+      "why": "Sift and Disk Map measure Desktop, Documents, Downloads and external disks you choose, and move a file only when you tick it and confirm."
+    },
+    {
+      "name": "Bluetooth",
+      "why": "Used for the menu-bar panel's list of connected devices and their battery level. Ganga never connects to or controls them."
+    }
+  ]
+}

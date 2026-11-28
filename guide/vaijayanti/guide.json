@@ -1,0 +1,254 @@
+{
+  "tagline": "An audio player where every folder is a playlist, with extra tools for lectures, old recordings and long series.",
+  "sections": [
+    {
+      "id": "folders",
+      "title": "Every folder is a playlist",
+      "summary": "Each window shows one folder and all of its files. Tracks play in filename order by default, then by track number.",
+      "symbol": "folder",
+      "image": "folder-player.png",
+      "details": [
+        {
+          "title": "Open a folder",
+          "text": "Choose File > Open Folder or Playlist… (Command-O), pick one from File > Open Recent, drop a folder on a window, or use Finder's Open With. Files that are not audio are listed too, greyed out. New, removed or renamed files show up straight away because the folder is watched.",
+          "image": "start-screen.png"
+        },
+        {
+          "title": "Details for every file",
+          "text": "The list has columns for track number, title, artist, album, time, format, quality, bitrate, size, modified date, rating, plays, last played and folder. Click a header to sort. Right-click the header to choose columns. The details panel shows cover art, quality, codec and file details, with buttons for Play From Start, Stop After This Track and more."
+        },
+        {
+          "title": "Ratings and play counts",
+          "text": "Click the stars in the list, or right-click and choose Rate. A play is counted once a track finishes or more than half of it has played."
+        },
+        {
+          "title": "Several windows",
+          "text": "File > New Window opens another window with its own folder and player. Starting one pauses the others, unless you let them play together in Settings. Windows come back when you relaunch."
+        },
+        {
+          "title": "Resume where you left off",
+          "text": "Return to a track you did not finish and it continues from that point, a few seconds earlier for context. Partly played tracks show a small progress ring. Settings lets you choose all tracks, long tracks only (10 minutes or more), or off."
+        }
+      ]
+    },
+    {
+      "id": "playlists",
+      "title": "My Playlists",
+      "summary": "Build playlists from tracks in any folders. They are ordinary .m3u8 files, and your audio files are never moved or changed.",
+      "symbol": "music.note.list",
+      "image": "my-playlist.png",
+      "details": [
+        {
+          "title": "Make a playlist",
+          "text": "Choose File > New Playlist… (Shift-Command-N) or click New Playlist… on the start screen. The start screen lists your playlists and recent folders. File > Open Playlist lists all playlists.",
+          "image": "start-screen.png"
+        },
+        {
+          "title": "Add tracks",
+          "text": "Right-click tracks and choose Add to Playlist, or use the Playlist menu. You can also drag rows, or files and folders from Finder, onto a playlist window. Tracks already in the playlist are skipped. Hold Option to add them again."
+        },
+        {
+          "title": "Edit a playlist",
+          "text": "Drag rows to rearrange. Press Delete to remove tracks. Command-Z undoes add, remove and rearrange. Changes are saved at once. A track whose file has gone stays greyed out, and the Playlist menu has Remove Missing Tracks."
+        },
+        {
+          "title": "Where the files live",
+          "text": "Playlists are saved in Library/Application Support/Vaijayanti/Playlists in your home folder. Nothing is written next to your audio. The Playlist menu has Rename…, Duplicate, Delete… (the playlist file goes to the Trash, never the audio) and Show Playlist File in Finder."
+        },
+        {
+          "title": "Export",
+          "text": "File > Export as Playlist… (Shift-Command-E) saves any window's tracks, in playing order, as an .m3u8 file."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Vaijayanti keeps small files in iCloud Drive, in the Vishnu Suite folder, under Vaijayanti, so a new Mac or a reinstall brings them back: your settings (playback options, transcript language, the sound tools, themes and the table columns), your My Playlists files, and your listening data (play counts, ratings, where you stopped, and bookmarks with notes). Your audio files, artwork, transcripts, recent folders and open windows, window sizes and the menu bar choice are not kept and stay on each Mac. Playlists and listening data refer to tracks by their path, so a track that is not on this Mac stays in the list, greyed out. If both Macs changed the same file, the newest copy wins. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off, everything simply stays local."
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Made for lectures and talks",
+      "summary": "Speed, silence skipping, bookmarks, a sleep timer and series progress help with long recordings.",
+      "symbol": "gauge.with.dots.needle.67percent",
+      "image": "compact-player.png",
+      "details": [
+        {
+          "title": "Playback speed",
+          "text": "Play from 0.5x to 2x with natural pitch. Use the speed chip next to the waveform, or Command-] and Command-[. Each folder reopens at the speed you last used for it.",
+          "image": "folder-player.png"
+        },
+        {
+          "title": "Skip silences",
+          "text": "Pauses longer than 0.8 seconds are shortened, keeping a short gap at each edge. Pauses are judged against the track's own noise floor, so continuous music is left alone. The speed menu shows the time saved."
+        },
+        {
+          "title": "Bookmarks with notes",
+          "text": "Press Command-B or the bookmark button to mark the current moment. Add notes in the details panel. Bookmarks show as marks on the waveform. Controls > Show Bookmarks (Option-Command-B) lists every bookmark across all folders and lets you search and double-click to play. File > Export Notes… saves them as Markdown or plain text."
+        },
+        {
+          "title": "Sleep timer",
+          "text": "The moon button, or Controls > Sleep Timer, offers set minutes or the end of the current track. It shows a countdown, fades out near the end, then pauses."
+        },
+        {
+          "title": "Series progress",
+          "text": "Finished tracks get a tick, and the status bar shows how many are finished and how much time is left. Right-click and choose Mark as Finished or Not Finished. Stop after current (the header button or the S key) stops when the current track ends."
+        },
+        {
+          "title": "Skip 15 seconds",
+          "text": "Use the header buttons, the left and right arrow keys, or Option-Command with the arrow keys."
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "Sound tools",
+      "summary": "Boost volume, reduce noise and hum, and shape the sound with an equalizer. Good for old tapes and live recordings.",
+      "symbol": "slider.horizontal.3",
+      "image": "sound-panel.png",
+      "details": [
+        {
+          "title": "Open the Sound panel",
+          "text": "Click the sliders button in the header, or choose Controls > Sound Settings…. These settings apply to every window."
+        },
+        {
+          "title": "Volume to 200 percent",
+          "text": "Above 100 percent the signal is boosted and a limiter keeps loud parts from distorting. Volume levelling is on by default and evens out loud and quiet recordings."
+        },
+        {
+          "title": "Noise reduction, hum and drone",
+          "text": "Noise reduction (Off, Light, Medium, Strong) learns steady hiss or fan noise and turns it down. Keep it Off or Light for clean studio music. The hum filter removes 50 Hz or 60 Hz mains hum. Low drone (Light or Strong) removes the low rumble of old tapes and rooms."
+        },
+        {
+          "title": "Clarity and equalizer",
+          "text": "Clarity lifts the range that makes voices clearer. The 10-band equalizer has presets such as Vocal, Strings & Voice, Classical, Bass Boost, Speech / Podcast and Loudness."
+        }
+      ]
+    },
+    {
+      "id": "transcripts",
+      "title": "Transcripts and search",
+      "summary": "Turn spoken recordings into text on your Mac, read along as they play, and search inside your talks.",
+      "symbol": "text.bubble",
+      "details": [
+        {
+          "title": "Transcribe on this Mac",
+          "text": "Open the Transcript tab in the details panel to transcribe one track, or choose Controls > Transcribe All in This Window. Nothing is uploaded. This needs macOS 26 or later. English works well. Sanskrit names and chanting are approximate. Set the language in Settings."
+        },
+        {
+          "title": "Read along",
+          "text": "The sentence being spoken is highlighted. Click a sentence to play from it. Right-click a sentence to bookmark it with its text or copy it."
+        },
+        {
+          "title": "Search inside talks",
+          "text": "Controls > Search Transcripts… (Shift-Command-F) searches every transcribed talk. Every word you type must appear in the same sentence. Use quotes for an exact phrase. Case and accents are ignored. Double-click a result to play from that moment."
+        }
+      ]
+    },
+    {
+      "id": "small-players",
+      "title": "Compact window and menu bar player",
+      "summary": "Shrink a window to a small player, or control playback from the menu bar.",
+      "symbol": "rectangle.compress.vertical",
+      "image": "compact-player.png",
+      "details": [
+        {
+          "title": "Compact window",
+          "text": "Press Shift-Command-M, choose View > Compact Window, or use the toolbar button. It keeps the artwork, waveform, transport, volume, speed, sleep timer and bookmark. Drag it taller to see Up Next. The pin keeps it above other windows."
+        },
+        {
+          "title": "Menu bar player",
+          "text": "A mini player in the menu bar follows whichever window is playing, with Show Window, Compact Window and Quit. Turn it off with Show in the menu bar in Settings > General.",
+          "image": "menu-bar-player.png"
+        },
+        {
+          "title": "Media keys",
+          "text": "Media keys, AirPods controls and Control Center's Now Playing work with the player."
+        }
+      ]
+    },
+    {
+      "id": "themes",
+      "title": "Themes",
+      "summary": "Sixteen nature themes with painted wallpapers, or make your own.",
+      "symbol": "paintpalette",
+      "details": [
+        {
+          "title": "Pick a theme",
+          "text": "Click the palette button in the toolbar, or open Settings > Appearance. Themes include Vaijayanti Teal, Lotus Pink, Marigold, Forest Moss, Sunset Sky and Midnight Jasmine. Each pairs colours with a wallpaper painted by the app. If a suite theme is chosen for all apps, the app's own themes are paused until you change that in Settings > Appearance."
+        },
+        {
+          "title": "Customise",
+          "text": "Change the accent colour, gradient, light or dark appearance, and use a macOS wallpaper, your own picture or the playing track's cover art. Text colours adjust to stay readable. Match album art colours takes its colours from the current cover."
+        },
+        {
+          "title": "One theme per folder",
+          "text": "In the theme picker, tick the switch that reads Choose for, then the folder's name, then only, to give a series its own look."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "Space",
+      "does": "Play or pause"
+    },
+    {
+      "keys": "S",
+      "does": "Stop after current track"
+    },
+    {
+      "keys": "⌘O",
+      "does": "Open a folder or playlist"
+    },
+    {
+      "keys": "⇧⌘N",
+      "does": "New playlist"
+    },
+    {
+      "keys": "⇧⌘E",
+      "does": "Export tracks as a playlist"
+    },
+    {
+      "keys": "⌘← / ⌘→",
+      "does": "Previous or next track"
+    },
+    {
+      "keys": "← / →",
+      "does": "Back or forward 15 seconds"
+    },
+    {
+      "keys": "⌘] / ⌘[",
+      "does": "Faster or slower"
+    },
+    {
+      "keys": "⌘B",
+      "does": "Add a bookmark"
+    },
+    {
+      "keys": "⌥⌘B",
+      "does": "Show all bookmarks"
+    },
+    {
+      "keys": "⇧⌘F",
+      "does": "Search transcripts"
+    },
+    {
+      "keys": "⇧⌘M",
+      "does": "Compact window"
+    },
+    {
+      "keys": "⌘↑ / ⌘↓",
+      "does": "Volume up or down"
+    },
+    {
+      "keys": "⌥⌘S",
+      "does": "Sound panel"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Speech Recognition",
+      "why": "Used only to transcribe recordings on this Mac. Nothing is uploaded."
+    }
+  ]
+}

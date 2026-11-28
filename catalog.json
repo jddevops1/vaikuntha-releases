@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "updated": "2026-11-28T03:22:47Z",
+  "hub": {
+    "id": "vaikuntha",
+    "name": "Vaikuntha",
+    "meaning": "The abode where all reside",
+    "description": "The home of the suite: read about each app, then install and update it from here.",
+    "features": [
+      "One window listing all eight apps with what each does, its features, version and size",
+      "Install, update, open, roll back or uninstall any app; Update all",
+      "Release notes before you update",
+      "No account and no sign-in",
+      "Checks each download is signed with the same certificate before installing",
+      "Keeps the previous version of each app so an update can be rolled back",
+      "Menu-bar item with a badge when updates are waiting",
+      "Updates itself the same way"
+    ],
+    "needs": [
+      "Nothing special"
+    ],
+    "note": null,
+    "bundleID": "io.github.jddevops1.vaikuntha",
+    "accent": "#ee8fb3",
+    "kind": "window",
+    "minOS": "15.0",
+    "versions": [],
+    "guide": {
+      "path": "guide/vaikuntha/guide.json",
+      "version": "0.1.0"
+    }
+  },
+  "apps": [
+    {
+      "id": "sudarshana",
+      "name": "Sudarshana",
+      "meaning": "Auspicious vision; the discus",
+      "description": "Screenshots and screen recordings from the menu bar, with an editor for marking them up.",
+      "features": [
+        "Capture an area, a window or the full screen",
+        "Scrolling capture for long pages",
+        "Record video or GIF, with or without microphone and system audio",
+        "Mark up with arrows, text, blur and backdrops",
+        "Copy the text out of anything on screen",
+        "Pin a screenshot above every window"
+      ],
+      "needs": [
+        "Screen & System Audio Recording",
+        "Microphone (optional)",
+        "Accessibility (optional)"
+      ],
+      "note": null,
+      "bundleID": "io.github.jddevops1.sudarshana",
+      "accent": "#f5b82e",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/sudarshana/guide.json",
+        "version": "0.2.0"
+      }
+    },
+    {
+      "id": "shesha",
+      "name": "Shesha",
+      "meaning": "That which remains; Ananta Shesha",
+      "description": "Everything you copy, kept on a shelf, and notes that slide in from the side of the screen.",
+      "features": [
+        "Searchable clipboard history",
+        "Paste as plain text",
+        "Pinboards for things you reuse",
+        "Paste several items in order",
+        "Side notes with folders, checklists and code",
+        "Turn any copied item into a note",
+        "Never records from password managers"
+      ],
+      "needs": [
+        "Accessibility"
+      ],
+      "note": null,
+      "bundleID": "io.github.jddevops1.shesha",
+      "accent": "#6fd3c7",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/shesha/guide.json",
+        "version": "0.2.0"
+      }
+    },
+    {
+      "id": "kala",
+      "name": "Kala",
+      "meaning": "Time",
+      "description": "A calendar and clock in the menu bar, with the Vaisnava calendar built in.",
+      "features": [
+        "Month, week and year views",
+        "Events from every calendar on your Mac",
+        "Ekadasi fasts with fast-breaking times",
+        "Appearance days and festivals",
+        "Join a meeting in one click",
+        "World clocks and a time-zone converter"
+      ],
+      "needs": [
+        "Calendars"
+      ],
+      "note": null,
+      "bundleID": "io.github.jddevops1.kala",
+      "accent": "#ff9a3d",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/kala/guide.json",
+        "version": "0.2.0"
+      }
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda",
+      "meaning": "Vishnu's carrier: speed and power",
+      "description": "Change how the Mac looks and feels, and lock the keyboard when you need to.",
+      "features": [
+        "Look profiles: wallpaper, light or dark, accent, Dock",
+        "Profiles on a schedule",
+        "Switch the default browser from the menu",
+        "Typing effects and key sounds",
+        "Focus dim",
+        "Cat Mode",
+        "Cleaning Mode"
+      ],
+      "needs": [
+        "Accessibility",
+        "Input Monitoring"
+      ],
+      "note": null,
+      "bundleID": "io.github.jddevops1.garuda",
+      "accent": "#ff6b4a",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/garuda/guide.json",
+        "version": "0.3.0"
+      }
+    },
+    {
+      "id": "ganga",
+      "name": "Ganga",
+      "meaning": "The purifier",
+      "description": "One button that tidies the Mac, and shows you everything before it acts.",
+      "features": [
+        "Finds caches, logs and old installers",
+        "Clears developer caches such as Xcode, Gradle and npm",
+        "Housekeeping tasks that keep the Mac responsive",
+        "Checks security settings and startup items",
+        "Moves to the Trash, never deletes",
+        "Clear Out, Guard, Tune, Apps, Sift and Disk Map: one section for each kind of tidying",
+        "Never touches your documents"
+      ],
+      "needs": [
+        "Full Disk Access (optional)"
+      ],
+      "note": null,
+      "bundleID": "io.github.jddevops1.ganga",
+      "accent": "#5ab8ff",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/ganga/guide.json",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "id": "kurma",
+      "name": "Kurma",
+      "meaning": "The tortoise",
+      "description": "Open, create and edit archives without the clutter.",
+      "features": [
+        "Browse an archive without extracting it",
+        "Pull out only the files you need",
+        "Makes zip, 7z, tar.gz and tar.xz (tar.zst when zstd is installed)",
+        "AES-256 passwords for zip",
+        "Leaves Mac clutter files out",
+        "Works from Finder's right-click menu"
+      ],
+      "needs": [],
+      "note": "Uses the archive tools that ship with macOS. 7z and RAR archives can be opened and 7z can be created, but only zip can be password protected, and password-protected 7z or RAR files cannot be opened.",
+      "bundleID": "io.github.jddevops1.kurma",
+      "accent": "#7fcf7a",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/kurma/guide.json",
+        "version": "0.2.0"
+      }
+    },
+    {
+      "id": "vaijayanti",
+      "name": "Vaijayanti",
+      "meaning": "The garland",
+      "description": "An audio player where every folder is a playlist.",
+      "features": [
+        "One window per folder",
+        "Speed control and skip silences",
+        "Bookmarks, and resume where you left off",
+        "Noise reduction and a 10-band equaliser",
+        "On-device transcripts with read-along",
+        "Themes"
+      ],
+      "needs": [],
+      "note": "Transcripts need macOS 26 or later; everything else works on macOS 15.",
+      "bundleID": "io.github.jddevops1.vaijayanti",
+      "accent": "#2fa7a0",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/vaijayanti/guide.json",
+        "version": "0.8.0"
+      }
+    },
+    {
+      "id": "panchajanya",
+      "name": "Panchajanya",
+      "meaning": "The conch",
+      "description": "Use a Galaxy phone from the Mac over Bluetooth.",
+      "features": [
+        "Answer and end calls from the Mac",
+        "Contacts and call history",
+        "Read and send texts",
+        "Signal and battery at a glance",
+        "No cable, and nothing to install on the phone for calls and texts"
+      ],
+      "needs": [
+        "Bluetooth"
+      ],
+      "note": "Call audio stays on the phone. Sending music to the phone uses the free LocalSend app on the phone.",
+      "bundleID": "io.github.jddevops1.panchajanya",
+      "accent": "#c9c2ae",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/panchajanya/guide.json",
+        "version": "0.5.0"
+      }
+    },
+    {
+      "id": "sakshi",
+      "name": "Sakshi",
+      "meaning": "The witness",
+      "description": "A system monitor for the menu bar: CPU, memory, disks, network, battery and sensors, read-only.",
+      "features": [
+        "CPU and GPU with per-core rings and top processes",
+        "Memory pressure and swap, disks with activity and eject",
+        "Network speed, Wi-Fi details and an on-demand public IP",
+        "Battery health, power draw and Bluetooth device batteries",
+        "Temperatures and fan speeds, read only",
+        "One combined menu-bar item or a separate item for each"
+      ],
+      "needs": [],
+      "note": "Temperatures and fan speeds use undocumented macOS interfaces and are hidden if a Mac does not provide them. Nothing is ever changed on your Mac.",
+      "bundleID": "io.github.jddevops1.sakshi",
+      "accent": "#3fb8c9",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/sakshi/guide.json",
+        "version": "0.2.0"
+      }
+    },
+    {
+      "id": "vyasa",
+      "name": "Vyasa",
+      "meaning": "The compiler of the scriptures",
+      "description": "A Markdown reader that also edits: clean rendered view, one key to the editor, library, outline, Mermaid, maths, Finder Quick Look and exports.",
+      "features": [
+        "Reads first, edits too: ⌘E, or editor and preview side by side with scroll sync",
+        "Tables, task lists that write back, footnotes, callouts, code colours, Mermaid diagrams and maths",
+        "Library of your folders with name and text search, outline, live reload",
+        "Finder Quick Look for .md files",
+        "Export to PDF, one-file HTML and Word; copy as rich text; print"
+      ],
+      "needs": [],
+      "note": "Everything is rendered locally; remote images are not loaded unless you turn that on.",
+      "bundleID": "io.github.jddevops1.vyasa",
+      "accent": "#e0b04a",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/vyasa/guide.json",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "id": "amrita",
+      "name": "Amrita",
+      "meaning": "The nectar",
+      "description": "A native manager for Homebrew: browse, install, update and tidy packages without the Terminal.",
+      "features": [
+        "Browse every formula and cask, with search that works on names and descriptions",
+        "See what is installed, why it is installed, what needs it and what it needs",
+        "Install, uninstall, reinstall, upgrade and pin, after a clear confirmation of the exact command",
+        "Update everything in one click, skipping pinned and snoozed packages",
+        "Live log of every command Homebrew runs",
+        "Asks for your administrator password with the standard macOS dialog when a cask needs it",
+        "Never installs Homebrew itself and never sends anything about you anywhere"
+      ],
+      "needs": [
+        "Homebrew (brew.sh)",
+        "Notifications (optional)"
+      ],
+      "note": "Amrita runs the Homebrew you already have; it does not install it.",
+      "bundleID": "io.github.jddevops1.amrita",
+      "accent": "#f0b34a",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [],
+      "guide": {
+        "path": "guide/amrita/guide.json",
+        "version": "0.2.0"
+      }
+    }
+  ]
+}

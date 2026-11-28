@@ -1,0 +1,215 @@
+{
+  "tagline": "Open, browse, create and edit archives in a normal Mac window, using only the tools that ship with macOS.",
+  "sections": [
+    {
+      "id": "browse",
+      "title": "Browse without extracting",
+      "summary": "Each archive opens in its own window with folders and files laid out like a Finder list. You can look inside before you unpack anything.",
+      "symbol": "doc.zipper",
+      "image": "browse.png",
+      "details": [
+        {
+          "title": "One window per archive",
+          "text": "Double-click an archive, or use File > Open…, to see its folders and files with Name, Size, Packed, Modified and Kind columns. A line above the list shows the item count, packed and unpacked size, and whether the archive is encrypted. The setting \"Open archives in a window instead of extracting\" in Settings > General turns this on or off."
+        },
+        {
+          "title": "Preview the selected file",
+          "text": "Select a file and the right-hand panel shows its first lines (for text) or an image, plus size, packed size, date and path. Kurma makes the preview by extracting only that one entry. Press Space or choose Archive > Quick Look to open it full size. If the archive has a password, the panel asks for it first."
+        },
+        {
+          "title": "Search and hide clutter",
+          "text": "Type in the Search field in the toolbar to filter the list. The Hide Mac clutter switch (View > Hide Mac Clutter, Shift-Command-.) hides .DS_Store, __MACOSX and similar files. The line above the list says how many are hidden."
+        },
+        {
+          "title": "Formats it can open",
+          "text": "zip, jar, war, apk, ipa, 7z, rar, tar, tar.gz, tar.bz2, tar.xz, tar.lzma, iso, cpio, xar, and bare .gz and .bz2 files. tar.zst opens only if a zstd tool is installed on the Mac, because macOS itself cannot read Zstandard. Password-protected 7z and RAR files cannot be opened. Only zip passwords are supported."
+        },
+        {
+          "title": "Test an archive",
+          "text": "Archive > Test (Command-T) checks the whole archive and reports how many items were tested and whether any errors were found."
+        }
+      ]
+    },
+    {
+      "id": "extract",
+      "title": "Pull out only what you need",
+      "summary": "Extract everything, extract only the files you selected, or drag items straight out of the window into Finder.",
+      "symbol": "arrow.up.doc",
+      "image": "extract-sheet.png",
+      "details": [
+        {
+          "title": "The Extract sheet",
+          "text": "Choose Archive > Extract… (Command-E) or click Extract… in the toolbar. Pick All items or Selected only, then a destination. You can extract into a new folder named after the archive, open the folder afterwards, and move the archive to the Trash afterwards. The last option is off by default."
+        },
+        {
+          "title": "Drag out to Finder",
+          "text": "Drag one or more items from the archive window to a Finder window or the Desktop. Only those items are extracted."
+        },
+        {
+          "title": "Extraction settings",
+          "text": "Settings > Extraction lets you create a folder when an archive has more than one top-level item, keep modification dates, and set a warning for archives that are large once unpacked. The warning starts at 5 GB and can be set from 1 to 100 GB. Settings > General sets what happens after extracting: do nothing, reveal in Finder, or move the archive to the Trash.",
+          "image": "settings-extraction.png"
+        },
+        {
+          "title": "Treats archives as untrusted",
+          "text": "Absolute paths, .. paths, links that point outside the target folder and special device files are left out. Extraction always goes into a fresh folder that is checked afterwards."
+        }
+      ]
+    },
+    {
+      "id": "create",
+      "title": "Make new archives",
+      "summary": "A New Archive window lets you drop in files, choose a format and compression, and add a password to zip files.",
+      "symbol": "doc.badge.plus",
+      "image": "new-archive.png",
+      "details": [
+        {
+          "title": "New Archive window",
+          "text": "Choose File > New Archive… (Command-N), then drop files and folders into the window or click Add…. Set the name, format (zip, 7z, tar.gz, and tar.zst when zstd is installed), compression from Fast to Small, and where to save. An estimated result size is shown at the bottom.",
+          "steps": [
+            "Choose File > New Archive…",
+            "Drop files and folders into the window, or click Add…",
+            "Pick a format and move the compression slider",
+            "Click Create Archive"
+          ]
+        },
+        {
+          "title": "Passwords for zip only",
+          "text": "Switch on Password protect (AES-256) to encrypt a zip. AES-256 zips open in Kurma, 7-Zip, WinZip and Keka, but not in Archive Utility. Only zip can be encrypted, because the macOS tools cannot encrypt 7z. Kurma does not store passwords."
+        },
+        {
+          "title": "Leave out Mac clutter",
+          "text": "On by default. It skips .DS_Store, __MACOSX, ._ files, .Spotlight-V100, .Trashes and .fseventsd so the archive is clean for other systems."
+        },
+        {
+          "title": "Delete originals afterwards",
+          "text": "An optional switch moves the original files to the Trash after the archive is made. It is off by default."
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "title": "Edit an archive in place",
+      "summary": "Add, delete, rename and create folders inside an archive, then save once.",
+      "symbol": "square.and.pencil",
+      "details": [
+        {
+          "title": "Pending changes",
+          "text": "Use Archive > Add… (Option-Command-A), New Folder (Shift-Command-N), Rename (Command-R) and Delete (Command-Delete). Edits are pending and the window shows \"Edited\" until you save. This works for zip, 7z and tar archives."
+        },
+        {
+          "title": "Safe saving",
+          "text": "File > Save (Command-S) repacks the archive in a temporary folder and then replaces the original in one step. On the first save, the original goes to the Trash. If you quit with unsaved edits, Kurma asks whether to Save, Don't Save or Cancel."
+        }
+      ]
+    },
+    {
+      "id": "presets",
+      "title": "Presets",
+      "summary": "Save your usual format, compression and password choices under a name and reuse them.",
+      "symbol": "slider.horizontal.3",
+      "image": "presets.png",
+      "details": [
+        {
+          "title": "Three presets to start",
+          "text": "A new install has Clean zip for email, Encrypted zip (AES-256), and Fast, large files. The third uses tar.zst if zstd is installed, otherwise tar.gz."
+        },
+        {
+          "title": "Edit them in Settings",
+          "text": "Open Archive > Presets… or Settings > Presets. You can add, remove and rename presets, and set format, compression, Leave out Mac clutter and Password protect for each. One preset is the default, marked with a star. The menu under the list has Reset to defaults…, which brings back the original three."
+        },
+        {
+          "title": "Show a preset in Finder",
+          "text": "Turn on Show in Finder's menu for a preset and Kurma installs a Quick Action for it in your Library > Services folder. Nothing is installed until you turn this on."
+        },
+        {
+          "title": "Settings in iCloud",
+          "text": "Kurma keeps your settings and presets as small files in iCloud Drive, in the Vishnu Suite folder, under Kurma. A new Mac or a reinstall picks them up again: the General, Extraction and browsing options, the extract sheet defaults, Delete originals afterwards, your default save location and last extract folder (only when inside your home folder), Kurma's theme choice, and your presets with the one that is the default. A preset that has Show in Finder's menu turned on brings that setting along, and the other Mac installs its Quick Action the next time you open Kurma's Settings. Recently opened archives and your archives themselves stay on each Mac, and Kurma never stores passwords. If you edit presets on two Macs, the one saved last wins. In Settings, General, iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Kurma quietly keeps everything local."
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "Finder, Quick Look and links",
+      "summary": "Use Kurma from Finder's right-click menu, preview archives with Space in Finder, or drive it from the command line and kurma:// links.",
+      "symbol": "contextualmenu.and.cursorarrow",
+      "image": "settings-general.png",
+      "details": [
+        {
+          "title": "Right-click in Finder",
+          "text": "Kurma provides four Services, shown under Quick Actions: Compress with Kurma, Compress with Kurma…, Compress with Kurma (Clean zip) and Extract with Kurma. If macOS hides them, turn them on in System Settings > Keyboard > Keyboard Shortcuts > Services."
+        },
+        {
+          "title": "Quick Look in Finder",
+          "text": "The app includes a Quick Look extension. Press Space on a zip, tar, 7z, rar, gz, bz2, xz, zst, jar, ipa, xar or iso file in Finder to see the list of contents without extracting. It shows the listing only. Archives whose file names are encrypted cannot be listed."
+        },
+        {
+          "title": "Does not take over your defaults",
+          "text": "Kurma appears in Open With for archives but never makes itself the default app for them."
+        },
+        {
+          "title": "Command line",
+          "text": "The app binary accepts --list <archive>, --extract <archive> [--to <folder>], --create <output> <files…> [--preset <name>] and --test <archive>. Add --password-stdin to give a password on standard input. Passwords are never taken from arguments."
+        },
+        {
+          "title": "kurma:// links",
+          "text": "kurma://new, kurma://open?path=…, kurma://extract?path=…, kurma://compress?preset=…&path=…, kurma://settings and kurma://presets. The extract link only opens the Extract sheet, so nothing is written until you confirm. The compress link creates a new archive next to the first item and never deletes anything."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌘N",
+      "does": "New Archive…"
+    },
+    {
+      "keys": "⌘O",
+      "does": "Open an archive"
+    },
+    {
+      "keys": "⌘E",
+      "does": "Extract…"
+    },
+    {
+      "keys": "⌥⌘A",
+      "does": "Add files to the archive"
+    },
+    {
+      "keys": "⇧⌘N",
+      "does": "New Folder inside the archive"
+    },
+    {
+      "keys": "⌘R",
+      "does": "Rename"
+    },
+    {
+      "keys": "⌘⌫",
+      "does": "Delete"
+    },
+    {
+      "keys": "⌘S",
+      "does": "Save changes"
+    },
+    {
+      "keys": "⌘T",
+      "does": "Test the archive"
+    },
+    {
+      "keys": "⌘Y",
+      "does": "Quick Look the selected file"
+    },
+    {
+      "keys": "⇧⌘.",
+      "does": "Hide or show Mac clutter"
+    },
+    {
+      "keys": "⇧⌘R",
+      "does": "Show in Finder"
+    },
+    {
+      "keys": "⌘,",
+      "does": "Settings"
+    }
+  ]
+}
