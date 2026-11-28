@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:02:53Z",
+  "updated": "2026-11-28T04:03:02Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -260,7 +260,21 @@
       "accent": "#7fcf7a",
       "kind": "window",
       "minOS": "15.0",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Settings in iCloud: your settings and presets are kept as small files in iCloud Drive (Vishnu Suite, Kurma), so a new Mac or a reinstall brings them back: options, default save location (inside your home folder), theme choice, and presets with the default one",
+            "On by default; Settings, General, iCloud has the switch (turning it off keeps this Mac's own copy), a status line and Show in Finder",
+            "Archives, recently opened lists and window positions stay on each Mac, and Kurma never stores passwords; if iCloud Drive is off, everything stays local",
+            "A new install no longer writes presets.json until you change a preset"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kurma-v0.2.0/Kurma-0.2.0.app.zip",
+          "size": 3204008,
+          "sha256": "0ee58062b3ed97a68fc8ae19d282f89632b9e1068cb922b42ea9ec97edc44ea7"
+        }
+      ],
       "guide": {
         "path": "guide/kurma/guide.json",
         "version": "0.2.0"
