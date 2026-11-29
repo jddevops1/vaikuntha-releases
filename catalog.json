@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:34:09Z",
+  "updated": "2026-11-29T07:15:56Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -186,6 +186,20 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.0",
+          "date": "2026-11-29",
+          "notes": [
+            "**Full panchangam for the selected day**: tithi and when it ends, nakshatra, yoga, karana, sunrise and sunset, moonrise and moonset, samvatsara, ayana and ritu, and a Timings list (Rahu kalam, Yamagandam, Gulika, Abhijit, Brahma muhurta). Calculated in the app for the chosen city.",
+            "**ISKCON, TTD and Smarta shown separately**, each with its month name and what it observes that day. When they disagree (most often the Ekadasi fast day) an amber \"differs\" box says who observes what, and the month grid marks the day with a small amber dot.",
+            "**A switch for each tradition** in Settings, Vaisnava. Smarta is on to begin with; ISKCON and TTD are switched on there. Smarta stays on when the other two are off.",
+            "**City** setting (Settings, Vaisnava): 40 Indian cities; everything follows the chosen city. Default Hyderabad.",
+            "TTD and Smarta days are calculated by rule and can differ from a printed panchangam. TTD days are marked \"computed\" until that year's printed panchangam has been entered."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.3.0/Kala-0.3.0.app.zip",
+          "size": 3724979,
+          "sha256": "888791145a357c2c49e2bc2a5f784202f6ed63df3e339dc61da7aca08057d006"
+        },
+        {
           "version": "0.2.2",
           "date": "2026-11-29",
           "notes": [
@@ -209,7 +223,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.2.2"
+        "version": "0.3.0"
       }
     },
     {

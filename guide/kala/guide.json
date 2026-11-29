@@ -99,6 +99,18 @@
         {
           "title": "Switching it on or off",
           "text": "In Settings, Vaisnava, turn Ekadasi and fast-breaking times, and appearance and disappearance days, on or off separately. The whole layer can also be unchecked in the calendar window sidebar."
+        },
+        {
+          "title": "Full panchangam for the day",
+          "text": "Under the month grid in the menu, the selected day shows its tithi and when it ends, nakshatra, yoga and karana, sunrise and sunset, moonrise and moonset, and the samvatsara, ayana and ritu. Open Timings for Rahu kalam, Yamagandam, Gulika, Abhijit and Brahma muhurta."
+        },
+        {
+          "title": "ISKCON, TTD and Smarta",
+          "text": "Three rows show each tradition's month name and what it observes that day. When they disagree, most often on the Ekadasi fast day, an amber box says who fasts on which day and why, and the month grid marks that day with a small amber dot. TTD and Smarta days are calculated by rule and can differ from a printed panchangam."
+        },
+        {
+          "title": "Choose your city",
+          "text": "Settings, Vaisnava has a City list of 40 Indian cities. Sunrise, moonrise, tithi times and fasting days all follow the chosen city. The same tab has a switch for each tradition: Smarta is on to begin with, and ISKCON and TTD are switched on there. With all three off, Smarta still shows."
         }
       ]
     },
