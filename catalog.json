@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:28:10Z",
+  "updated": "2026-11-29T00:28:19Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -328,6 +328,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kurma-v0.2.1/Kurma-0.2.1.app.zip",
+          "size": 3206916,
+          "sha256": "6dd1073426b9a06a1f70ce1a8b3c77c63e1e19fabdd8a4a9e0a0f0ee97036927"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-28",
           "notes": [
@@ -343,7 +353,7 @@
       ],
       "guide": {
         "path": "guide/kurma/guide.json",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     },
     {
