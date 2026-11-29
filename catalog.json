@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:27:54Z",
+  "updated": "2026-11-29T00:28:02Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -80,6 +80,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/sudarshana-v0.2.1/Sudarshana-0.2.1.app.zip",
+          "size": 2860393,
+          "sha256": "ed6b35bd23b2e86e93d651b32d32b5b538b769869dd2972ab0269f4d58370f21"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-28",
           "notes": [
@@ -94,7 +104,7 @@
       ],
       "guide": {
         "path": "guide/sudarshana/guide.json",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     },
     {
