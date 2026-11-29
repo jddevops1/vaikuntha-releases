@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:28:53Z",
+  "updated": "2026-11-29T00:29:03Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -460,6 +460,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/sakshi-v0.2.1/Sakshi-0.2.1.app.zip",
+          "size": 2537612,
+          "sha256": "66eb8b946010202f747a3b9cb41e2789cadeaba76a36cb2ae2b23c4fd6ec2f4d"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-28",
           "notes": [
@@ -474,7 +484,7 @@
       ],
       "guide": {
         "path": "guide/sakshi/guide.json",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     },
     {
