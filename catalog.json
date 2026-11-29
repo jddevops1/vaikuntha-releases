@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T04:04:34Z",
+  "updated": "2026-11-29T00:08:35Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -156,6 +156,17 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.2",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window opens at the full height of its page again (it was stuck at a sliver).",
+            "Settings window can be resized; it keeps the size you leave it at. The green button fits it to the page again."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.2.2/Kala-0.2.2.app.zip",
+          "size": 3231923,
+          "sha256": "23c1152499e18b96c1ebab5e461f7c8dc02d7ffb4888ca3a7d99028f3e83ed4c"
+        },
+        {
           "version": "0.2.1",
           "date": "2026-11-28",
           "notes": [
@@ -168,7 +179,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.2.1"
+        "version": "0.2.2"
       }
     },
     {
