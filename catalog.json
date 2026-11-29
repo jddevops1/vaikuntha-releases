@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T07:15:56Z",
+  "updated": "2026-11-29T07:16:04Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -131,6 +131,21 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.0",
+          "date": "2026-11-29",
+          "notes": [
+            "**Format bar** in an open note: bold, italic, strikethrough, highlight, link, a Block menu (Text, Heading 1–3, Code, Verse, Quote, Checklist, Bulleted list, Numbered list, Table, Divider) and list buttons. Also on right-click, with shortcuts.",
+            "**Verse block**: serif italic with an accent bar and a small reference line. Saved as a fenced `verse` block, so notes stay plain Markdown.",
+            "Numbered lists, three heading sizes, dividers, highlight, strikethrough, links and simple tables (add or delete rows and columns).",
+            "**Panel**: drag the inner edge to change the width, Expand for a wide view, Open as window to pop it out and Dock to the side to put it back. A note can also open in its own window.",
+            "Find in a note (⌘F), note text size (⌘+ / ⌘−, and in Settings), word count.",
+            "Copy as Formatted Text, and Export as PDF."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.3.0/Shesha-0.3.0.app.zip",
+          "size": 3316542,
+          "sha256": "ad5c03e735c00e68c62877b5ec26ffcdf0d04108163f7a93ad8a70effe8b31ce"
+        },
+        {
           "version": "0.2.1",
           "date": "2026-11-29",
           "notes": [
@@ -160,7 +175,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.2.1"
+        "version": "0.3.0"
       }
     },
     {

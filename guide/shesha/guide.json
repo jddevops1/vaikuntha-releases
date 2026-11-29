@@ -126,7 +126,7 @@
     {
       "id": "notes",
       "title": "Side notes",
-      "summary": "A panel that slides in from the screen edge with coloured folders, checklists, code blocks and images.",
+      "summary": "A panel that slides in from the screen edge with coloured folders. Notes take formatting, verses, code, tables and checklists, and can pop out into their own windows.",
       "symbol": "note.text",
       "image": "notes.png",
       "details": [
@@ -154,6 +154,26 @@
         {
           "title": "Panel options",
           "text": "In Settings > Notes you can pick the panel side (Right or Left), open the panel when the pointer rests at the screen edge for half a second, and keep the panel open when you switch apps."
+        },
+        {
+          "title": "Format bar",
+          "text": "While a note is open, the row under its title has bold, italic, strikethrough, highlight and link, a Block menu (Text, Heading 1 to 3, Code, Verse, Quote, Checklist, Bulleted list, Numbered list, Table, Divider) and the three list buttons. The same commands are on right-click. Command-B, Command-I and Command-K work as usual; the Block menu shows the other shortcuts."
+        },
+        {
+          "title": "Verse block",
+          "text": "Choose Verse in the Block menu (Option-Command-V) for a verse: serif italic lines with an accent bar, line breaks kept exactly. A last line that starts with a dash, such as '— BG 2.47', is shown small as the reference."
+        },
+        {
+          "title": "Wider, popped out, or one note per window",
+          "text": "Drag the panel's inner edge to change its width, or use the Expand button for a wide view. Open as window turns the panel into an ordinary window; Dock to the side, or dragging it to the screen edge, puts it back. Double-click a note card, or choose Open in window, to give one note its own window."
+        },
+        {
+          "title": "Find, text size and word count",
+          "text": "Command-F finds inside the open note. Command-plus and Command-minus change the note text size (also in Settings, Notes). The word and character count sits at the bottom of the note."
+        },
+        {
+          "title": "Copy formatted or export",
+          "text": "Copy as Formatted Text (right-click or the ... menu) copies the selection or the whole note with its formatting, ready to paste into Mail or a document. Export as PDF saves the note as a PDF."
         }
       ]
     },
@@ -189,18 +209,51 @@
     }
   ],
   "shortcuts": [
-    { "keys": "⇧⌘V", "does": "Open the clipboard history (shelf or list)" },
-    { "keys": "⌥⌘N", "does": "Open or close the notes panel" },
-    { "keys": "⇧⌘N", "does": "New note" },
-    { "keys": "⌥⌘S", "does": "Start the paste stack" },
-    { "keys": "⌃⌥V", "does": "Paste next in stack" },
-    { "keys": "↩", "does": "Paste the selected clip" },
-    { "keys": "⇧↩", "does": "Paste as plain text" },
-    { "keys": "⌘1 to ⌘9", "does": "Paste the nth clip" },
-    { "keys": "⌘P", "does": "Pin or unpin" },
-    { "keys": "⌘K", "does": "Keep the clip as a note" }
+    {
+      "keys": "⇧⌘V",
+      "does": "Open the clipboard history (shelf or list)"
+    },
+    {
+      "keys": "⌥⌘N",
+      "does": "Open or close the notes panel"
+    },
+    {
+      "keys": "⇧⌘N",
+      "does": "New note"
+    },
+    {
+      "keys": "⌥⌘S",
+      "does": "Start the paste stack"
+    },
+    {
+      "keys": "⌃⌥V",
+      "does": "Paste next in stack"
+    },
+    {
+      "keys": "↩",
+      "does": "Paste the selected clip"
+    },
+    {
+      "keys": "⇧↩",
+      "does": "Paste as plain text"
+    },
+    {
+      "keys": "⌘1 to ⌘9",
+      "does": "Paste the nth clip"
+    },
+    {
+      "keys": "⌘P",
+      "does": "Pin or unpin"
+    },
+    {
+      "keys": "⌘K",
+      "does": "Keep the clip as a note"
+    }
   ],
   "permissions": [
-    { "name": "Accessibility", "why": "Lets Shesha paste into the app in front and find the text cursor. Without it Shesha only copies and tells you." }
+    {
+      "name": "Accessibility",
+      "why": "Lets Shesha paste into the app in front and find the text cursor. Without it Shesha only copies and tells you."
+    }
   ]
 }
