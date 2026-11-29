@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:27:45Z",
+  "updated": "2026-11-29T00:27:54Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -26,6 +26,16 @@
     "minOS": "15.0",
     "versions": [
       {
+        "version": "0.3.1",
+        "date": "2026-11-29",
+        "notes": [
+          "Settings window can be resized; it keeps the size you leave it at."
+        ],
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaikuntha-v0.3.1/Vaikuntha-0.3.1.app.zip",
+        "size": 2435612,
+        "sha256": "1dac2bc94c072a62a193e8300e87f8a173b6c3b65adaf224382aa9608959e5cb"
+      },
+      {
         "version": "0.3.0",
         "date": "2026-11-28",
         "notes": [
@@ -41,7 +51,7 @@
     ],
     "guide": {
       "path": "guide/vaikuntha/guide.json",
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   },
   "apps": [
