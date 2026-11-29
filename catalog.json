@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:28:36Z",
+  "updated": "2026-11-29T00:28:53Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -497,6 +497,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vyasa-v0.3.1/Vyasa-0.3.1.app.zip",
+          "size": 7477699,
+          "sha256": "0c780cf6cf4ec02e15b539a48b3662606632fa6961271cd537faa81f8db25334"
+        },
+        {
           "version": "0.3.0",
           "date": "2026-11-28",
           "notes": [
@@ -510,7 +520,7 @@
       ],
       "guide": {
         "path": "guide/vyasa/guide.json",
-        "version": "0.3.0"
+        "version": "0.3.1"
       }
     },
     {
