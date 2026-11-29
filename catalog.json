@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:29:03Z",
+  "updated": "2026-11-29T00:34:09Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -377,6 +377,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.8.2",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaijayanti-v0.8.2/Vaijayanti-0.8.2.app.zip",
+          "size": 2756807,
+          "sha256": "fb8b394582e15cbd52978263a97f1b64241b561182872676c61b52ffea36a8fa"
+        },
+        {
           "version": "0.8.1",
           "date": "2026-11-28",
           "notes": [
@@ -389,7 +399,7 @@
       ],
       "guide": {
         "path": "guide/vaijayanti/guide.json",
-        "version": "0.8.1"
+        "version": "0.8.2"
       }
     },
     {
