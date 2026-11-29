@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:28:27Z",
+  "updated": "2026-11-29T00:28:36Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -538,6 +538,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/amrita-v0.2.1/Amrita-0.2.1.app.zip",
+          "size": 4191764,
+          "sha256": "5f42e3a7afaf91e15505221fdb8d3859955c0408d9bba4c264eb1dab0838a853"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-28",
           "notes": [
@@ -552,7 +562,7 @@
       ],
       "guide": {
         "path": "guide/amrita/guide.json",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     }
   ]
