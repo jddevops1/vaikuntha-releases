@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:08:35Z",
+  "updated": "2026-11-29T00:27:45Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -249,6 +249,17 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-11-29",
+          "notes": [
+            "**Open at login** (Settings, General, Startup): Ganga starts in the menu bar when you log in, without opening its window. With the menu-bar item off, the window opens as usual.",
+            "Settings window can be resized; it keeps the size you leave it at. The green button fits it to the page again."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/ganga-v0.4.1/Ganga-0.4.1.app.zip",
+          "size": 5489102,
+          "sha256": "8ca73999ff16fcf0d8f1a16ce01a51f418086c012b5b445b5b7e5769b02f03bc"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-11-28",
           "notes": [
@@ -263,7 +274,7 @@
       ],
       "guide": {
         "path": "guide/ganga/guide.json",
-        "version": "0.4.0"
+        "version": "0.4.1"
       }
     },
     {
