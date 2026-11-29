@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T00:28:02Z",
+  "updated": "2026-11-29T00:28:10Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -131,6 +131,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Settings window can be resized; it keeps the size you leave it at."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.2.1/Shesha-0.2.1.app.zip",
+          "size": 3052948,
+          "sha256": "40c749d85c56ec0092fd9e9df9a7a3992bf923dc2c6ddc8bdb5f5cb3f1a8e9d8"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-28",
           "notes": [
@@ -150,7 +160,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     },
     {
