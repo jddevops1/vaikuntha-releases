@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T07:16:04Z",
+  "updated": "2026-11-29T07:22:25Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -201,6 +201,17 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.1",
+          "date": "2026-11-29",
+          "notes": [
+            "**The Ekadasi ring and the menu-bar marker follow the tradition switches.** With Smarta alone they mark Smarta's fast days; switch ISKCON or TTD on and their days are marked too. When two shown traditions fast on different days, both days are ringed.",
+            "**The dropdown fits.** It now grows with the screen instead of stopping at a fixed height, the \"No events\" area no longer holds empty space, and the Smarta month shows its purnimanta name on a small second line instead of wrapping."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.3.1/Kala-0.3.1.app.zip",
+          "size": 3737425,
+          "sha256": "4c00923f67e8ac335123648e565ae15ced566119f70576a78ecd36c8ed5320bd"
+        },
+        {
           "version": "0.3.0",
           "date": "2026-11-29",
           "notes": [
@@ -238,7 +249,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.3.0"
+        "version": "0.3.1"
       }
     },
     {
