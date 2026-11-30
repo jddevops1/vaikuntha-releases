@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T01:53:25Z",
+  "updated": "2026-11-30T02:02:55Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -141,6 +141,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.2",
+          "date": "2026-11-30",
+          "notes": [
+            "**Final look**: the eye button at the right of a note's title now hides every Markdown marker, not only the ``` lines. Headings, bold, italic, strikethrough, highlight, code and links show without their marks; quotes get a bar; dividers become a line; tables become a grid with lined-up columns.",
+            "**Tick boxes** are drawn as real checkboxes (click to tick), and list dashes as bullets.",
+            "The caret steps over hidden marks, and Backspace at the start of a heading, quote or list item removes its mark. The note file stays plain Markdown."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.3.2/Shesha-0.3.2.app.zip",
+          "size": 3348620,
+          "sha256": "ab060cb2bfdd408da5880238238d391b97582c11c38a6bd454deb74870a7c0ad"
+        },
+        {
           "version": "0.3.1",
           "date": "2026-11-30",
           "notes": [
@@ -195,7 +207,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.3.1"
+        "version": "0.3.2"
       }
     },
     {
