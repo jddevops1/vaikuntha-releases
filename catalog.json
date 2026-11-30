@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T02:02:55Z",
+  "updated": "2026-11-30T02:09:53Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -141,6 +141,19 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.3",
+          "date": "2026-11-30",
+          "notes": [
+            "**Pictures in the text**: with the final look on, an image line is hidden and the picture is shown in its place, fitted to the panel's width. The strip of thumbnails is hidden then, since it would repeat them. A picture that cannot be loaded keeps its line of text.",
+            "**Links**: the address shows while the caret is in the link, so it can be read and changed, and hides again when the caret leaves.",
+            "**Tables**: columns line up with accented and wide letters too, and the arrow keys pass over the hidden rule row.",
+            "Backspace just after a picture removes its whole line."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.3.3/Shesha-0.3.3.app.zip",
+          "size": 3362834,
+          "sha256": "07ed8562f1315ee9ea8e129fa80e06c39c472ed1a7a35ccdc64362f37384d1ec"
+        },
+        {
           "version": "0.3.2",
           "date": "2026-11-30",
           "notes": [
@@ -207,7 +220,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.3.2"
+        "version": "0.3.3"
       }
     },
     {
