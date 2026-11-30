@@ -161,7 +161,7 @@
         },
         {
           "title": "Verse block",
-          "text": "Choose Verse in the Block menu (Option-Command-V) for a verse: serif italic lines with an accent bar, line breaks kept exactly. A last line that starts with a dash, such as '— BG 2.47', is shown small as the reference."
+          "text": "Choose Verse in the Block menu (Option-Command-V) for a verse: serif italic lines with an accent bar, line breaks kept exactly. A last line that starts with a dash, such as '— BG 2.47', is shown small as the reference. The eye button at the right of the note's title hides the ``` lines that open and close verse and code blocks; move the caret onto a hidden line and it shows again."
         },
         {
           "title": "Wider, popped out, or one note per window",
