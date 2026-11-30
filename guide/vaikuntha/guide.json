@@ -41,7 +41,7 @@
       "details": [
         {
           "title": "Read about an app first",
-          "text": "Select an app in the sidebar and the Features tab shows a card for each area of the app, with a picture and a short summary. Click a card to open that area. Apps you have not installed can be read the same way. The Details tab next to it keeps the version list, release notes and settings for that app."
+          "text": "Select an app in the sidebar and the Features tab shows a card for each area of the app, with a picture and a short summary. Click a card to open that area. Apps you have not installed can be read the same way. The Details tab next to it keeps the version list, release notes and settings for that app. For an app that also has an Android build, Details ends with On your phone: a QR code to scan with the phone’s camera and the download link."
         },
         {
           "title": "An opened section",

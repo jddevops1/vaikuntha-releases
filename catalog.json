@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T01:45:48Z",
+  "updated": "2026-11-30T01:53:25Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -25,6 +25,16 @@
     "kind": "window",
     "minOS": "15.0",
     "versions": [
+      {
+        "version": "0.3.2",
+        "date": "2026-11-30",
+        "notes": [
+          "Apps that also have an Android build show it on their Details page under \"On your phone\": a QR code to scan with the phone, and the download link. Kala is the first. Vaikuntha does not install or update the phone app."
+        ],
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaikuntha-v0.3.2/Vaikuntha-0.3.2.app.zip",
+        "size": 2453792,
+        "sha256": "e9f3547700295160d7767be203721327521e27c9a371ebc7edb3f5fe4478c342"
+      },
       {
         "version": "0.3.1",
         "date": "2026-11-29",
@@ -51,7 +61,7 @@
     ],
     "guide": {
       "path": "guide/vaikuntha/guide.json",
-      "version": "0.3.1"
+      "version": "0.3.2"
     }
   },
   "apps": [
@@ -260,6 +270,14 @@
       "guide": {
         "path": "guide/kala/guide.json",
         "version": "0.3.1"
+      },
+      "android": {
+        "version": "0.3.0",
+        "date": "2026-11-30",
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-android-v0.3.0/Kala-0.3.0.apk",
+        "size": 4283213,
+        "sha256": "1f2b0d2d008d5d69c1f6cbcb7fee705d288396c139047904c120cf232a0cc3f3",
+        "minAndroid": "12"
       }
     },
     {
