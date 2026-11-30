@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T02:09:53Z",
+  "updated": "2026-11-30T04:09:35Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -330,6 +330,21 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.1",
+          "date": "2026-11-30",
+          "notes": [
+            "Switching a profile no longer brings every minimised window back on screen. The cause was the Dock being relaunched at the end of every switch. Dock auto-hide, size, position and magnification are now set through System Events, which the Dock takes at once; values the Dock already has are not sent at all",
+            "The Dock (and Finder) are relaunched only when a setting that needs it really changes: Icon and Widget Style, Folder Color, Liquid Glass, hot corners. Widgets and Stage Manager never relaunch the Dock (they belong to the window manager). If System Events is refused, the Dock values are written the old way and the Dock is relaunched once",
+            "The sample profiles (Work, Evening, Presentation) no longer set a default browser, so a switch does not make macOS ask \"Do you want to change your default web browser\". Sample profiles that still carried the browser they shipped with (Edge, Brave, Safari) lose it once on the first launch of this version; a browser you picked yourself is kept. A profile changes the browser only if you choose one in its Tools tab",
+            "When a profile does set a browser, that step now runs last, so the rest of the look is not held up while the macOS dialog waits for an answer",
+            "Hidden desktop icons: the picture Garuda draws over the desktop is resampled at the best quality when it is smaller than the screen",
+            "Version 0.3.1"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.3.1/Garuda-0.3.1.app.zip",
+          "size": 4455318,
+          "sha256": "76d3cfe6861ea9332339d9d592b106a86d696379e00c60c0454f510bb182f7cb"
+        },
+        {
           "version": "0.3.0",
           "date": "2026-11-28",
           "notes": [
@@ -345,7 +360,7 @@
       ],
       "guide": {
         "path": "guide/garuda/guide.json",
-        "version": "0.3.0"
+        "version": "0.3.1"
       }
     },
     {

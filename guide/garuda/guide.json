@@ -18,7 +18,7 @@
         },
         {
           "title": "System settings",
-          "text": "The System tab sets Appearance (Light, Dark or Auto), Liquid Glass, Theme Color, Icon and Widget Style, Folder Color, Stage Manager, Show Widgets, Show Icons, Dock auto-hide, size, magnification and position, and Auto Hide Menu Bar. Some apps pick up a new theme colour only after they are relaunched. Finder and the Dock restart briefly for some changes. Hidden desktop icons are covered by Garuda, so they come back when Garuda quits. Switching between light and dark needs Automation permission for System Events.",
+          "text": "The System tab sets Appearance (Light, Dark or Auto), Liquid Glass, Theme Color, Icon and Widget Style, Folder Color, Stage Manager, Show Widgets, Show Icons, Dock auto-hide, size, magnification and position, and Auto Hide Menu Bar. Some apps pick up a new theme colour only after they are relaunched. Dock auto-hide, size, magnification and position change at once, and the Dock is not restarted for them. Finder and the Dock restart briefly only when Icon and Widget Style, Folder Color, Liquid Glass or a hot corner really changes; a Dock restart brings minimised windows back on screen. Hidden desktop icons are covered by Garuda, so they come back when Garuda quits. Switching between light and dark needs Automation permission for System Events.",
           "image": "look-system.png"
         },
         {
@@ -173,7 +173,7 @@
       "details": [
         {
           "title": "Default browser",
-          "text": "The menu lists your installed browsers under Default Browser. Choose one to make it the default for web links. macOS shows its own confirmation dialog. If you switch on Confirm the default-browser dialog for me in Settings > General and allow Accessibility, Garuda presses the button for you, only in that dialog. A look profile can also set a browser (Tools tab, Browser and typing)."
+          "text": "The menu lists your installed browsers under Default Browser. Choose one to make it the default for web links. macOS shows its own confirmation dialog. If you switch on Confirm the default-browser dialog for me in Settings > General and allow Accessibility, Garuda presses the button for you, only in that dialog. A look profile can also set a browser (Tools tab, Browser and typing); the sample profiles leave your browser alone, and macOS asks you to confirm each change a profile makes."
         },
         {
           "title": "Menu bar and Dock",
