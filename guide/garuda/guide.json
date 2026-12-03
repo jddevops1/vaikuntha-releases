@@ -14,7 +14,7 @@
         },
         {
           "title": "Wallpaper",
-          "text": "On the Background tab, pick System to leave the wallpaper alone, or Garuda to let the profile set it. You can choose a built-in gradient, a picture of your own (Add an image…), or a solid colour. The wallpaper is set for the current Space of each screen only, because macOS has no public way to set every Space."
+          "text": "On the Background tab, pick System to leave the wallpaper alone, or Garuda to let the profile set it. You can choose a built-in gradient, a picture of your own (Add an image…), or a solid colour. A picture close to the screen's shape fills the screen; an upright or square picture is shown whole and centred, with dark bands beside it. The wallpaper is set for the current Space of each screen only, because macOS has no public way to set every Space."
         },
         {
           "title": "System settings",

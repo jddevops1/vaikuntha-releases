@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T04:09:35Z",
+  "updated": "2026-12-03T01:00:47Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -330,6 +330,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.2",
+          "date": "2026-12-03",
+          "notes": [
+            "A wallpaper picture whose shape is far from the screen's (an upright photo on a wide screen, a square picture) is now shown whole and centred, with dark bands in the picture's own colour beside it. Before, it was blown up to fill the screen and most of it was cut off. Pictures close to the screen's shape still fill it",
+            "The same rule is used for the system wallpaper and for the picture Garuda draws when desktop icons are hidden, per screen",
+            "Version 0.3.2"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.3.2/Garuda-0.3.2.app.zip",
+          "size": 4459129,
+          "sha256": "fb3f4ada03177d249b0ca8558c02ec9df224236dca2ada5ec7cf3ae227113683"
+        },
+        {
           "version": "0.3.1",
           "date": "2026-11-30",
           "notes": [
@@ -360,7 +372,7 @@
       ],
       "guide": {
         "path": "guide/garuda/guide.json",
-        "version": "0.3.1"
+        "version": "0.3.2"
       }
     },
     {
