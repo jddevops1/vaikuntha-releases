@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T01:00:47Z",
+  "updated": "2026-12-03T01:18:14Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -330,6 +330,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.3.3",
+          "date": "2026-12-03",
+          "notes": [
+            "Background tab: when a profile uses a picture, a new Picture control chooses Automatic, Fill or Fit. Fill covers the whole screen (edges may be cut off); Fit shows the whole picture, centred, with dark bands; Automatic fills with a picture of the screen's shape and shows any other whole (the behaviour of 0.3.2, and what existing profiles keep)",
+            "The picture Garuda draws when desktop icons are hidden follows the system wallpaper's own setting, so the two always agree",
+            "Version 0.3.3"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.3.3/Garuda-0.3.3.app.zip",
+          "size": 4466081,
+          "sha256": "23f7911390ef4af809fbd3c0216bcc54a00f92f6877b27e427248fdba663b0f8"
+        },
+        {
           "version": "0.3.2",
           "date": "2026-12-03",
           "notes": [
@@ -372,7 +384,7 @@
       ],
       "guide": {
         "path": "guide/garuda/guide.json",
-        "version": "0.3.2"
+        "version": "0.3.3"
       }
     },
     {
