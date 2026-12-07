@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T04:18:19Z",
+  "updated": "2026-12-07T04:19:48Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -601,6 +601,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.6.1",
+          "date": "2026-12-07",
+          "notes": [
+            "While the phone on the cable is still being checked, the Music tab says so instead of only showing Wi-Fi."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/panchajanya-v0.6.1/Panchajanya-0.6.1.app.zip",
+          "size": 2778865,
+          "sha256": "e0c5f340a891179789b955606834d3c5f77f883ab622cab60f7c222b36fbb022"
+        },
+        {
           "version": "0.6.0",
           "date": "2026-12-07",
           "notes": [
@@ -638,7 +648,7 @@
       ],
       "guide": {
         "path": "guide/panchajanya/guide.json",
-        "version": "0.6.0"
+        "version": "0.6.1"
       }
     },
     {
