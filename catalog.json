@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T01:22:00Z",
+  "updated": "2026-12-07T03:30:40Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -246,6 +246,19 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.0",
+          "date": "2026-12-07",
+          "notes": [
+            "**Telugu calendar.** A month in the layout of a printed Telugu calendar: weekdays run down the left, weeks run across. Each day shows its tithi and nakshatra with end times, Varjyam and Durmuhurtam, and festivals in red; Amavasya and Pournami are marked. Selecting a day shows sunrise and sunset, month and paksham, tithi, nakshatram, yogam, karanam, Varjyam, Durmuhurtam, Rahu kalam, Yamagandam, Gulika and Abhijit, and a list of the month's festivals sits beside it.",
+            "**In the calendar window and the menu bar.** The window has a fourth view, Telugu (⌘4). The dropdown has a Telugu page (button at the bottom, tab at the top, ⌘3) with a compact month and the full detail of the selected day; Kala remembers which page you used last.",
+            "**Telugu script or English letters.** Settings, General, \"Telugu calendar language\" (Telugu to begin with); the Telugu view and page also have a switch of their own. Names follow Telugu usage (Padyami, Suddha and Bahula, Telugu nakshatra and samvatsara names).",
+            "Varjyam and Durmuhurtam are calculated by the customary rule and are not yet checked against a printed panchangam."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.4.0/Kala-0.4.0.app.zip",
+          "size": 3940873,
+          "sha256": "c0b882cdc3d6dc3d9d042fff03376f884c470af6c9d7999f30e8827bb077386d"
+        },
+        {
           "version": "0.3.1",
           "date": "2026-11-29",
           "notes": [
@@ -294,7 +307,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.3.1"
+        "version": "0.4.0"
       },
       "android": {
         "version": "0.3.0",

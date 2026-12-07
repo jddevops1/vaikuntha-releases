@@ -29,7 +29,7 @@
     },
     {
       "id": "calendar-window",
-      "title": "Week, Month and Year views",
+      "title": "Week, Month, Year and Telugu views",
       "summary": "A full calendar window with three views and a sidebar to switch calendars on and off.",
       "symbol": "calendar",
       "image": "month.png",
@@ -111,6 +111,10 @@
         {
           "title": "Choose your city",
           "text": "Settings, Vaisnava has a City list of 40 Indian cities. Sunrise, moonrise, tithi times and fasting days all follow the chosen city. The same tab has a switch for each tradition: Smarta is on to begin with, and ISKCON and TTD are switched on there. With all three off, Smarta still shows."
+        },
+        {
+          "title": "Telugu calendar",
+          "text": "The Telugu view of the calendar window (and the Telugu page of the dropdown) shows the month as a printed Telugu calendar does: weekdays down the left, weeks across. Each day has its tithi and nakshatra with end times, Varjyam, Durmuhurtam and festivals, and selecting a day lists sunrise, yogam, karanam, Rahu kalam and more. Settings, General, 'Telugu calendar language' switches between Telugu script and English letters. Varjyam and Durmuhurtam are calculated by the customary rule and can differ from a printed panchangam."
         }
       ]
     },
