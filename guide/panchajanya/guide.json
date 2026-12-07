@@ -1,5 +1,5 @@
 {
-  "tagline": "Use a Samsung Galaxy phone from your Mac over Bluetooth: calls, texts, contacts and music, with no cable.",
+  "tagline": "Use a Samsung Galaxy phone from your Mac: calls, texts and contacts over Bluetooth with no cable, and music by cable or Wi-Fi.",
   "sections": [
     {
       "id": "link",
@@ -93,16 +93,30 @@
     {
       "id": "music",
       "title": "Send music to the phone",
-      "summary": "Drop music folders or files onto the app and send them to the phone over Wi-Fi.",
+      "summary": "Drop music folders or files onto the app and send them to the phone by cable when it is plugged in, or over Wi-Fi.",
       "symbol": "music.note",
       "details": [
         {
-          "title": "Needs LocalSend on the phone",
-          "text": "This is the one feature that needs an app on the phone: the free LocalSend app, which needs no account. The phone and Mac must be on the same Wi-Fi. Music goes straight from the Mac to the phone, encrypted."
+          "title": "Cable or Wi-Fi",
+          "text": "Plug the phone into the Mac with a USB cable, unlock it and choose File transfer in the notification on the phone. Music then goes by cable on its own, with nothing to install, into the phone's Music folder. At the top of the Music section, Sending by shows Cable or Wi-Fi. If the phone is plugged in but locked or not set to File transfer, the app says so and uses Wi-Fi until it is ready. Unplug or plug in at any time: the file being sent finishes first, and the next files use the other way. The cable shows File 3 of 12 instead of a byte count. A file of 4 GB or more cannot go by cable and goes by Wi-Fi.",
+          "steps": [
+            "Plug the phone into the Mac with a USB cable",
+            "Unlock the phone and choose File transfer",
+            "Open Music in Panchajanya: it shows Sending by Cable",
+            "Drop your folders in and click Send to Phone"
+          ]
         },
         {
-          "title": "Set up",
-          "text": "The Music section has a Phone Setup… guide. It tells you to install LocalSend, keep both devices on the same Wi-Fi and open LocalSend before you send, and to pick your Music folder as LocalSend's save folder. The phone may not answer while it is asleep.",
+          "title": "Where the music lands by cable",
+          "text": "Folders are copied into the phone's Music folder with the same folder structure. A file with the same name and size already there is skipped; the same name with a different size is replaced. The app checks the phone has room first."
+        },
+        {
+          "title": "Wi-Fi needs LocalSend on the phone",
+          "text": "Over Wi-Fi the phone needs the free LocalSend app, which needs no account. The phone and Mac must be on the same Wi-Fi. Music goes straight from the Mac to the phone, encrypted. The cable does not need LocalSend."
+        },
+        {
+          "title": "Set up Wi-Fi",
+          "text": "For Wi-Fi, the Music section has a Phone Setup… guide. It tells you to install LocalSend, keep both devices on the same Wi-Fi and open LocalSend before you send, and to pick your Music folder as LocalSend's save folder. The phone may not answer while it is asleep.",
           "steps": [
             "Install LocalSend on the phone",
             "Keep both devices on the same Wi-Fi and open LocalSend on the phone",
@@ -112,7 +126,7 @@
         },
         {
           "title": "Send",
-          "text": "Drop folders or files in, or click Choose… or Add…, then Send to Phone. Folders keep their names. Skip files already sent avoids sending the same files twice. Clear empties the list and Cancel stops a transfer."
+          "text": "Drop folders or files in, or click Choose… or Add…, then Send to Phone. Folders keep their names. Skip files already sent avoids sending the same files twice over Wi-Fi (the cable always skips what is already on the phone). Clear empties the list and Cancel stops a transfer. When it finishes, the summary says how many files went by cable and how many by Wi-Fi."
         }
       ]
     },

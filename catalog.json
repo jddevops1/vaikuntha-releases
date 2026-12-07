@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T03:30:40Z",
+  "updated": "2026-12-07T03:35:00Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -580,6 +580,21 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.6.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Music goes by cable when the phone is plugged in: with the phone unlocked and set to File transfer, Send to Phone uses the USB cable on its own; otherwise it keeps using Wi-Fi through LocalSend, exactly as before. Nothing to install or switch on the phone, and no USB debugging.",
+            "The Music tab shows \"Sending by Cable\" or \"Sending by Wi-Fi\", and switches when you plug in or unplug. It never switches in the middle of a file: that file finishes (or fails), and the next ones use the new route. If the phone is plugged in but locked or not set to File transfer, the tab says so and uses Wi-Fi meanwhile.",
+            "On the cable, folders are copied into the phone's Music folder with the same folder structure (missing folders are made, existing ones reused). A file already there with the same name and size is skipped; the same name with a different size is replaced. The free space on the phone is checked first.",
+            "The cable shows one moving bar per file and \"File 3 of 12\" rather than a byte count. A file of 4 GB or more cannot go by cable; it goes by Wi-Fi if a phone is chosen there, else it is marked failed with a reason.",
+            "If the cable is unplugged during a send, that file fails cleanly, the rest continue over Wi-Fi when a phone is chosen, and the summary says how many went which way.",
+            "The diagnostics log records counts, sizes, response codes and durations for the cable route, never file or folder names."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/panchajanya-v0.6.0/Panchajanya-0.6.0.app.zip",
+          "size": 2778728,
+          "sha256": "5fb9fc238a6e7bba037539b410c8392d0d41486e77f09e819693b71caee602f9"
+        },
+        {
           "version": "0.5.2",
           "date": "2026-11-29",
           "notes": [
@@ -602,7 +617,7 @@
       ],
       "guide": {
         "path": "guide/panchajanya/guide.json",
-        "version": "0.5.2"
+        "version": "0.6.0"
       }
     },
     {
