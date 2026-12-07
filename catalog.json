@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T03:35:00Z",
+  "updated": "2026-12-07T03:38:53Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -246,6 +246,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-07",
+          "notes": [
+            "**The menu-bar dropdown opens on the Telugu page.** Kala still remembers the page you used last, so choosing Month keeps it on Month."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.4.1/Kala-0.4.1.app.zip",
+          "size": 3940921,
+          "sha256": "20ca04ae40d0da7b929bfffa6ce55cd0ff73129f7e227fc3c0c0cf90b14c0af6"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-07",
           "notes": [
@@ -307,7 +317,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.4.0"
+        "version": "0.4.1"
       },
       "android": {
         "version": "0.3.0",
