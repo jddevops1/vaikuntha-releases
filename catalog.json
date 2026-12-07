@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T04:19:48Z",
+  "updated": "2026-12-07T04:21:00Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -601,6 +601,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.6.2",
+          "date": "2026-12-07",
+          "notes": [
+            "The Music tab always says what the cable is doing (no phone on the cable, checking, unlock needed, phone found) and has a Check Cable button to look again."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/panchajanya-v0.6.2/Panchajanya-0.6.2.app.zip",
+          "size": 2780767,
+          "sha256": "b780cdb1550d146e19b12a08d01c4fc184255814f6ee47a31985e5addaf6d24e"
+        },
+        {
           "version": "0.6.1",
           "date": "2026-12-07",
           "notes": [
@@ -648,7 +658,7 @@
       ],
       "guide": {
         "path": "guide/panchajanya/guide.json",
-        "version": "0.6.1"
+        "version": "0.6.2"
       }
     },
     {
