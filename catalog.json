@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T04:29:52Z",
+  "updated": "2026-12-10T10:05:11Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -141,6 +141,22 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.0",
+          "date": "2026-12-10",
+          "notes": [
+            "**Named clips**: give a clip a short name (up to 80 characters) with ⌘N, or right-click and choose Name… (Rename… and Remove Name for a named clip). A small field opens on the card in the shelf and in the row in the list at the pointer: Return saves, Escape cancels, an empty name removes it.",
+            "A named card shows the name as its title with the clip beneath it; a named row shows the name first and the clip dimmed after it. Unnamed clips look as before. Content is never hidden.",
+            "**Search by name**: the name is searchable, and a clip whose name matches comes before clips that match only by content.",
+            "**Naming stores the clip**: a clip in History moves to the Pinned board; a clip already on a board stays where it is. Removing a name does not unpin it. The name survives copying the same text again.",
+            "**Pinboards in iCloud** carry the names. Data synced before this version has no names and still loads.",
+            "**Boards in the list at the pointer**: a row of chips under the search field shows All and each pinboard in the shelf's order, so every board, such as Passwords, can be reached there. The list opens on All (Pinned, then History) and All searches every board. Choosing a board shows only its clips and a search then stays inside it. ⌘] and ⌘[ move to the next and previous chip. Boards are still made and renamed on the shelf.",
+            "The clipboard database upgrades in place on first launch (schema version 2); nothing is lost."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.4.0/Shesha-0.4.0.app.zip",
+          "size": 3418374,
+          "sha256": "404b6b6d73de058878aedcf38818ef9708c90fe247cf38c7eaa3a26ffd97c32f"
+        },
+        {
           "version": "0.3.3",
           "date": "2026-11-30",
           "notes": [
@@ -220,7 +236,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.3.3"
+        "version": "0.4.0"
       }
     },
     {

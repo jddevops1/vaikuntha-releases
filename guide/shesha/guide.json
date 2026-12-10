@@ -27,7 +27,12 @@
         },
         {
           "title": "Keys on the shelf",
-          "text": "Command-P pins the card to a pinboard, Command-K keeps it as a note, Space previews it, Command-Delete deletes it, and Tab or Shift-Tab switches between History and your pinboards. Right-click a card for Paste, Paste as Plain Text, Copy, Pin to, Keep as Note and Delete."
+          "text": "Command-P pins the card to a pinboard, Command-K keeps it as a note, Command-N names it, Space previews it, Command-Delete deletes it, and Tab or Shift-Tab switches between History and your pinboards. Right-click a card for Paste, Paste as Plain Text, Copy, Pin to, Keep as Note, Name (Rename and Remove Name for a named clip) and Delete."
+        },
+        {
+          "title": "Name a clip",
+          "text": "Press Command-N on a card, or right-click it and choose Name…, to give it a short name (up to 80 characters). A small field opens on the card: Return saves, Escape cancels, and an empty name removes the name. A named card shows the name as its title with the clip beneath it, and the name is searchable: a clip whose name matches your search is listed before clips that only match by content. Naming a clip stores it: a clip from History moves to the Pinned board, and a clip already on a board stays where it is. Removing the name does not unpin the clip. The clip's content stays visible, and the name travels with the clip when pinboards are kept in iCloud.",
+          "image": "shelf-named.png"
         },
         {
           "title": "Plain text by default",
@@ -57,9 +62,18 @@
           "text": "The list opens just below and right of the mouse pointer. Near a screen edge it flips left or up, and it stays on the screen that holds the pointer, clear of the menu bar and Dock. \"List opens at\" can be set to \"The text cursor\" instead. That works only when Accessibility is already allowed; otherwise Shesha falls back to the pointer."
         },
         {
+          "title": "Pinboards in the list",
+          "text": "A row of chips under the search field lists All and then each pinboard, in the same order as on the shelf. All is where the list always opens: pinned clips first, then History, and a search there looks through every board. Click a board chip, or press Command-] and Command-[ for the next and previous chip, to show only that board's clips; a search then stays inside that board. The row scrolls sideways when the boards do not fit. Boards are still made and renamed on the shelf.",
+          "image": "list-boards.png"
+        },
+        {
           "title": "Search and kinds",
-          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Pinned clips come first under a Pinned header, then the rest under History. Command-F jumps back to the search field.",
+          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Under All, pinned clips come first under a Pinned header, then the rest under History. Command-F jumps back to the search field.",
           "image": "list-search.png"
+        },
+        {
+          "title": "Name a clip",
+          "text": "Press Command-N on a row, or right-click it and choose Name…, to type a name in the row: Return saves, Escape cancels, and an empty name removes it. A named row shows the name first, then the clip dimmed after it. Naming stores the clip in the same way as on the shelf, and the name is searchable."
         },
         {
           "title": "Preview beside the list",
@@ -68,7 +82,7 @@
         },
         {
           "title": "Pasting from the list",
-          "text": "Up and down arrows move, Return pastes, Shift-Return or Option-Return pastes as plain text, Command-1 to Command-9 pastes the nth row, Command-P pins or unpins, Command-K keeps as a note and Delete removes the row. Clicking a row pastes it, and right-clicking gives the same menu as a shelf card. Escape closes the list."
+          "text": "Up and down arrows move, Return pastes, Shift-Return or Option-Return pastes as plain text, Command-1 to Command-9 pastes the nth row, Command-P pins or unpins, Command-K keeps as a note, Command-N names the clip and Delete removes the row. Clicking a row pastes it, and right-clicking gives the same menu as a shelf card. Escape closes the list."
         },
         {
           "title": "Stays out of the way",
@@ -93,7 +107,11 @@
         },
         {
           "title": "Boards in the list",
-          "text": "The pointer list shows every pinboard's items first under Pinned, then History."
+          "text": "The pointer list has a chip for All and one for each pinboard. All shows every pinboard's items first under Pinned, then History; a board chip shows only that board."
+        },
+        {
+          "title": "Names",
+          "text": "A clip can carry a name (Command-N, or Name… in the clip menu). Naming a clip in History pins it to the first pinboard, called Pinned, which is made for you if there is none. Names are kept with the clip when pinboards are synced through iCloud, and older synced data without names still loads."
         }
       ]
     },
@@ -248,6 +266,14 @@
     {
       "keys": "⌘K",
       "does": "Keep the clip as a note"
+    },
+    {
+      "keys": "⌘N",
+      "does": "Name the selected clip (shelf and list)"
+    },
+    {
+      "keys": "⌘[ and ⌘]",
+      "does": "Previous or next pinboard chip in the list"
     }
   ],
   "permissions": [
