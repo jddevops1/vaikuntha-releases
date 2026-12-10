@@ -63,12 +63,12 @@
         },
         {
           "title": "Boards in the list",
-          "text": "A row of chips under the search field lists Everything and then each board, in the same order as on the shelf. Everything is where the list always opens: clips on boards first, then History, and a search there looks through every board. Click a board chip, or press Command-] and Command-[ for the next and previous chip, to show only that board's clips; a search then stays inside that board. The row scrolls sideways when the boards do not fit. Boards are still made and renamed on the shelf.",
+          "text": "A row of chips under the search field lists History and then each board, in the same order as on the shelf. History is where the list always opens and shows only your recent clips; a search there looks through every board as well. Click a board chip, or press Command-] and Command-[ for the next and previous chip, to show only that board's clips; a search then stays inside that board. The row scrolls sideways when the boards do not fit. Boards are still made and renamed on the shelf.",
           "image": "list-boards.png"
         },
         {
           "title": "Search and kinds",
-          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Under Everything, clips on boards come first under an On boards header, then the rest under History. Command-F jumps back to the search field.",
+          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. On the History tab a search also finds clips on your boards: those come first under an On boards header, marked with a folder, then the rest under History (the headers appear only when both have results). The field reads \"Search everything\" there and \"Search\" followed by the board's name on a board tab. Command-1 to Command-9 paste the rows as shown. Command-F jumps back to the search field.",
           "image": "list-search.png"
         },
         {
@@ -107,7 +107,7 @@
         },
         {
           "title": "Boards in the list",
-          "text": "The pointer list has a chip for Everything and one for each board. Everything shows the clips on every board first under On boards, then History; a board chip shows only that board."
+          "text": "The pointer list has a History chip and one for each board. History shows your recent clips, and a search there also looks through every board; a board chip shows only that board, and a search there stays inside it."
         },
         {
           "title": "Names",

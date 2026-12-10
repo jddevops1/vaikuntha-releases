@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:17:45Z",
+  "updated": "2026-12-10T10:51:08Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -141,6 +141,19 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.2",
+          "date": "2026-12-10",
+          "notes": [
+            "**Tabs in the list at the pointer**: the first chip is now \"History\" (tooltip \"Recent clips\") instead of \"Everything\". With nothing typed it shows only your recent clips: the \"On boards\" section is gone from it, and the list always opens on this tab. Each board keeps its own chip after it, and Command-[ and Command-] still step through the chips.",
+            "**Search from History looks everywhere**: typing on the History tab also finds clips on every board, name matches first, and board clips keep their folder mark. The \"On boards\" and \"History\" headers appear only then, and only when both have results. The field reads \"Search everything\" on the History tab and \"Search\" plus the board's name on a board tab, where a search stays inside that board.",
+            "Command-1 to Command-9 follow the rows shown, so on the History tab with nothing typed Command-1 is the newest History clip.",
+            "The shelf is unchanged."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.4.2/Shesha-0.4.2.app.zip",
+          "size": 3428522,
+          "sha256": "88c1ee819ea9ccc656172dd8badc5bbb3898dde7d23451d5305de3f4d01abdf3"
+        },
+        {
           "version": "0.4.1",
           "date": "2026-12-10",
           "notes": [
@@ -250,7 +263,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.4.1"
+        "version": "0.4.2"
       }
     },
     {
