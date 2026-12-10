@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:51:08Z",
+  "updated": "2026-12-10T15:43:27Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -90,6 +90,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.2.2",
+          "date": "2026-12-10",
+          "notes": [
+            "Uses far less memory when left running for days: old screenshots are no longer kept in memory, they are opened from the history when you need them",
+            "Screenshots you copy, save, annotate or pin from the history still work as before",
+            "Leftover full-screen pictures from a cancelled capture are cleared"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/sudarshana-v0.2.2/Sudarshana-0.2.2.app.zip",
+          "size": 2889005,
+          "sha256": "b70899d84f4786c91aadce7e9a864af55f2f42f0a745ff828f002211646c1848"
+        },
+        {
           "version": "0.2.1",
           "date": "2026-11-29",
           "notes": [
@@ -114,7 +126,7 @@
       ],
       "guide": {
         "path": "guide/sudarshana/guide.json",
-        "version": "0.2.1"
+        "version": "0.2.2"
       }
     },
     {
