@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T15:43:27Z",
+  "updated": "2026-12-10T16:11:36Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -419,6 +419,21 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.0",
+          "date": "2026-12-10",
+          "notes": [
+            "Ambience: a soft nature sound behind your work, chosen in Settings > Effects or in the menu under Typing Effects. Scenes: Rain on the window, Thunderstorm, Forest morning, Ocean waves, Stream and Night crickets. Off by default",
+            "Soft music: slow, gentle chords with an occasional soft bell, on its own or over a scene. Separate volume sliders for Ambience and Music, quiet by default and applied while playing",
+            "Everything is made by Garuda itself, with no sound files and no downloads. Sounds fade in and out, play apart from key sounds, use very little processor time, and stop completely when both are off",
+            "garuda://ambience/<id> and garuda://music/on, off or toggle control it from other apps. A look profile can choose an Ambience scene (older profiles load as before)",
+            "Sky, Raindrops: rewritten to look like rain on a window. Drops land and swallow what they touch, mist builds up and slowly dries, heavy drops slide with stick and slip, wander sideways and leave a clear track, and shrink until they stop. Typing adds a few drops",
+            "Version 0.4.0"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.4.0/Garuda-0.4.0.app.zip",
+          "size": 4611787,
+          "sha256": "eced93c00f6b129c594668d957c13f9d863a31967d750d1074d3b4e908b7375f"
+        },
+        {
           "version": "0.3.4",
           "date": "2026-12-03",
           "notes": [
@@ -484,7 +499,7 @@
       ],
       "guide": {
         "path": "guide/garuda/guide.json",
-        "version": "0.3.4"
+        "version": "0.4.0"
       }
     },
     {

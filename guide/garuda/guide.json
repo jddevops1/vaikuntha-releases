@@ -39,8 +39,8 @@
     },
     {
       "id": "effects",
-      "title": "Typing effects, Sky and sound",
-      "summary": "Draw small effects at the text caret as you type, add a soft layer over the desktop called Sky, and play synthesised key sounds. All of it is set in Settings > Effects.",
+      "title": "Typing effects, Sky, sound and Ambience",
+      "summary": "Draw small effects at the text caret as you type, add a soft layer over the desktop called Sky, play synthesised key sounds, and play a soft nature sound or music called Ambience. All of it is set in Settings > Effects.",
       "symbol": "sparkles",
       "image": "effects-picker.png",
       "details": [
@@ -66,6 +66,10 @@
           "title": "Key sounds",
           "text": "Choose a keyboard sound: Classic, or one of nine synthesised keyboards (Blue, Brown, Red, Buckling Spring, Topre, Cream, Typewriter, Laptop, Bubble), each with separate key-down and key-up sounds. Use the play button to hear one and the slider for volume. Import a sound pack… copies a folder of your own .wav, .aiff or .m4a files into Garuda. Sounds stay quiet while a call or dictation is using the microphone.",
           "image": "sound-packs.png"
+        },
+        {
+          "title": "Ambience",
+          "text": "Ambience plays a soft nature sound behind your work. Choose Off, Rain on the window, Thunderstorm, Forest morning, Ocean waves, Stream or Night crickets under Ambience in Settings > Effects, or in the menu under Typing Effects. Soft music is a separate switch: slow, gentle chords with an occasional soft bell, which plays on its own or over a scene. Each has its own volume slider (quiet by default) that works while it plays. Everything is made by Garuda itself, so nothing is downloaded or played from a file, and it uses very little of the processor. Sound fades in and out over a moment when you start, stop or change it, and stops completely when both are off. It plays separately from key sounds, so the two work together. Ambience is off until you choose a scene, and a look profile can pick a scene too (Typing effects, Ambience)."
         },
         {
           "title": "Focus dim",
@@ -189,7 +193,7 @@
         },
         {
           "title": "garuda:// links",
-          "text": "Other apps, scripts and Shortcuts can use links such as garuda://switch-profile?profile=Evening, garuda://next-profile, garuda://restore, garuda://typing-effects, garuda://focus-dim, garuda://cat-mode, garuda://cleaning-mode, garuda://default-browser?bundle=com.apple.Safari, garuda://profiles, garuda://settings, garuda://action/<id> for a quick action, garuda://tweak/<id>?on=1 for a tweak, and garuda://effect/<id>, garuda://sky/<id> or garuda://sound/<id> for typing effect options."
+          "text": "Other apps, scripts and Shortcuts can use links such as garuda://switch-profile?profile=Evening, garuda://next-profile, garuda://restore, garuda://typing-effects, garuda://focus-dim, garuda://cat-mode, garuda://cleaning-mode, garuda://default-browser?bundle=com.apple.Safari, garuda://profiles, garuda://settings, garuda://action/<id> for a quick action, garuda://tweak/<id>?on=1 for a tweak, and garuda://effect/<id>, garuda://sky/<id> or garuda://sound/<id> for typing effect options, garuda://ambience/<id> to choose an Ambience scene (rain, thunderstorm, forest, ocean, stream, night or off), and garuda://music/on, garuda://music/off or garuda://music/toggle for the soft music."
         }
       ]
     }
