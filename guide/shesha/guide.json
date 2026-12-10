@@ -14,7 +14,7 @@
         },
         {
           "title": "Search and filter by kind",
-          "text": "Type to search the history. The chips above the cards (All, Text, Links, Images, Files, Code, Colours) narrow it to one kind. In Settings > Clipboard, \"Keep history for\" offers 1 week, 1 month, 3 months or Forever. Pinned items are never removed."
+          "text": "Type to search the history. The chips above the cards (All, Text, Links, Images, Files, Code, Colours) narrow it to one kind. In Settings > Clipboard, \"Keep history for\" offers 1 week, 1 month, 3 months or Forever. Clips on a board are never removed."
         },
         {
           "title": "Open the shelf and paste",
@@ -27,11 +27,11 @@
         },
         {
           "title": "Keys on the shelf",
-          "text": "Command-P pins the card to a pinboard, Command-K keeps it as a note, Command-N names it, Space previews it, Command-Delete deletes it, and Tab or Shift-Tab switches between History and your pinboards. Right-click a card for Paste, Paste as Plain Text, Copy, Pin to, Keep as Note, Name (Rename and Remove Name for a named clip) and Delete."
+          "text": "Command-M opens the Move to menu for the card, Command-K keeps it as a note, Command-N names it, Space previews it, Command-Delete deletes it, and Tab or Shift-Tab switches between History and your boards. Right-click a card for Paste, Paste as Plain Text, Copy, Move to, Keep as Note, Name (Rename and Remove Name for a named clip) and Delete."
         },
         {
           "title": "Name a clip",
-          "text": "Press Command-N on a card, or right-click it and choose Name…, to give it a short name (up to 80 characters). A small field opens on the card: Return saves, Escape cancels, and an empty name removes the name. A named card shows the name as its title with the clip beneath it, and the name is searchable: a clip whose name matches your search is listed before clips that only match by content. Naming a clip stores it: a clip from History moves to the Pinned board, and a clip already on a board stays where it is. Removing the name does not unpin the clip. The clip's content stays visible, and the name travels with the clip when pinboards are kept in iCloud.",
+          "text": "Press Command-N on a card, or right-click it and choose Name…, to give it a short name (up to 80 characters). A small field opens on the card: Return saves, Escape cancels, and an empty name removes the name. A named card shows the name as its title with the clip beneath it, and the name is searchable: a clip whose name matches your search is listed before clips that only match by content. Naming a clip stores it: a clip from History moves to the first board, and a clip already on a board stays where it is. Removing the name does not move the clip. The clip's content stays visible, and the name travels with the clip when boards are kept in iCloud.",
           "image": "shelf-named.png"
         },
         {
@@ -62,13 +62,13 @@
           "text": "The list opens just below and right of the mouse pointer. Near a screen edge it flips left or up, and it stays on the screen that holds the pointer, clear of the menu bar and Dock. \"List opens at\" can be set to \"The text cursor\" instead. That works only when Accessibility is already allowed; otherwise Shesha falls back to the pointer."
         },
         {
-          "title": "Pinboards in the list",
-          "text": "A row of chips under the search field lists All and then each pinboard, in the same order as on the shelf. All is where the list always opens: pinned clips first, then History, and a search there looks through every board. Click a board chip, or press Command-] and Command-[ for the next and previous chip, to show only that board's clips; a search then stays inside that board. The row scrolls sideways when the boards do not fit. Boards are still made and renamed on the shelf.",
+          "title": "Boards in the list",
+          "text": "A row of chips under the search field lists Everything and then each board, in the same order as on the shelf. Everything is where the list always opens: clips on boards first, then History, and a search there looks through every board. Click a board chip, or press Command-] and Command-[ for the next and previous chip, to show only that board's clips; a search then stays inside that board. The row scrolls sideways when the boards do not fit. Boards are still made and renamed on the shelf.",
           "image": "list-boards.png"
         },
         {
           "title": "Search and kinds",
-          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Under All, pinned clips come first under a Pinned header, then the rest under History. Command-F jumps back to the search field.",
+          "text": "Type to search. The icon chips filter by kind, and Tab moves to the next kind. Under Everything, clips on boards come first under an On boards header, then the rest under History. Command-F jumps back to the search field.",
           "image": "list-search.png"
         },
         {
@@ -82,7 +82,7 @@
         },
         {
           "title": "Pasting from the list",
-          "text": "Up and down arrows move, Return pastes, Shift-Return or Option-Return pastes as plain text, Command-1 to Command-9 pastes the nth row, Command-P pins or unpins, Command-K keeps as a note, Command-N names the clip and Delete removes the row. Clicking a row pastes it, and right-clicking gives the same menu as a shelf card. Escape closes the list."
+          "text": "Up and down arrows move, Return pastes, Shift-Return or Option-Return pastes as plain text, Command-1 to Command-9 pastes the nth row, Command-M opens the Move to menu, Command-K keeps as a note, Command-N names the clip and Delete removes the row. Clicking a row pastes it, and right-clicking gives the same menu as a shelf card. Escape closes the list."
         },
         {
           "title": "Stays out of the way",
@@ -93,25 +93,25 @@
     },
     {
       "id": "pinboards",
-      "title": "Pinboards",
-      "summary": "Named collections for clips you want to keep. Pinned items never expire.",
-      "symbol": "pin",
+      "title": "Boards",
+      "summary": "Named folders for clips you want to keep. Clips on a board never expire.",
+      "symbol": "folder",
       "details": [
         {
-          "title": "Pin a clip",
-          "text": "Press Command-P on the shelf or the list, or right-click a clip and use Pin to. If you have no pinboard yet, the list makes one for you. In the list, Command-P on a pinned clip unpins it."
+          "title": "Move a clip",
+          "text": "Press Command-M on the shelf or the list, or right-click a clip and choose Move to. The menu lists your boards in order, with the clip's current board ticked, then History, and on the shelf New Board…. Choosing History is the only way to take a clip off a board; it then goes back to History, where it expires like any other clip."
         },
         {
           "title": "Make and manage boards",
-          "text": "On the shelf, the + button next to the board tabs adds a pinboard; the context menu also offers New Pinboard…. Boards can be renamed. Deleting a board asks first, and its items move back to History. Use Move to and Unpin in the clip menu to shuffle items between boards."
+          "text": "On the shelf, the + button next to the board tabs adds a board; the Move to menu also offers New Board…. Boards can be renamed. Deleting a board asks first, and its items move back to History. Use Move to in the clip menu to shuffle clips between boards."
         },
         {
           "title": "Boards in the list",
-          "text": "The pointer list has a chip for All and one for each pinboard. All shows every pinboard's items first under Pinned, then History; a board chip shows only that board."
+          "text": "The pointer list has a chip for Everything and one for each board. Everything shows the clips on every board first under On boards, then History; a board chip shows only that board."
         },
         {
           "title": "Names",
-          "text": "A clip can carry a name (Command-N, or Name… in the clip menu). Naming a clip in History pins it to the first pinboard, called Pinned, which is made for you if there is none. Names are kept with the clip when pinboards are synced through iCloud, and older synced data without names still loads."
+          "text": "A clip can carry a name (Command-N, or Name… in the clip menu). Naming a clip in History moves it to the first board, which is made for you (called Board 1) if there is none. Names are kept with the clip when boards are synced through iCloud, and older synced data without names still loads."
         }
       ]
     },
@@ -208,7 +208,7 @@
         },
         {
           "title": "Pause and clear",
-          "text": "Pause recording and Clear History… are in Settings > Clipboard and in the menu-bar menu. Clearing asks first and keeps pinned items."
+          "text": "Pause recording and Clear History… are in Settings > Clipboard and in the menu-bar menu. Clearing asks first and keeps clips on boards."
         },
         {
           "title": "Menu bar, Dock, login",
@@ -217,7 +217,7 @@
         },
         {
           "title": "Settings in iCloud",
-          "text": "Shesha keeps your settings, side notes and pinboards in iCloud Drive, in the Vishnu Suite folder, under Shesha, so a new Mac or a reinstall picks them up again. That is: the options in Settings, your shortcuts, the ignore list, Shesha's theme choice, the notes in your notes folder with their small pictures, and your pinboards with the text and pictures pinned to them. Your clipboard history is never uploaded. Neither are file clips, pinned items over 1 MB, the Pause switch, where your notes folder is, the menu-bar and Dock choice or window positions. A new Mac gets the pinboards only while it has none of its own; a notes folder you choose later is filled from iCloud, and choosing it deletes nothing in iCloud. In Settings > General > iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Shesha quietly keeps everything local."
+          "text": "Shesha keeps your settings, side notes and boards in iCloud Drive, in the Vishnu Suite folder, under Shesha, so a new Mac or a reinstall picks them up again. That is: the options in Settings, your shortcuts, the ignore list, Shesha's theme choice, the notes in your notes folder with their small pictures, and your pinboards with the text and pictures pinned to them. Your clipboard history is never uploaded. Neither are file clips, pinned items over 1 MB, the Pause switch, where your notes folder is, the menu-bar and Dock choice or window positions. A new Mac gets the pinboards only while it has none of its own; a notes folder you choose later is filled from iCloud, and choosing it deletes nothing in iCloud. In Settings > General > iCloud, turn Keep settings in iCloud off to stop; this Mac keeps its own copy and the iCloud copy stays until you delete it in Finder. Show in Finder opens the folder. If iCloud Drive is off on the Mac, Shesha quietly keeps everything local."
         },
         {
           "title": "Commands by URL",
@@ -260,8 +260,8 @@
       "does": "Paste the nth clip"
     },
     {
-      "keys": "⌘P",
-      "does": "Pin or unpin"
+      "keys": "⌘M",
+      "does": "Move the clip to a board or History (shelf and list)"
     },
     {
       "keys": "⌘K",
@@ -273,7 +273,7 @@
     },
     {
       "keys": "⌘[ and ⌘]",
-      "does": "Previous or next pinboard chip in the list"
+      "does": "Previous or next board chip in the list"
     }
   ],
   "permissions": [

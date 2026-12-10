@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:05:11Z",
+  "updated": "2026-12-10T10:17:45Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -141,6 +141,20 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-10",
+          "notes": [
+            "**Boards only, no pin and unpin**: clips live in History or on a board. The Pin, Pin to and Unpin entries and the ⌘P shortcut are gone, so a clip can no longer be taken off a board by accident.",
+            "**Move to**: right-click a clip (on the shelf or in the list) for one \"Move to\" menu, the same for every clip. It lists your boards in order with the clip's current board ticked and disabled, then History, and on the shelf New Board…. Choosing History is the only way to take a clip off a board.",
+            "**⌘M Move** opens that same menu at the selected card or row, on the shelf and in the list. The hint bars show \"⌘M Move\" where \"⌘P Pin\" was.",
+            "**Wording**: \"Pinboard\" is now \"Board\" (New Board…, \"Board name\", new boards are called Board 1, Board 2 and so on; boards you already have keep their names). The first chip in the list's board row is \"Everything\", the list's section header is \"On boards\", and the pin marks on cards and rows are folder marks. A clip named while in History goes to the first board, or to a new board called Board 1 when there is none.",
+            "The Notes panel's own \"Keep open\" pin is unchanged."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/shesha-v0.4.1/Shesha-0.4.1.app.zip",
+          "size": 3421823,
+          "sha256": "6b948f39fc46248aeb9bea78e0113122482e2f8388a6845a72cbc9833ef4217f"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-10",
           "notes": [
@@ -236,7 +250,7 @@
       ],
       "guide": {
         "path": "guide/shesha/guide.json",
-        "version": "0.4.0"
+        "version": "0.4.1"
       }
     },
     {
