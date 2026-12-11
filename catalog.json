@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T16:11:36Z",
+  "updated": "2026-12-11T02:15:06Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -624,6 +624,17 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.8.3",
+          "date": "2026-12-11",
+          "notes": [
+            "Stop after current (or after a chosen track) now leaves the next track ready: press Play and it carries on with the next one, instead of the one that just finished.",
+            "The player, compact player, mini player and the system's Now Playing show the file name. The title from the file's tags, when different, appears beneath it and on hover."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaijayanti-v0.8.3/Vaijayanti-0.8.3.app.zip",
+          "size": 2764750,
+          "sha256": "9923f60a86409ec9d57ceb6a25e850908c67f094a3de704f8a0ddcc8831390c4"
+        },
+        {
           "version": "0.8.2",
           "date": "2026-11-29",
           "notes": [
@@ -646,7 +657,7 @@
       ],
       "guide": {
         "path": "guide/vaijayanti/guide.json",
-        "version": "0.8.2"
+        "version": "0.8.3"
       }
     },
     {

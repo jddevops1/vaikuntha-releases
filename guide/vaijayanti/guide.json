@@ -91,7 +91,7 @@
         },
         {
           "title": "Series progress",
-          "text": "Finished tracks get a tick, and the status bar shows how many are finished and how much time is left. Right-click and choose Mark as Finished or Not Finished. Stop after current (the header button or the S key) stops when the current track ends."
+          "text": "Finished tracks get a tick, and the status bar shows how many are finished and how much time is left. Right-click and choose Mark as Finished or Not Finished. Stop after current (the header button or the S key) stops when the current track ends and leaves the next track ready, so Play carries on from there. The player shows the file name; the title from the file\u2019s tags, when different, is shown beneath it and on hover."
         },
         {
           "title": "Skip 15 seconds",
