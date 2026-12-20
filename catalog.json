@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T10:46:59Z",
+  "updated": "2026-12-20T10:53:08Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -429,6 +429,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-20",
+          "notes": [
+            "Look, Apps: the Each app list now includes Matsya, so its theme and light or dark choice can be set from here like the other apps. The choice also goes with your settings in iCloud."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/garuda-v0.4.1/Garuda-0.4.1.app.zip",
+          "size": 4614953,
+          "sha256": "ef075f896d34d9a5fff3e6f5fc7a014d04cfd98892312214b50474bbb108c75b"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-10",
           "notes": [
@@ -509,7 +519,7 @@
       ],
       "guide": {
         "path": "guide/garuda/guide.json",
-        "version": "0.4.0"
+        "version": "0.4.1"
       }
     },
     {
