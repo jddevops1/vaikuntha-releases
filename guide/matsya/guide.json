@@ -1,0 +1,227 @@
+{
+  "tagline": "Matsya keeps the HTML pages Claude Code writes, with every value you change, and shows how each Claude Code session was used. It only reads Claude Code's records.",
+  "sections": [
+    {
+      "id": "pages",
+      "title": "Pages",
+      "summary": "The Pages screen is a shelf of the HTML pages you chose to keep. Each page is a copy, linked to the session that wrote it.",
+      "symbol": "doc",
+      "image": "pages.png",
+      "details": [
+        {
+          "title": "The shelf",
+          "text": "Pages shows one card per kept page, with its title, the session it came from, and tags such as 3 values kept, No values, On disk, From file history or Rebuilt. The filter at the top has All, With values and Rebuilt, each with a count. Find a page searches by title, session and file name. Select a card to see a line about it and buttons at the bottom: Remove…, Show its session and Open."
+        },
+        {
+          "title": "Keeping a page",
+          "text": "A page goes on the shelf when you add it from Ask for pages, or from the Keep button in a session's details. Claude can also send a page by itself: Matsya answers to matsya://add?path=<absolute path of the .html file>. Settings has a line to paste into your CLAUDE.md so Claude does this. Only .html and .htm files can be added. The kept page is a copy, so the original is never changed."
+        },
+        {
+          "title": "Values kept",
+          "text": "When you change a field in a kept page, Matsya keeps the value. The card shows how many, for example 3 values kept. Pages that have none say No values. The page itself is not edited: the values are stored beside it."
+        },
+        {
+          "title": "New version",
+          "text": "When the session wrote a newer copy of the page, its card gets a New version tag. Matsya checks pages as they come into view, at most once every five minutes for each page. Right-click the card, or select it, and choose Update, keeping values. The newer text becomes a new version and your values carry over."
+        },
+        {
+          "title": "Remove… and Put back",
+          "text": "Remove… asks first and names the pages. If you confirm, the pages go to the Trash with their kept values and sets, never deleted outright. A bar at the bottom offers Put back. The original file and the session are not touched. Remove from Pages… in the File menu does the same for the selected cards.",
+          "steps": [
+            "Select one or more cards.",
+            "Press Remove… (or File, then Remove from Pages…).",
+            "Confirm in the box that names the pages.",
+            "To undo, press Put back in the bar at the bottom."
+          ]
+        },
+        {
+          "title": "Other card actions",
+          "text": "Right-click a card for Open, Update, keeping values (only when a newer version exists), Show its session, Show in Finder and Remove…."
+        }
+      ]
+    },
+    {
+      "id": "open-page",
+      "title": "Opening a page",
+      "summary": "A kept page opens in a tab inside Matsya. The panel on the right shows the values you changed and the sets you saved.",
+      "symbol": "rectangle.on.rectangle",
+      "image": "open-page.png",
+      "details": [
+        {
+          "title": "In Matsya or as a plain file",
+          "text": "At the top right, a switch chooses In Matsya or As a plain file. In Matsya keeps every value you change, and the panel says Kept. Saved as you type. As a plain file keeps nothing and says so. Close and reopen loads the page again. Close a tab with its x, or with Close (⌘W)."
+        },
+        {
+          "title": "Values",
+          "text": "The Values list shows each field of the page and its value. A pin marks the values Matsya keeps. The rest follow what the page shows by itself. Forget kept values… sends the page back to its own state and asks first. Saved sets stay."
+        },
+        {
+          "title": "Named sets of values",
+          "text": "Under Sets, Save these values as a set stores the current values under a name, My set 1 for the first. Click a set to apply it; the set in use is ticked and says in use. Right-click a set for Rename set or Remove set. A removed set shows a Put back link."
+        },
+        {
+          "title": "Versions",
+          "text": "Under Where it came from you see the Session (click to show it), the Copy (On disk, From file history or Rebuilt from the record) and the Version. Open the Version menu to switch to an older version or use Remove an older version…. A removed version goes to the Trash and has a Put back link until you close the page."
+        },
+        {
+          "title": "Print and PDF",
+          "text": "While a page is open, File has Print Page… (⌘P) and Save Page as PDF…"
+        },
+        {
+          "title": "Online content",
+          "text": "Kept pages load offline. If a page tries to fetch something from the internet, Matsya blocks it and says how many things were blocked. A switch named Allow online, set for that one page, lets it load them."
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Ask for pages",
+      "summary": "Type what you want in plain words and Matsya lists the matching sessions and the HTML pages they wrote.",
+      "symbol": "magnifyingglass",
+      "image": "ask.png",
+      "details": [
+        {
+          "title": "Asking",
+          "text": "Open Ask from the sidebar, the Ask for pages… button on Pages, File, then Ask for Pages… (⌥⌘F) or the menu-bar item. The field starts with Show the HTML from and takes a session, a page or a date. Press Return to search. Under Try are examples, such as everything from last week and this week, finished pages only. Matsya also answers to matsya://ask?q=<words>."
+        },
+        {
+          "title": "Finished pages first",
+          "text": "Results are grouped by session. Finished pages are listed first. Parts and drafts are folded into a line such as 2 parts and drafts folded away, and stay out unless you tick them. Tick the pages you want and press Add pages. A page that is already kept says Already in Pages."
+        },
+        {
+          "title": "Pages that are gone",
+          "text": "If the original file is gone, Matsya can still bring the page back. It tries the file on disk first, then Claude's file history, and last it rebuilds the page from the session record. The label on each row says which one: On disk, From file history or Rebuilt, please check. A page with none of these says Cannot be recovered. A rebuilt page may be partly wrong, so it is worth a look."
+        },
+        {
+          "title": "After the pages are added",
+          "text": "The bottom bar counts what you ticked, then shows how many were added. Show in Pages takes you to the shelf. A page that fails shows Could not be added with the reason."
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "title": "Sessions",
+      "summary": "A read-only list of every Claude Code session on this Mac, with a mark on each one and a details pane.",
+      "symbol": "list.bullet",
+      "image": "sessions.png",
+      "details": [
+        {
+          "title": "The list",
+          "text": "Each row shows the Mark, the session name and its folder, When, Model, a Context meter, Agents (sub-agents) and Pages. Running sessions come first, then the newest. The filter at the top has All, Running and Needs a look, and the line beside it says how many sessions are shown."
+        },
+        {
+          "title": "Marks",
+          "text": "Every session gets one mark, the worst result of the eight usage rules: Going well, Worth a look or Costly. The mark is a shape and a word, never colour alone. Needs a look lists every session that is not Going well."
+        },
+        {
+          "title": "The details pane",
+          "text": "Select a row, or move with the up and down arrows. The pane on the right shows when the session ended and how long it ran, its Context meter and how many times it was compacted, then Use: Replies, Written by Claude, Cached share, Sub-agents and the Cost recorded by Claude Code. Under Checks, every rule has a line with its number and, if it was flagged, what to do."
+        },
+        {
+          "title": "Pages from this session",
+          "text": "The pane lists the HTML pages the session wrote. A Keep button adds one to Pages, and a page already kept says Kept. A page that cannot be rebuilt says Cannot keep, with the reason on hover. Right-click a row for Copy session id and Show in Finder."
+        }
+      ]
+    },
+    {
+      "id": "usage-check",
+      "title": "Usage check",
+      "summary": "Eight fixed rules run on this Mac and mark each session. The Usage check screen adds them up over 7 or 30 days.",
+      "symbol": "waveform.path.ecg",
+      "image": "settings-usage-check.png",
+      "details": [
+        {
+          "title": "The eight rules",
+          "text": "Context (how full the window got, and how often it was compacted), Sub-agent model (sub-agents that did not run on Sonnet or Haiku), Cached share (how much was served from the cache), Big reads (whole files read), Failures (failed steps or refusals in a row), Pauses (long gaps that rebuild the cache), Sub-agent output (how much sub-agents wrote compared with the main session) and Session length (prompts and active hours). Each has a look at and a costly at limit."
+        },
+        {
+          "title": "Last 7 days and Last 30 days",
+          "text": "The Usage check screen has two periods. It shows tiles for Sessions, Replies, Cached share and Sub-agent replies on Sonnet. The chart is Replies per day, by model for 7 days and Replies per week, by model for 30 days. The Table button switches the chart to a table, and Chart switches back."
+        },
+        {
+          "title": "Findings, largest first",
+          "text": "Findings from all sessions in the period are merged into one list, with the plain sentence and the advice. The button on a finding is Show the session (or Show the 3 sessions), or Rule for CLAUDE.md for the two rules that have one. That button copies a line to paste into your CLAUDE.md. Matsya never writes to CLAUDE.md itself."
+        },
+        {
+          "title": "Your own limits",
+          "text": "In Settings, the Usage check tab sets the limits of every rule, the context window sizes for Opus and Fable and for Sonnet and Haiku, and how the index reads: the line count of a big read, the length of a pause and the gap that is not active time. Reset to standard puts them back. Changing one makes Matsya read the records again."
+        },
+        {
+          "title": "Nothing is sent",
+          "text": "The rules run on this Mac, on the index of your records. The screen says: Rules run on this Mac. Nothing is sent anywhere."
+        }
+      ]
+    },
+    {
+      "id": "menu-bar",
+      "title": "Menu-bar item",
+      "summary": "A small item in the menu bar shows the sessions running now, with a context meter for each.",
+      "symbol": "menubar.rectangle",
+      "image": "menu-bar-panel.png",
+      "details": [
+        {
+          "title": "Running now",
+          "text": "The item shows a number when sessions are running. Click it to open a panel. Running now lists each running session with its mark and a context meter that shows how full the window is. Click a row to open that session. If something is flagged, a short line of advice follows."
+        },
+        {
+          "title": "Today and pages opened lately",
+          "text": "Today shows Replies, Cached share and Sub-agents off Sonnet. Pages opened lately lists the pages you opened last, with how many values are kept. Click one to open it."
+        },
+        {
+          "title": "Buttons and right-click",
+          "text": "The panel has Open Matsya and Ask for pages…. Right-click the item, or click it with Control held, for a small menu: Open Matsya, Ask for Pages…, Settings…, Check for Updates… and Quit Matsya."
+        },
+        {
+          "title": "Turn it on or off",
+          "text": "In Settings, General, Show in the menu bar and Show in the Dock are separate switches. With the menu-bar item on, closing the window leaves Matsya running there. With it off, Matsya quits when its last window closes."
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings and the library",
+      "summary": "Open Settings… from the Matsya menu (⌘,). It has three tabs: General, Usage check and Claude Code.",
+      "symbol": "gearshape",
+      "image": "settings-general.png",
+      "details": [
+        {
+          "title": "General",
+          "text": "General has Menu bar and Dock (Show in the menu bar, Show in the Dock), Theme (the suite theme by default, with a light or dark choice) and Where pages are kept. When iCloud is available, there is also an iCloud group with the Keep settings in iCloud switch."
+        },
+        {
+          "title": "Where the library lives",
+          "text": "Kept pages, their values and their sets live in a folder called the library. Where pages are kept shows its place and a Show in Finder button. With iCloud Drive on, it is iCloud Drive, then Vishnu Suite, then Matsya. If iCloud is off or not available, it stays on this Mac only, and the box says why. Kept pages are copies. Claude's records are never changed."
+        },
+        {
+          "title": "Claude Code",
+          "text": "The Claude Code tab has Tell Claude how to send a page here: a line to paste into your CLAUDE.md. Press Copy the CLAUDE.md Line to copy it, or use Help, then Copy the CLAUDE.md Line. You paste it yourself. Below it, Where the records are shows the folder Matsya reads, with Show in Finder.",
+          "image": "settings-claude.png"
+        },
+        {
+          "title": "Links for scripts",
+          "text": "Matsya answers to matsya:// links: add?path=<absolute .html path>, ask?q=<words>, open?page=<id>, open, pages, sessions, check, reindex and settings. For example, matsya://sessions opens the Sessions screen. Call them from the shell with open, or from Shortcuts."
+        },
+        {
+          "title": "Reading the records again",
+          "text": "Matsya reads the records when it starts and as they change. Go, then Read Records Again (⌘R) reads them now. Holding Option shows Read Records From Scratch (⌥⌘R), which rebuilds the index of every session. The index is a cache on this Mac and is safe to delete."
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    { "keys": "⌘1", "does": "Go to Pages" },
+    { "keys": "⌘2", "does": "Go to Sessions" },
+    { "keys": "⌘3", "does": "Go to Usage check" },
+    { "keys": "⌘4", "does": "Go to Ask for Pages…" },
+    { "keys": "⌥⌘F", "does": "Ask for Pages…" },
+    { "keys": "⌘R", "does": "Read Records Again" },
+    { "keys": "⌥⌘R", "does": "Read Records From Scratch" },
+    { "keys": "⌘⌫", "does": "Remove from Pages…" },
+    { "keys": "⌘P", "does": "Print Page…" },
+    { "keys": "⌘W", "does": "Close the page tab, or the window" },
+    { "keys": "⌘,", "does": "Open Settings…" }
+  ],
+  "permissions": [
+    { "name": "Documents, Desktop and Downloads", "why": "If the original file of a page sits in one of these folders, macOS may ask once before Matsya copies it into its library. Matsya only reads the file." }
+  ]
+}

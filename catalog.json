@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T02:15:06Z",
+  "updated": "2026-12-20T10:45:23Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -886,6 +886,54 @@
       "guide": {
         "path": "guide/amrita/guide.json",
         "version": "0.2.1"
+      }
+    },
+    {
+      "id": "matsya",
+      "name": "Matsya",
+      "meaning": "The fish who carried the Vedas through the flood",
+      "description": "Keeps the HTML pages Claude Code writes, with every value you change, and shows how each session was used.",
+      "features": [
+        "One shelf of kept pages, each linked to the session that made it",
+        "Ask for pages by session: finished pages first, parts and drafts folded away",
+        "Recovers a page that is gone from disk, from Claude's file history or by rebuilding it from the session record, and says which",
+        "Opens pages inside the app and keeps every value you change, without changing the page",
+        "Named sets of values per page, and a newer version that keeps your values",
+        "Every Claude Code session on this Mac: model, replies, tokens, context, sub-agents, pages made",
+        "A mark on each session with the rule and the number behind it, and a usage check over 7 or 30 days",
+        "Menu-bar item with the sessions running now and a live context meter"
+      ],
+      "needs": [],
+      "note": "Reads Claude Code's records and never changes them. Nothing leaves the Mac.",
+      "bundleID": "io.github.jddevops1.matsya",
+      "accent": "#a48cf5",
+      "kind": "window",
+      "minOS": "15.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Pages: a shelf of the HTML pages you chose to keep, each linked to the session that wrote it, with a \"New version\" mark when the source changed.",
+            "Remove…: moves the selected pages, with their kept values and sets, to the Trash after asking; the banner has Put back. The original file and Claude's records are not touched.",
+            "Viewer: opens a kept page inside the app and keeps every value you change, without changing the page; named sets of values; older versions; print and PDF.",
+            "Ask: \"Show the HTML from ...\" finds sessions and their finished pages, with parts and drafts folded away.",
+            "Recovery: a page that is gone comes back from disk, from Claude's file history or by rebuilding it from the session record, and says which.",
+            "Sessions: a read-only index of every Claude Code session on this Mac, with a detail panel for each.",
+            "Usage check: eight fixed local rules mark each session; a 7 or 30 day chart and the findings, largest first.",
+            "Menu bar: sessions running now with a context meter, today's numbers and pages opened lately (optional, with the Dock icon).",
+            "Settings: menu bar and Dock, theme, where pages are kept, the limits of the rules, and the line to paste into CLAUDE.md.",
+            "URL commands: `matsya://add`, `ask`, `open`, `pages`, `sessions`, `check`, `reindex`, `settings`.",
+            "Command line: `--self-test`, `--records`, `--library`, `--index-report`, `--make-fixture`, `--snapshot`, `--make-icon`."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/matsya-v0.1.0/Matsya-0.1.0.app.zip",
+          "size": 3798026,
+          "sha256": "b9ca8a3b5f4bd8c5e75796c5b17f59c55b9c920d2e62f27cba60d9e4786698f5"
+        }
+      ],
+      "guide": {
+        "path": "guide/matsya/guide.json",
+        "version": "0.1.0"
       }
     }
   ]
