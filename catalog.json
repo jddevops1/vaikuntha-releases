@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T10:45:23Z",
+  "updated": "2026-12-20T10:46:59Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -25,6 +25,16 @@
     "kind": "window",
     "minOS": "15.0",
     "versions": [
+      {
+        "version": "0.3.3",
+        "date": "2026-12-20",
+        "notes": [
+          "Matsya joins the suite: it keeps the HTML pages Claude Code writes, with the values you change, and shows how each session was used. It has its own fish icon in the sidebar before it is installed."
+        ],
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaikuntha-v0.3.3/Vaikuntha-0.3.3.app.zip",
+        "size": 2455982,
+        "sha256": "ede69a76dd14109e9a4583bfb7faf53329c0672a666064562da474b7c6801043"
+      },
       {
         "version": "0.3.2",
         "date": "2026-11-30",
@@ -61,7 +71,7 @@
     ],
     "guide": {
       "path": "guide/vaikuntha/guide.json",
-      "version": "0.3.2"
+      "version": "0.3.3"
     }
   },
   "apps": [
