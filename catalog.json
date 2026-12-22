@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T02:24:40Z",
+  "updated": "2026-12-22T02:25:20Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -25,6 +25,16 @@
     "kind": "window",
     "minOS": "15.0",
     "versions": [
+      {
+        "version": "0.3.4",
+        "date": "2026-12-22",
+        "notes": [
+          "Venu joins the suite: it makes quiet sound louder than 100%, for all sound or for one app, with a Stop everything button. It has its own speaker icon in the sidebar before it is installed."
+        ],
+        "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaikuntha-v0.3.4/Vaikuntha-0.3.4.app.zip",
+        "size": 2456297,
+        "sha256": "8d51f75b4bb3b0c114873c9ff7e13673e2f7e80fd96c60b1b8b23b131cb4f91d"
+      },
       {
         "version": "0.3.3",
         "date": "2026-12-20",
@@ -71,7 +81,7 @@
     ],
     "guide": {
       "path": "guide/vaikuntha/guide.json",
-      "version": "0.3.3"
+      "version": "0.3.4"
     }
   },
   "apps": [
