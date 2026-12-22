@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T02:25:20Z",
+  "updated": "2026-12-22T02:29:28Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -991,6 +991,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.1.1",
+          "date": "2026-12-22",
+          "notes": [
+            "The first permission question from macOS no longer freezes the menu bar item",
+            "The output device's name has its own line in the panel, so it shows in full",
+            "The panel no longer says the limiter is resting while nothing is being boosted"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/venu-v0.1.1/Venu-0.1.1.app.zip",
+          "size": 1919133,
+          "sha256": "5475e7ef98e947ed8a12d7d17fa6b1f7bae735ce1fd979c40d9c4e5184f01635"
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-22",
           "notes": [
@@ -1009,7 +1021,7 @@
       ],
       "guide": {
         "path": "guide/venu/guide.json",
-        "version": "0.1.0"
+        "version": "0.1.1"
       }
     }
   ]
