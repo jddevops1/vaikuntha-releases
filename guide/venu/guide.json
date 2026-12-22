@@ -1,0 +1,204 @@
+{
+  "tagline": "Venu makes your Mac louder than 100%, for all sound or for one app, with a limiter that holds the peaks.",
+  "sections": [
+    {
+      "id": "all-sound",
+      "title": "Boost all sound",
+      "summary": "Click the Venu item in the menu bar and drag the All sound slider above 100%.",
+      "symbol": "speaker.wave.3",
+      "image": "panel-boosting.png",
+      "details": [
+        {
+          "title": "The All sound slider",
+          "text": "The slider goes from 100% to 400% in steps of 25. 100% means unchanged. The level applies to every app that does not have its own level."
+        },
+        {
+          "title": "What gets louder",
+          "text": "Quiet sound gets louder, such as a soft voice on a call or a quietly recorded video. Sound that is already at full level cannot get much louder."
+        },
+        {
+          "title": "What else to expect",
+          "text": "Noise and hiss in a quiet recording are boosted along with the voice. While Venu is boosting there is a small added delay. When every level is 100%, Venu leaves the sound untouched and adds no delay."
+        },
+        {
+          "title": "In the menu bar",
+          "text": "The menu-bar item shows the level, or Off when Venu is stopped. Right-click it for Open Venu, the boost commands, Settings, Check for Updates and Quit Venu."
+        },
+        {
+          "title": "Where it works",
+          "text": "Venu works on the current output and needs no driver. It cannot boost a combined output device such as a Multi-Output Device; choose one speaker, display or headset."
+        }
+      ]
+    },
+    {
+      "id": "own-level",
+      "title": "An own level for one app",
+      "summary": "Under Playing now, each app that is playing has its own slider.",
+      "symbol": "slider.horizontal.3",
+      "image": "panel-boosting.png",
+      "details": [
+        {
+          "title": "Give an app its own level",
+          "text": "An app marked Same as all follows the All sound slider. Drag its slider to give it a level of its own, for example a call louder than the music.",
+          "steps": [
+            "Open the panel while the app is playing.",
+            "Find it under Playing now.",
+            "Drag its slider to the level you want."
+          ]
+        },
+        {
+          "title": "Go back to All sound",
+          "text": "Click Own level ✕ beside the app's name. The app follows the All sound slider again."
+        },
+        {
+          "title": "Silent apps and memory",
+          "text": "An app with an own level stays in the list, marked silent, while it is open but not playing. Its level is remembered for next time, unless you turn that off in Settings."
+        }
+      ]
+    },
+    {
+      "id": "limiter",
+      "title": "Level bars and limiter",
+      "summary": "Two bars show the sound before and after the boost. A limiter that is always on holds the peaks.",
+      "symbol": "waveform",
+      "image": "panel-limiter.png",
+      "details": [
+        {
+          "title": "Coming in and Going out",
+          "text": "Coming in is the sound the apps play. Going out is what reaches the speakers after the boost. The amber mark on Going out is the ceiling."
+        },
+        {
+          "title": "Limiter resting",
+          "text": "A green dot and Limiter resting mean the boosted sound is still below the ceiling.",
+          "image": "panel-boosting.png"
+        },
+        {
+          "title": "Limiter holding peaks",
+          "text": "An amber dot and an amber bar mean the limiter is turning down the peaks so the sound does not crackle. Raising the slider further will not make loud parts louder; quiet parts still get louder."
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "title": "Stop everything",
+      "summary": "One button takes Venu out of the sound completely.",
+      "symbol": "power",
+      "image": "panel-stopped.png",
+      "details": [
+        {
+          "title": "Stopping",
+          "text": "Press Stop everything at the top of the panel. Venu stops touching any sound on this Mac, and sound plays as normal."
+        },
+        {
+          "title": "It stays stopped",
+          "text": "Venu remains stopped after you change the output device or open Venu again. It starts when you press Start, move a level slider, or use boost up or boost down."
+        },
+        {
+          "title": "From the keyboard",
+          "text": "Control-Option-0 stops or starts Venu from any app. The same command is in the right-click menu of the menu-bar item."
+        }
+      ]
+    },
+    {
+      "id": "shortcuts",
+      "title": "Shortcuts and level badge",
+      "summary": "Change the boost from any app without opening the panel.",
+      "symbol": "keyboard",
+      "image": "badge.png",
+      "details": [
+        {
+          "title": "Keyboard shortcuts",
+          "text": "Control-Option-Up raises All sound by 25%, Control-Option-Down lowers it by 25%, and Control-Option-0 stops or starts Venu."
+        },
+        {
+          "title": "The level badge",
+          "text": "After a shortcut, a small badge shows the level near the bottom of the screen for about a second."
+        },
+        {
+          "title": "Change or clear a shortcut",
+          "text": "In Settings, under Shortcuts, click a field and type the new combination. Delete clears it and Esc cancels. Venu says when a shortcut is taken by another app."
+        },
+        {
+          "title": "Links",
+          "text": "Venu also answers to venu://boost-up, boost-down, toggle, open-panel, open-settings, check-for-updates and quit, for scripts and launchers."
+        }
+      ]
+    },
+    {
+      "id": "headphones",
+      "title": "Headphone safety",
+      "summary": "When headphones connect, the boost goes back to 100%.",
+      "symbol": "headphones",
+      "image": "headphones.png",
+      "details": [
+        {
+          "title": "The notice",
+          "text": "If the boost was above 100% on your speakers, a notice offers Keep 100% or a higher level. Your choice is remembered for those headphones, and the speakers keep their own level."
+        },
+        {
+          "title": "App levels on headphones",
+          "text": "An app's own level is held to the All sound level on headphones until you move that app's slider there, or choose the previous level in the notice."
+        },
+        {
+          "title": "What counts as headphones",
+          "text": "Bluetooth audio devices and the built-in headphone jack. This includes a Bluetooth speaker. A headset connected another way, such as by USB, is not recognised, so check the level before you use one."
+        },
+        {
+          "title": "Turning it off",
+          "text": "In Settings, under Safety, turn off Go back to 100% when headphones connect. Only do this if you are sure of your levels."
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings and permission",
+      "summary": "Open Settings… at the bottom of the panel.",
+      "symbol": "gearshape",
+      "image": "settings.png",
+      "details": [
+        {
+          "title": "General",
+          "text": "Start Venu when I log in, Show the percentage in the menu bar, and Highest boost on the slider: 200%, 300% or 400%."
+        },
+        {
+          "title": "Safety and apps",
+          "text": "Go back to 100% when headphones connect, Remember the boost for each speaker or display, and Remember each app's own level. The limiter cannot be turned off."
+        },
+        {
+          "title": "Theme",
+          "text": "Under Appearance, Theme keeps Venu's own colours, or follows the theme shared by all the apps, or uses another theme for Venu only."
+        },
+        {
+          "title": "System Audio Recording",
+          "text": "Venu needs this permission to read the sound other apps play so it can boost it. Nothing is recorded or saved. If it is missing, the panel says so and offers Open System Settings and Try Again.",
+          "image": "panel-permission.png",
+          "steps": [
+            "Press Open System Settings.",
+            "Allow Venu under System Audio Recording.",
+            "Press Try Again, if the message is still there."
+          ]
+        }
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "keys": "⌃⌥↑",
+      "does": "Boost up 25%"
+    },
+    {
+      "keys": "⌃⌥↓",
+      "does": "Boost down 25%"
+    },
+    {
+      "keys": "⌃⌥0",
+      "does": "Stop or start Venu"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "System Audio Recording",
+      "why": "Needed to read the sound other apps play, so it can be made louder. Nothing is recorded or saved."
+    }
+  ]
+}

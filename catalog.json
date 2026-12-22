@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T10:53:08Z",
+  "updated": "2026-12-22T02:24:40Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -953,6 +953,52 @@
       ],
       "guide": {
         "path": "guide/matsya/guide.json",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "id": "venu",
+      "name": "Venu",
+      "meaning": "The flute of Lord Krishna, whose sound carries everywhere",
+      "description": "Makes your Mac louder than 100%, for everything or for one app such as a video call, with a limiter.",
+      "features": [
+        "Boost all sound from 100% up to 400% from the menu bar",
+        "An own level for any app that is playing",
+        "Stop everything: one button and Venu touches no sound at all",
+        "An always-on limiter, so boosted sound does not crackle",
+        "Level bars for sound coming in and going out",
+        "Shortcuts for boost up, boost down and stop or start",
+        "Back to 100% when headphones connect",
+        "Remembers the boost for each speaker, display or headset"
+      ],
+      "needs": [
+        "System Audio Recording"
+      ],
+      "note": "Sound that is already at full level cannot get much louder; quiet sound can. Nothing is recorded or saved.",
+      "bundleID": "io.github.jddevops1.venu",
+      "accent": "#35c3d6",
+      "kind": "menubar",
+      "minOS": "15.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "notes": [
+            "First version: boost all sound from 100% to 400% from the menu bar",
+            "An own level for any app that is playing",
+            "Stop everything: one button removes every tap, and Venu stays stopped until you start it",
+            "Always-on limiter, level bars for sound coming in and going out",
+            "Shortcuts for boost up, boost down and stop or start, with a level badge on screen",
+            "Back to 100% when headphones connect",
+            "Remembers the boost for each speaker, display or headset, and each app's own level"
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/venu-v0.1.0/Venu-0.1.0.app.zip",
+          "size": 1913487,
+          "sha256": "9ffea7285b1aceb68085a1d2f2256354d1de242f741a175a6f36815728be7c2a"
+        }
+      ],
+      "guide": {
+        "path": "guide/venu/guide.json",
         "version": "0.1.0"
       }
     }
