@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T02:29:28Z",
+  "updated": "2026-12-26T06:43:45Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -654,6 +654,16 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.8.4",
+          "date": "2026-12-26",
+          "notes": [
+            "Fixed: playing a track with the Transcript tab open (and no transcript yet) could break the window: the player bar, column headers and status bar vanished, the list slid under the title bar and would not scroll. The window now keeps its layout."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/vaijayanti-v0.8.4/Vaijayanti-0.8.4.app.zip",
+          "size": 2773782,
+          "sha256": "c38e4afaf9f3866e29b458bef340af453d1aa3129d9a406ac701d3f573bf721e"
+        },
+        {
           "version": "0.8.3",
           "date": "2026-12-11",
           "notes": [
@@ -687,7 +697,7 @@
       ],
       "guide": {
         "path": "guide/vaijayanti/guide.json",
-        "version": "0.8.3"
+        "version": "0.8.4"
       }
     },
     {
