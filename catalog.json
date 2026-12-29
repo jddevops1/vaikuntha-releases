@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T08:16:51Z",
+  "updated": "2026-12-29T08:24:24Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -329,7 +329,9 @@
             "**Tiles.** A week strip with each day's Moon phase and fast days ringed, then tiles: the tithi with a progress ring, what is running now on a sunrise-to-sunset bar, Sun and Moon times, the next fast as a countdown, and the world clocks with a slider that shifts them up to 12 hours either way to plan a call.",
             "**Timeline.** The whole day in time order: the marked periods, sunrise and sunset, Moon times, tithi and nakshatra changes, your events (with Join) and a \"Now\" line. Filter it to Panchang, Avoid, Good or Events.",
             "In the new looks ← and → step one day (in Classic they still step a month). On a big screen the panel may now grow to 960 pt before it scrolls (was 860).",
-            "The new looks need the Vaisnava calendar switched on; with it off the panel stays Classic."
+            "The new looks need the Vaisnava calendar switched on; with it off the panel stays Classic.",
+            "From 0.5.0: **Telugu calendar times: Modern or Surya Siddhanta.** Settings, General, \"Telugu calendar times\". Modern (the default) follows today's astronomy, as before. Surya Siddhanta follows the old text most printed Telugu calendars use, so tithi, nakshatra, yoga and karana times match those calendars (within about 10 minutes against the Venkatrama calendar for December 2026; Modern differs from it by up to 6 hours). The header says \"సూర్య సిద్ధాంత గణితం\" when it is on. Only the Telugu calendar changes: sunrise, fast days, festivals and the other views stay modern.",
+            "From 0.5.0: **A softer Telugu font.** Telugu script in the Telugu calendar now uses Baloo Tammudu 2 (SIL Open Font License, bundled with the app)."
           ],
           "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.6.0/Kala-0.6.0.app.zip",
           "size": 4498835,
