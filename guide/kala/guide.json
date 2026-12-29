@@ -4,7 +4,7 @@
     {
       "id": "menu-bar",
       "title": "Calendar in the menu bar",
-      "summary": "The date and time sit in the menu bar. Click them for a month grid, today's entries, upcoming events and world clocks.",
+      "summary": "The date and time sit in the menu bar. Click them for the panel: today's panchang, events, the month and world clocks, in a look you choose.",
       "symbol": "menubar.rectangle",
       "image": "dropdown.png",
       "details": [
@@ -14,8 +14,24 @@
           "image": "menubar-format.png"
         },
         {
-          "title": "The dropdown",
-          "text": "Click the menu bar item to open a month grid with dots on days that have events. Below it are the selected day's entries, an Upcoming list, and clocks for your home zone and other zones. Today, Month, Year and Convert Time buttons sit at the bottom."
+          "title": "The panel",
+          "text": "Click the menu bar item to open the panel. Four small icons at its top right choose the look: Day arc, Tiles, Timeline, or Classic. The same choice is in Settings, General, 'Panel look'. Classic is the month grid with dots on days that have events, the selected day's panchang and entries, an Upcoming list and clocks. Month, Year, Telugu and Convert Time buttons sit at the bottom of every look. The three new looks need the Vaisnava calendar switched on; with it off the panel stays Classic.",
+          "image": "dropdown.png"
+        },
+        {
+          "title": "Day arc",
+          "text": "The daytime drawn as an arc from sunrise to sunset. Rahu kalam, Yamagandam and Gulika are amber, Abhijit is green, and a dot shows where the Sun is now with the daylight left. The line above says what is running now and when it ends, or that the time is clear. Below are the Moon's phase, the tithi and how much of it is left, the month with full and new Moon marked, and the next fast. The arrows beside Today step one day.",
+          "image": "look-arc.png"
+        },
+        {
+          "title": "Tiles",
+          "text": "A week strip shows each day's Moon phase, with fast days ringed; click a day to see it. The tiles show the tithi with a ring for how far it has run, what is running now on a sunrise-to-sunset bar, Sun and Moon times, and the next fast as a countdown. In the World clock tile, drag 'Shift time' to move every clock up to 12 hours either way, for planning a call; Reset returns to now.",
+          "image": "look-tiles.png"
+        },
+        {
+          "title": "Timeline",
+          "text": "The whole day in time order: the periods to avoid, the good ones, sunrise and sunset, Moon times, tithi and nakshatra changes, your events with their Join buttons, and a Now line. The buttons above the list narrow it to Panchang, Avoid, Good or Events.",
+          "image": "look-timeline.png"
         },
         {
           "title": "Join a meeting",

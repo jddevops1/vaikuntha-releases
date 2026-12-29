@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T08:13:53Z",
+  "updated": "2026-12-29T08:16:51Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -321,6 +321,21 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.6.0",
+          "date": "2026-12-29",
+          "notes": [
+            "**Three new looks for the menu-bar panel, and a switch between them.** Four small icons at the top right of the panel choose the look: Day arc, Tiles, Timeline, or Classic (the panel as it was). The same choice is in Settings, General, \"Panel look\". A new install opens on Day arc. The choice is kept per Mac.",
+            "**Day arc.** The daytime drawn as an arc from sunrise to sunset: Rahu kalam, Yamagandam and Gulika in amber, Abhijit in green, and the Sun where it is now, with the daylight left. Above it one line says what is running now (\"Gulika now · 44 min left · ends 15:04\") or that the time is clear. Below it the Moon's phase, the tithi with how much of it is left, the month grid with full and new Moon marked, and the next fast with its break-fast time.",
+            "**Tiles.** A week strip with each day's Moon phase and fast days ringed, then tiles: the tithi with a progress ring, what is running now on a sunrise-to-sunset bar, Sun and Moon times, the next fast as a countdown, and the world clocks with a slider that shifts them up to 12 hours either way to plan a call.",
+            "**Timeline.** The whole day in time order: the marked periods, sunrise and sunset, Moon times, tithi and nakshatra changes, your events (with Join) and a \"Now\" line. Filter it to Panchang, Avoid, Good or Events.",
+            "In the new looks ← and → step one day (in Classic they still step a month). On a big screen the panel may now grow to 960 pt before it scrolls (was 860).",
+            "The new looks need the Vaisnava calendar switched on; with it off the panel stays Classic."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/kala-v0.6.0/Kala-0.6.0.app.zip",
+          "size": 4498835,
+          "sha256": "be8f3ffb3bb3ff9becfb6dd0a3ea19c6474c9023b72a3a71ff4b0da0a2ff8d20"
+        },
+        {
           "version": "0.4.2",
           "date": "2026-12-07",
           "notes": [
@@ -403,7 +418,7 @@
       ],
       "guide": {
         "path": "guide/kala/guide.json",
-        "version": "0.4.2"
+        "version": "0.6.0"
       },
       "android": {
         "version": "0.4.0",
