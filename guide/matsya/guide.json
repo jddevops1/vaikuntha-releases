@@ -52,6 +52,10 @@
           "text": "At the top right, a switch chooses In Matsya or As a plain file. In Matsya keeps every value you change, and the panel says Kept. Saved as you type. As a plain file keeps nothing and says so. Close and reopen loads the page again. Close a tab with its x, or with Close (⌘W)."
         },
         {
+          "title": "Full width and the values panel",
+          "text": "Two small buttons sit left of that switch. The first, with two arrows, is Full width: when it is on, the page uses all the room of its area instead of staying in a narrow centred column, so a wide table shows more of its columns. Only how the page is shown changes; the kept file is not touched. Click it again for the page's own width. The second button hides or shows the values panel, which gives the page 272 points more. Both are also in the View menu, and both are remembered on this Mac."
+        },
+        {
           "title": "Values",
           "text": "The Values list shows each field of the page and its value. A pin marks the values Matsya keeps. The rest follow what the page shows by itself. Forget kept values… sends the page back to its own state and asks first. Saved sets stay."
         },
@@ -218,6 +222,8 @@
     { "keys": "⌥⌘R", "does": "Read Records From Scratch" },
     { "keys": "⌘⌫", "does": "Remove from Pages…" },
     { "keys": "⌘P", "does": "Print Page…" },
+    { "keys": "⇧⌘F", "does": "Full Width Pages, on or off" },
+    { "keys": "⌥⌘I", "does": "Show or hide the Values Panel" },
     { "keys": "⌘W", "does": "Close the page tab, or the window" },
     { "keys": "⌘,", "does": "Open Settings…" }
   ],

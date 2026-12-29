@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T06:43:45Z",
+  "updated": "2026-12-29T08:13:53Z",
   "hub": {
     "id": "vaikuntha",
     "name": "Vaikuntha",
@@ -951,6 +951,18 @@
       "minOS": "15.0",
       "versions": [
         {
+          "version": "0.1.1",
+          "date": "2026-12-29",
+          "notes": [
+            "**Full width.** An open page now uses all the room of its area. Most pages keep their content in a centred column with a width cap, so a wide window only added empty margins while a wide table still scrolled sideways; Matsya now lifts that cap when it shows the page. The kept file is not changed, and small cards and paragraphs keep their own widths. The button with two arrows at the top right of a page (or View, Full Width Pages, ⇧⌘F) switches it off and on; it is on to begin with.",
+            "**Hide the values panel.** The button next to it (or View, Values Panel, ⌥⌘I) hides the panel on the right, which gives the page 272 points more.",
+            "Both choices are remembered on this Mac."
+          ],
+          "url": "https://github.com/jddevops1/vaikuntha-releases/releases/download/matsya-v0.1.1/Matsya-0.1.1.app.zip",
+          "size": 3821531,
+          "sha256": "e9d30128093358a913642f108e4bdacc00e7511afa550423897e7687c4d7398c"
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-20",
           "notes": [
@@ -973,7 +985,7 @@
       ],
       "guide": {
         "path": "guide/matsya/guide.json",
-        "version": "0.1.0"
+        "version": "0.1.1"
       }
     },
     {
